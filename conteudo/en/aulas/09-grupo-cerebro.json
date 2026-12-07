@@ -330,7 +330,7 @@
             "Whatever shows up first in the conversation."
           ],
           "certa": 1,
-          "explica": "The line in each bot's first message says: if it clashes with memory, the folder wins.",
+          "explica": "The brain folder text you sent to each bot says: if it conflicts with memory, the folder wins.",
           "ref": "s6"
         },
         {

@@ -141,7 +141,7 @@
     {
       "tipo": "codigo",
       "titulo": "Duas rotinas: por horário e por e-mail",
-      "sub": "Peça cada rotina no chat do bot que vai fazer o trabalho. Fuso horário: Configurações, parte do bot.",
+      "sub": "Peça cada rotina no chat do bot que vai fazer o trabalho. O fuso horário fica em Configurações › Geral (no automático, usa o do seu computador) e vale para todos os bots.",
       "blocos": [
         {
           "rot": "Arquivo · 05-rotina-manha.txt (tag aula5)",

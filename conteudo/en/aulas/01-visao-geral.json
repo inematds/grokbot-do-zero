@@ -201,7 +201,7 @@
     {
       "tipo": "codigo",
       "titulo": "Your list of 3 tasks",
-      "sub": "Copy it, fill it in with 3 of your tasks and check below.",
+      "sub": "Copy it, replace the brackets with 3 of your own tasks, and check them below, one task at a time.",
       "blocos": [
         {
           "rot": "File · 01-compensa.md (tag aula1)",
@@ -243,7 +243,7 @@
           "titulo": "E1 · Three tasks",
           "min": "15 min",
           "texto": "Fill in the template with 3 of your tasks and run each one through the checker.",
-          "pronto": "all 3 tasks get <b>OK: 4 lines</b> in the checker."
+          "pronto": "each task, checked one at a time and with your own words in place of the brackets, gets an OK from the checker."
         },
         {
           "id": "e2",

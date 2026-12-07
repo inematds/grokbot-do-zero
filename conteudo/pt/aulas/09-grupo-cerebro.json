@@ -330,7 +330,7 @@
             "O que aparecer primeiro na conversa."
           ],
           "certa": 1,
-          "explica": "A linha na primeira mensagem de cada bot diz: se chocar com a memória, vale a pasta.",
+          "explica": "O texto da pasta cérebro que você mandou a cada bot diz: se chocar com a memória, vale a pasta.",
           "ref": "s6"
         },
         {

@@ -201,7 +201,7 @@
     {
       "tipo": "codigo",
       "titulo": "A sua lista de 3 tarefas",
-      "sub": "Copie, preencha com 3 tarefas suas e confira abaixo.",
+      "sub": "Copie, troque os colchetes por 3 tarefas suas e confira abaixo, uma tarefa por vez.",
       "blocos": [
         {
           "rot": "Arquivo · 01-compensa.md (tag aula1)",
@@ -243,7 +243,7 @@
           "titulo": "E1 · Três tarefas",
           "min": "15 min",
           "texto": "Preencha o modelo com 3 tarefas suas e passe cada uma pelo conferidor.",
-          "pronto": "as 3 tarefas dão <b>OK: 4 linhas</b> no conferidor."
+          "pronto": "cada tarefa, conferida uma por vez e com as suas palavras no lugar dos colchetes, dá OK no conferidor."
         },
         {
           "id": "e2",

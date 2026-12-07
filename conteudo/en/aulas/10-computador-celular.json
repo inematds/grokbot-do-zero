@@ -323,9 +323,9 @@
           "ref": "s2"
         },
         {
-          "p": "In guided shopping (product search), what comes before any charge?",
+          "p": "In a guided purchase, with no card saved in the vault, what do you see before paying?",
           "opcoes": [
-            "The bot's auto review, which checks the amount before paying.",
+            "A voice message from the bot with the total.",
             "The plan's weekly usage.",
             "The open session on the website.",
             "The request card, which waits for you to pay or cancel."

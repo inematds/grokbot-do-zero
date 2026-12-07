@@ -323,9 +323,9 @@
           "ref": "s2"
         },
         {
-          "p": "Na compra guiada (busca de produtos), o que vem antes de qualquer cobrança?",
+          "p": "Na compra guiada, sem cartão salvo no cofre, o que você vê antes de pagar?",
           "opcoes": [
-            "O revisor automático do bot, que confere o valor antes de pagar.",
+            "Uma mensagem de voz do bot com o total.",
             "O uso semanal do plano.",
             "A sessão aberta no site.",
             "O cartão de pedido, que espera você pagar ou cancelar."

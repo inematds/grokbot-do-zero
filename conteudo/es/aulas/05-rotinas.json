@@ -141,7 +141,7 @@
     {
       "tipo": "codigo",
       "titulo": "Dos rutinas: por horario y por e-mail",
-      "sub": "Pide cada rutina en el chat del bot que va a hacer el trabajo. Zona horaria: Configuración, sección del bot.",
+      "sub": "Pide cada rutina en el chat del bot que va a hacer el trabajo. La zona horaria está en Configuración › General (en automático, usa la de tu computadora) y vale para todos los bots.",
       "blocos": [
         {
           "rot": "Archivo · 05-rotina-manha.txt (tag aula5)",

@@ -141,7 +141,7 @@
     {
       "tipo": "codigo",
       "titulo": "Two routines: by schedule and by email",
-      "sub": "Ask for each routine in the chat of the bot that will do the work. Time zone: Settings, bot section.",
+      "sub": "Ask for each routine in the chat of the bot that will do the job. The time zone is in Settings › General (on automatic, it uses your computer's) and applies to all bots.",
       "blocos": [
         {
           "rot": "File · 05-rotina-manha.txt (tag aula5)",

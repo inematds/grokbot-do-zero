@@ -323,9 +323,9 @@
           "ref": "s2"
         },
         {
-          "p": "En la compra guiada (búsqueda de productos), ¿qué aparece antes de cualquier cobro?",
+          "p": "En la compra guiada, sin tarjeta guardada en la bóveda, ¿qué ves antes de pagar?",
           "opcoes": [
-            "El Auto Review del bot, que revisa el monto antes de pagar.",
+            "Un mensaje de voz del bot con el total.",
             "El uso semanal del plan.",
             "La sesión abierta en el sitio.",
             "La tarjeta de encargo, que espera a que pagues o canceles."

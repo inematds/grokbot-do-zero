@@ -201,7 +201,7 @@
     {
       "tipo": "codigo",
       "titulo": "Tu lista de 3 tareas",
-      "sub": "Cópiala, llénala con 3 tareas tuyas y revísala abajo.",
+      "sub": "Copia, cambia los corchetes por 3 tareas tuyas y compruébalas abajo, una tarea a la vez.",
       "blocos": [
         {
           "rot": "Archivo · 01-compensa.md (tag aula1)",
@@ -243,7 +243,7 @@
           "titulo": "E1 · Tres tareas",
           "min": "15 min",
           "texto": "Completa la plantilla con 3 tareas tuyas y pasa cada una por el verificador.",
-          "pronto": "las 3 tareas dan <b>OK: 4 líneas</b> en el verificador."
+          "pronto": "cada tarea, comprobada una a la vez y con tus palabras en lugar de los corchetes, da OK en el comprobador."
         },
         {
           "id": "e2",

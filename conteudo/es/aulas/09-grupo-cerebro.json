@@ -330,7 +330,7 @@
             "Lo que aparezca primero en la conversación."
           ],
           "certa": 1,
-          "explica": "La línea en el primer mensaje de cada bot dice: si choca con la memoria, vale la carpeta.",
+          "explica": "El texto de la carpeta cerebro que le enviaste a cada bot dice: si choca con la memoria, vale la carpeta.",
           "ref": "s6"
         },
         {
