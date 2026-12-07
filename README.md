@@ -41,3 +41,9 @@ Curso independente: não é oficial do Grok Bot nem da xAI. Números e telas con
 9. 🤖 Um explicavideo 16:9 por aula (fases do explicavideos pela sessão: ficha → avatar no estúdio HeyGen → visual → entrega no lives3) e o vídeo entra na aula.
 
 Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club/).
+
+## Mais no INEMA.CLUB
+
+- [Ficha deste curso](https://www.inema.club/cursos/394-grok-bot-do-zero-seus-bots-preparam-o-trabalho-repetido-e-so-agem-com-o-seu-sim-11-aulas/)
+- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.inema.club/cursos/)
