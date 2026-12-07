@@ -162,7 +162,7 @@
         {
           "rot": "Archivo · 07-reuniao.txt (tag aula7)",
           "icone": "calendario",
-          "conteudo": "Antes: la víspera, recuérdame lo que le pedí al taller de confección en la última conversación y qué prendas están atrasadas.\nDurante: solo toma notas; responde en el chat de la reunión únicamente si te llamo por tu nombre.\nDespués: una lista de lo que prometió cada parte, con fecha; el correo de resumen para el taller de confección queda en borrador.\nAviso a los asistentes: abro la reunión diciendo que mi asistente está tomando notas."
+          "conteudo": "Antes: la víspera, dime quién viene, qué le pedí al taller de confección en la última conversación y qué prendas están atrasadas.\nDurante: solo anota; responde en el chat de la reunión únicamente si te llamo por tu nombre.\nDespués: una lista de lo que prometió cada parte, con fecha; el correo de resumen para el taller de confección queda en borrador.\nAviso a los asistentes: abro la reunión diciendo que mi asistente está tomando notas."
         }
       ]
     },
@@ -182,7 +182,7 @@
             "Después",
             "Aviso a los asistentes"
           ],
-          "min": 10
+          "min": 4
         }
       ],
       "ok": "OK: {n} partes, con el aviso a los asistentes",

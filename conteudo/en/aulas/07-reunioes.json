@@ -162,7 +162,7 @@
         {
           "rot": "File · 07-reuniao.txt (tag aula7)",
           "icone": "calendario",
-          "conteudo": "Before: the day before, remind me what I asked the garment maker in our last conversation and which pieces are late.\nDuring: just take notes; reply in the meeting chat only if I call you by name.\nAfter: a list of what each side promised, with dates; the summary email to the garment maker stays as a draft.\nNotice to attendees: I open the meeting saying my assistant is taking notes."
+          "conteudo": "Before: the day before, tell me who is coming, what I asked the garment maker in our last conversation and which pieces are late.\nDuring: only take notes; reply in the meeting chat only if I call you by name.\nAfter: a list of what each side promised, with dates; the summary email to the garment maker stays as a draft.\nNotice to attendees: I open the meeting by saying my assistant is taking notes."
         }
       ]
     },
@@ -182,7 +182,7 @@
             "After",
             "Notice to attendees"
           ],
-          "min": 10
+          "min": 4
         }
       ],
       "ok": "OK: {n} parts, with the notice to attendees",

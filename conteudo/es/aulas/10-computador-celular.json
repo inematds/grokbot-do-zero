@@ -206,7 +206,7 @@
             "Límite",
             "Avísame cuando"
           ],
-          "min": 6
+          "min": 4
         },
         {
           "tipo": "termos",

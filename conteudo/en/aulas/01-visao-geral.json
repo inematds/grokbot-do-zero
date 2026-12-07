@@ -5,7 +5,7 @@
   "titulo": "Grok Bot: what it is and when it's worth it",
   "titulo_curto": "Overview",
   "minutos": 12,
-  "lead": "An AI chat answers. Grok Bot works: the bots work on a computer in the cloud, go into your apps and keep working with your computer turned off. In this lesson you see the whole system, the 4 pieces that make it work, and whether it is worth it for you.",
+  "lead": "An AI chat answers. Grok Bot works: the bots work on a computer in the cloud, get into your apps and keep working with your computer turned off. In this lesson you see the whole system, the 4 pieces that make it work, and whether it is worth it for your case.",
   "objetivo": "list 3 of your tasks that show the 3 signs of a good job for a bot: several apps, repetition and prep without you.",
   "competencias": [
     "reconhecer-tarefa-para-bot",
@@ -226,7 +226,7 @@
             "Repeats",
             "Without me"
           ],
-          "min": 8
+          "min": 4
         }
       ],
       "ok": "OK: {n} lines, the task has the 3 signs written out",

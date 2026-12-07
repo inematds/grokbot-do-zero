@@ -206,7 +206,7 @@
             "Limite",
             "Me avise quando"
           ],
-          "min": 6
+          "min": 4
         },
         {
           "tipo": "termos",

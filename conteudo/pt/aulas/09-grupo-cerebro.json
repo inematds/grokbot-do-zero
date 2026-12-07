@@ -175,7 +175,7 @@
             "Passo 2",
             "Fronteira"
           ],
-          "min": 10
+          "min": 4
         }
       ],
       "ok": "OK: {n} linhas, com responsável por passo e fronteira",
@@ -262,12 +262,12 @@
         {
           "rot": "Arquivo · cerebro/LEIA-ANTES.txt (tag aula9)",
           "icone": "pasta",
-          "conteudo": "Esta pasta é a fonte oficial da loja.\nQuando precisar de preço, prazo, política ou do jeito de falar com cliente, procure aqui primeiro.\nAchou diferença entre o que você lembra e o que está escrito aqui? Use o que está aqui e me conte a diferença."
+          "conteudo": "Pasta cérebro: [nome da pasta no seu Drive, ou o link dela]\nEsta pasta é a fonte oficial da loja.\nQuando precisar de preço, prazo, política ou do jeito de falar com cliente, procure lá primeiro.\nAchou diferença entre o que você lembra e o que está escrito lá? Use o que está lá e me conte a diferença.\nLembre disso em todo trabalho daqui para a frente."
         },
         {
           "rot": "Arquivo · cerebro/decisoes.md (tag aula9)",
           "icone": "lista",
-          "conteudo": "# Decisões: o que fazemos e o que não fazemos\n\nCada linha: a decisão, quem decidiu e a data.\n\n- Troca de tamanho grátis em até 30 dias da entrega. (dona, [data])\n- Desconto de liquidação nunca abaixo da margem mínima de [N]%. (dona, [data])\n- Não damos desconto por mensagem privada. (dona, [data])\n- Nenhum bot publica, envia ou paga sem aprovação. (dona, [data])"
+          "conteudo": "# Decisões: o que fazemos e o que não fazemos\n\nCada linha: a decisão, quem decidiu e a data.\n\n- Troca de tamanho grátis em até 30 dias da entrega. (dona, [data])\n- Desconto de liquidação nunca abaixo da margem mínima de [N]%. (dona, [data])\n- Não damos desconto por mensagem privada. (dona, [data])\n- Nenhum bot publica, envia ou paga sem aprovação; por isso não há cartão salvo no cofre. (dona, [data])"
         }
       ]
     },
@@ -287,7 +287,7 @@
           "id": "e2",
           "titulo": "E2 · A pasta",
           "min": "25 min",
-          "texto": "Crie a pasta cérebro no Drive com cânone e decisões e ponha o texto do kit na primeira mensagem de cada bot. Em Configurações › Permissões, adicione em perguntar sempre: \"criar, mudar ou apagar qualquer arquivo da pasta cérebro\".",
+          "texto": "Crie a pasta cérebro no Drive com cânone e decisões. O Drive conectado na aula 4 já vale para todos os bots. Ponha o nome da pasta no texto do kit e mande para cada bot, como nova mensagem no chat dele. Em Configurações › Permissões, adicione em perguntar sempre: \"criar, mudar ou apagar qualquer arquivo da pasta cérebro\".",
           "pronto": "você pede a um bot para acrescentar uma decisão e aparece um cartão pedindo o seu sim."
         }
       ]
@@ -375,7 +375,7 @@
       "links": [
         {
           "t": "Cérebro com portaria: o kit que confere sozinho cada fato antes de ele entrar na pasta",
-          "href": "https://inematds.github.io/grokbot-completo/guia/",
+          "href": "https://inematds.github.io/cerebro-com-portaria/guia/",
           "icone": "portao"
         }
       ]

@@ -207,7 +207,7 @@
             "Limit",
             "Ask before"
           ],
-          "min": 8
+          "min": 4
         },
         {
           "tipo": "termos",

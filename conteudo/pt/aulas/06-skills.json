@@ -195,7 +195,7 @@
             "Entrega",
             "Pede permissão para"
           ],
-          "min": 8
+          "min": 4
         }
       ],
       "ok": "OK: {n} partes da skill",

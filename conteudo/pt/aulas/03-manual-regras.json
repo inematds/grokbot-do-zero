@@ -257,7 +257,7 @@
             "Perguntar antes de apagar",
             "Permitir sem perguntar"
           ],
-          "min": 12
+          "min": 4
         }
       ],
       "ok": "OK: {n} regras com o que o bot faz em cada caso",

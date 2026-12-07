@@ -15,12 +15,12 @@
     "link": "Abrir el kit en GitHub",
     "href": "https://github.com/inematds/grokbot-do-zero-kit"
   },
-  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.3 · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/grokbot-do-zero-kit\">kit del curso</a> · <a href=\"https://inematds.github.io/grokbot-completo/guia/\">Cerebro con portería (kit hermano)</a> · Curso independiente: no es oficial de Grok Bot ni de xAI.",
+  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.3 · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/grokbot-do-zero-kit\">kit del curso</a> · <a href=\"https://inematds.github.io/cerebro-com-portaria/guia/\">Cerebro con portería (kit hermano)</a> · Curso independiente: no es oficial de Grok Bot ni de xAI.",
   "videos": {},
   "inicio": {
-    "kicker": "Curso · 11 clases · una pieza del sistema por clase",
-    "titulo": "Dejas de hacer el trabajo repetido: tus bots preparan todo y solo actúan con tu sí",
-    "lead": "Correos por responder, facturas de proveedores por anotar, reuniones por resumir: todo eso se come tu día. En este curso armas, pieza por pieza, un equipo de bots en Grok Bot que trabaja en una computadora en la nube, prepara el trabajo mientras haces otra cosa y pide tu aprobación antes de enviar, pagar o borrar.",
+    "kicker": "Curso gratis e independiente · 11 clases · pantallas de dic/2026",
+    "titulo": "Dejas de hacer el trabajo repetido: en Grok Bot, tus bots preparan todo y solo actúan con tu sí",
+    "lead": "Correos por responder, facturas de proveedores por anotar, reuniones por resumir: todo eso se come tu día. En este curso armas, pieza por pieza, un equipo de bots en Grok Bot que trabaja en una computadora en la nube, prepara el trabajo mientras haces otra cosa y pide tu aprobación antes de enviar, publicar o borrar.",
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver el kit en GitHub",
@@ -203,7 +203,7 @@
     "titulo": "El mapa de las piezas",
     "sub": "Este es el sistema completo. Haz clic en una pieza para ver qué hace y en qué clase aparece.",
     "aqui": "Estás aquí",
-    "aqui_sub": "las piezas encendidas son las de esta clase",
+    "aqui_sub": "las piezas encendidas son las de esta clase · curso independiente, no oficial; pantallas y números de dic/2026",
     "nos": [
       {
         "id": "voce",

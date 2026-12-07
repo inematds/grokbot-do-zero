@@ -5,7 +5,7 @@
   "titulo": "Grok Bot: o que é e quando vale a pena",
   "titulo_curto": "Visão geral",
   "minutos": 12,
-  "lead": "O chat de IA responde. O Grok Bot trabalha: os bots trabalham num computador na nuvem, entra nos seus apps e segue trabalhando com o seu computador desligado. Nesta aula você vê o sistema inteiro, as 4 peças que fazem isso funcionar e se ele vale a pena para o seu caso.",
+  "lead": "O chat de IA responde. O Grok Bot trabalha: os bots trabalham num computador na nuvem, entram nos seus apps e seguem trabalhando com o seu computador desligado. Nesta aula você vê o sistema inteiro, as 4 peças que fazem isso funcionar e se ele vale a pena para o seu caso.",
   "objetivo": "listar 3 tarefas suas que têm os 3 sinais de um bom trabalho para bot: vários apps, repetição e preparo sem você.",
   "competencias": [
     "reconhecer-tarefa-para-bot",
@@ -226,7 +226,7 @@
             "Repete",
             "Sem mim"
           ],
-          "min": 8
+          "min": 4
         }
       ],
       "ok": "OK: {n} linhas, a tarefa tem os 3 sinais escritos",

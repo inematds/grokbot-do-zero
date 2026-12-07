@@ -175,7 +175,7 @@
             "Paso 2",
             "Frontera"
           ],
-          "min": 10
+          "min": 4
         }
       ],
       "ok": "OK: {n} líneas, con responsable por paso y frontera",
@@ -262,12 +262,12 @@
         {
           "rot": "Archivo · cerebro/LEIA-ANTES.txt (tag aula9)",
           "icone": "pasta",
-          "conteudo": "Esta carpeta es la fuente oficial de la tienda.\nCuando necesites un precio, un plazo, una política o la forma de hablar con los clientes, busca aquí primero.\n¿Encontraste una diferencia entre lo que recuerdas y lo que está escrito aquí? Usa lo que está aquí y cuéntame la diferencia."
+          "conteudo": "Carpeta cerebro: [nombre de la carpeta en tu Drive, o su enlace]\nEsta carpeta es la fuente oficial de la tienda.\nCuando necesites un precio, un plazo, una política o la forma de hablar con los clientes, búscalo ahí primero.\n¿Encontraste una diferencia entre lo que recuerdas y lo que está escrito ahí? Usa lo que está ahí y cuéntame la diferencia.\nRecuerda esto en todo trabajo de aquí en adelante."
         },
         {
           "rot": "Archivo · cerebro/decisoes.md (tag aula9)",
           "icone": "lista",
-          "conteudo": "# Decisiones: lo que hacemos y lo que no hacemos\n\nCada línea: la decisión, quién decidió y la fecha.\n\n- Cambio de talla gratis hasta 30 días después de la entrega. (dueña, [fecha])\n- Descuento de liquidación nunca por debajo del margen mínimo de [N]%. (dueña, [fecha])\n- No damos descuento por mensaje privado. (dueña, [fecha])\n- Ningún bot publica, envía ni paga sin aprobación. (dueña, [fecha])"
+          "conteudo": "# Decisiones: lo que hacemos y lo que no hacemos\n\nCada línea: la decisión, quién decidió y la fecha.\n\n- Cambio de talla gratis hasta 30 días después de la entrega. (dueña, [fecha])\n- Descuento de liquidación nunca por debajo del margen mínimo de [N]%. (dueña, [fecha])\n- No damos descuentos por mensaje privado. (dueña, [fecha])\n- Ningún bot publica, envía ni paga sin aprobación; por eso no hay tarjeta guardada en la bóveda. (dueña, [fecha])"
         }
       ]
     },
@@ -287,7 +287,7 @@
           "id": "e2",
           "titulo": "E2 · La carpeta",
           "min": "25 min",
-          "texto": "Crea la carpeta cerebro en Drive con canon y decisiones y pon el texto del kit en el primer mensaje de cada bot. En Configuración › Permisos, agrega en preguntar siempre: \"crear, cambiar o borrar cualquier archivo de la carpeta cerebro\".",
+          "texto": "Crea la carpeta cerebro en el Drive con el canon y las decisiones. El Drive que conectaste en la clase 4 ya sirve para todos los bots. Pon el nombre de la carpeta en el texto del kit y envíalo a cada bot, como mensaje nuevo en su chat. En Configuración › Permisos, agrega en preguntar siempre: \"crear, cambiar o borrar cualquier archivo de la carpeta cerebro\".",
           "pronto": "le pides a un bot que agregue una decisión y aparece una tarjeta pidiendo tu sí."
         }
       ]
@@ -375,7 +375,7 @@
       "links": [
         {
           "t": "Cerebro con portería: el kit que revisa solo cada hecho antes de que entre en la carpeta",
-          "href": "https://inematds.github.io/grokbot-completo/guia/",
+          "href": "https://inematds.github.io/cerebro-com-portaria/guia/",
           "icone": "portao"
         }
       ]

@@ -226,7 +226,7 @@
             "Se repite",
             "Sin mí"
           ],
-          "min": 8
+          "min": 4
         }
       ],
       "ok": "OK: {n} líneas, la tarea tiene las 3 señales escritas",

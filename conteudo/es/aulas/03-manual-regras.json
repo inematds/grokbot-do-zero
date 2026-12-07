@@ -257,7 +257,7 @@
             "Preguntar antes de borrar",
             "Permitir sin preguntar"
           ],
-          "min": 12
+          "min": 4
         }
       ],
       "ok": "OK: {n} reglas con lo que hace el bot en cada caso",

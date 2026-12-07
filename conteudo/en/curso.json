@@ -15,12 +15,12 @@
     "link": "Open the kit on GitHub",
     "href": "https://github.com/inematds/grokbot-do-zero-kit"
   },
-  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.3 format · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/grokbot-do-zero-kit\">course kit</a> · <a href=\"https://inematds.github.io/grokbot-completo/guia/\">Brain with gatekeeper (sister kit)</a> · Independent course: not official from Grok Bot or xAI.",
+  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.3 format · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/grokbot-do-zero-kit\">course kit</a> · <a href=\"https://inematds.github.io/cerebro-com-portaria/guia/\">Brain with gatekeeper (sister kit)</a> · Independent course: not official from Grok Bot or xAI.",
   "videos": {},
   "inicio": {
-    "kicker": "Course · 11 lessons · one piece of the system per lesson",
-    "titulo": "You stop doing repeated work: your bots prepare everything and only act when you say yes",
-    "lead": "Emails to answer, supplier invoices to log, meetings to summarize: all of it eats up your day. In this course you build, piece by piece, a team of bots in Grok Bot that works on a cloud computer, prepares the work while you do something else and asks for your approval before sending, paying or deleting.",
+    "kicker": "Free, independent course · 11 lessons · screens from Dec/2026",
+    "titulo": "You stop doing repetitive work: in Grok Bot, your bots prepare everything and only act with your yes",
+    "lead": "Emails to answer, supplier invoices to log, meetings to summarize: all of it eats your day. In this course you build, piece by piece, a team of bots in Grok Bot that works on a computer in the cloud, prepares the work while you do something else, and asks for your approval before sending, publishing or deleting.",
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "See the kit on GitHub",
@@ -203,7 +203,7 @@
     "titulo": "The map of the pieces",
     "sub": "This is the whole system. Tap a piece to see what it does and which lesson it comes in.",
     "aqui": "You are here",
-    "aqui_sub": "the lit pieces are the ones in this lesson",
+    "aqui_sub": "the lit pieces are the ones in this lesson · independent course, not official; screens and numbers from Dec/2026",
     "nos": [
       {
         "id": "voce",

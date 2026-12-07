@@ -156,7 +156,7 @@
         {
           "rot": "Arquivo · 11-revisao-mensal.txt (tag aula11)",
           "icone": "calendario",
-          "conteudo": "Na primeira segunda-feira de cada mês, às 8h, me traga 6 itens, um de cada vez. Em cada um, diga o que encontrou e me faça uma pergunta:\n1. Rotinas que falharam no mês, com o motivo. Pauso alguma?\n2. Apps conectados que nenhum bot usou. Desconecto algum?\n3. Sites em que eu (o bot) ainda estou logado sem precisar. Fecho a sessão?\n4. Arquivos com dado de cliente no meu computador. Apago algum?\n5. Logins no cofre de sites que você parece não usar mais. Apago algum?\n6. As suas regras de perguntar e de permitir. Quer reler?\nNão mude nada sem o seu ok em cada item."
+          "conteudo": "Na primeira segunda-feira de cada mês, às 8h, me traga 6 itens, um de cada vez. Em cada um, diga o que encontrou e me pergunte se deve mudar algo:\n1. As rotinas que falharam no mês, com o motivo.\n2. Os apps conectados que nenhum bot usou.\n3. Os sites em que você ainda está logado sem precisar.\n4. Os arquivos com dado de cliente no seu computador.\n5. Os logins no cofre de sites que eu não uso mais.\n6. As minhas regras de perguntar e de permitir, para eu reler.\nNão mude nada sem o meu ok em cada item."
         },
         {
           "rot": "Arquivo · 11-limpar-copia.txt (tag aula11)",
@@ -243,7 +243,7 @@
             "Skill",
             "Pasta cérebro"
           ],
-          "min": 8
+          "min": 4
         }
       ],
       "ok": "OK: {n} peças da equipe mínima",

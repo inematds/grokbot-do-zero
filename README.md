@@ -6,7 +6,7 @@ Curso grátis em 11 aulas, no formato INEMA Learning v7.3. Você monta, peça po
 
 - Curso: https://inematds.github.io/grokbot-do-zero/ (também em [inglês](https://inematds.github.io/grokbot-do-zero/en/) e [espanhol](https://inematds.github.io/grokbot-do-zero/es/))
 - Kit (os textos para colar no bot, uma tag por aula): https://github.com/inematds/grokbot-do-zero-kit
-- Kit irmão, para quem usa mais de um agente: [Cérebro com portaria](https://inematds.github.io/grokbot-completo/guia/)
+- Kit irmão, para quem usa mais de um agente: [Cérebro com portaria](https://inematds.github.io/cerebro-com-portaria/guia/)
 
 Curso independente: não é oficial do Grok Bot nem da xAI. Números e telas conferidos em dezembro de 2026; o app muda, confira na documentação oficial.
 

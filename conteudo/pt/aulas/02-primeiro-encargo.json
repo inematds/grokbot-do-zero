@@ -207,7 +207,7 @@
             "Limite",
             "Pergunte antes de"
           ],
-          "min": 8
+          "min": 4
         },
         {
           "tipo": "termos",

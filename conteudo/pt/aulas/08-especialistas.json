@@ -218,7 +218,7 @@
             "Nunca",
             "Lembre"
           ],
-          "min": 5
+          "min": 4
         }
       ],
       "ok": "OK: {n} linhas, trabalho e fronteira escritos",

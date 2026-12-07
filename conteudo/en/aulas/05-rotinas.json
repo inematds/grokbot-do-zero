@@ -206,7 +206,7 @@
             "Without asking",
             "If data is missing"
           ],
-          "min": 6
+          "min": 4
         },
         {
           "tipo": "termos",
@@ -221,7 +221,19 @@
                 "dia / day / día",
                 "às / at / a las",
                 "h / horas / hours / am / pm",
-                "sempre que / whenever / cada vez que"
+                "sempre que / whenever / cada vez que",
+                "terça / tuesday / martes",
+                "quarta / wednesday / miércoles",
+                "quinta / thursday / jueves",
+                "sábado / saturday / sábado",
+                "domingo / sunday",
+                "todos os dias / daily / diario",
+                "semana / week",
+                "mês / month / mes",
+                "manhã / morning / mañana",
+                "tarde / afternoon",
+                "noite / night / noche",
+                "5h / 6h / 7h / 8h / 9h / 10h / 11h / 12h / 13h / 14h / 15h / 16h / 17h / 18h / 19h / 20h / 21h / 22h / 5h30 / 6h30 / 7h30 / 8h30 / 9h30 / 10h30 / 11h30 / 12h30 / 13h30 / 14h30 / 15h30 / 16h30 / 17h30 / 18h30 / 19h30 / 20h30 / 21h30 / 22h30"
               ]
             }
           ]
@@ -266,7 +278,7 @@
           "id": "e1",
           "titulo": "S1 · The routine",
           "min": "10 min",
-          "texto": "Run your routine through the checker and ask for it in the main bot's chat. Then open the bot's panel: under activity, open the routine and read the time written out in full.",
+          "texto": "First, in the main bot's chat, ask for the list of orders to ship (or another list you ask for every week) and adjust it until it comes out right. Then write the routine in the checker, request it in the chat and open the bot's panel: under activity, open the routine and read the schedule written out in words.",
           "pronto": "the checker says <b>OK: 6 parts</b> and the panel shows the routine with the time you asked for."
         },
         {

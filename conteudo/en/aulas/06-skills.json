@@ -195,7 +195,7 @@
             "Delivery",
             "Asks permission to"
           ],
-          "min": 8
+          "min": 4
         }
       ],
       "ok": "OK: {n} skill parts",

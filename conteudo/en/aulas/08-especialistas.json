@@ -218,7 +218,7 @@
             "Never",
             "Remember"
           ],
-          "min": 5
+          "min": 4
         }
       ],
       "ok": "OK: {n} lines, job and boundary written",

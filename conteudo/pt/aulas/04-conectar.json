@@ -250,7 +250,7 @@
             "Quero",
             "Limite"
           ],
-          "min": 5
+          "min": 4
         },
         {
           "tipo": "termos",

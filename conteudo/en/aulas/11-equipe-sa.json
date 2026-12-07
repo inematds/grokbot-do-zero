@@ -156,7 +156,7 @@
         {
           "rot": "File · 11-revisao-mensal.txt (tag aula11)",
           "icone": "calendario",
-          "conteudo": "On the first Monday of each month, at 8 a.m., bring me 6 items, one at a time. For each one, tell me what you found and ask me a question:\n1. Routines that failed this month, with the reason. Should I pause any?\n2. Connected apps no bot used. Should I disconnect any?\n3. Sites where I (the bot) am still logged in without needing to be. Should I log out?\n4. Files with customer data on my computer. Should I delete any?\n5. Logins in the vault for sites you no longer seem to use. Should I delete any?\n6. Your rules for asking and allowing. Want to reread them?\nDon't change anything without your ok on each item."
+          "conteudo": "On the first Monday of each month, at 8 a.m., bring me 6 items, one at a time. For each one, tell me what you found and ask me if anything should change:\n1. The routines that failed this month, with the reason.\n2. The connected apps that no bot used.\n3. The sites where you are still logged in without needing to be.\n4. The files with customer data on your computer.\n5. The logins in the vault for sites I no longer use.\n6. My rules for asking and allowing, so I can reread them.\nDon't change anything without my ok on each item."
         },
         {
           "rot": "File · 11-limpar-copia.txt (tag aula11)",
@@ -243,7 +243,7 @@
             "Skill",
             "Brain folder"
           ],
-          "min": 8
+          "min": 4
         }
       ],
       "ok": "OK: {n} pieces of the minimum team",

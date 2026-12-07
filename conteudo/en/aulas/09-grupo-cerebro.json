@@ -175,7 +175,7 @@
             "Step 2",
             "Boundary"
           ],
-          "min": 10
+          "min": 4
         }
       ],
       "ok": "OK: {n} lines, with an owner for each step and a boundary",
@@ -262,12 +262,12 @@
         {
           "rot": "File · cerebro/LEIA-ANTES.txt (tag aula9)",
           "icone": "pasta",
-          "conteudo": "This folder is the store's official source.\nWhen you need a price, deadline, policy or the way to talk to customers, look here first.\nFound a difference between what you remember and what is written here? Use what is here and tell me about the difference."
+          "conteudo": "Brain folder: [name of the folder in your Drive, or its link]\nThis folder is the store's official source.\nWhen you need a price, a deadline, a policy or the way to talk to customers, look there first.\nFound a difference between what you remember and what is written there? Use what is there and tell me the difference.\nRemember this in all work from now on."
         },
         {
           "rot": "File · cerebro/decisoes.md (tag aula9)",
           "icone": "lista",
-          "conteudo": "# Decisions: what we do and what we don't do\n\nEach line: the decision, who decided, and the date.\n\n- Free size exchange within 30 days of delivery. (owner, [date])\n- Clearance discount never below the minimum margin of [N]%. (owner, [date])\n- We don't give discounts through private messages. (owner, [date])\n- No bot publishes, sends or pays without approval. (owner, [date])"
+          "conteudo": "# Decisions: what we do and what we don't do\n\nEach line: the decision, who decided and the date.\n\n- Free size exchange within 30 days of delivery. (owner, [date])\n- Clearance discount never below the minimum margin of [N]%. (owner, [date])\n- We don't give discounts by private message. (owner, [date])\n- No bot publishes, sends or pays without approval; that's why there is no card saved in the vault. (owner, [date])"
         }
       ]
     },
@@ -287,7 +287,7 @@
           "id": "e2",
           "titulo": "E2 · The folder",
           "min": "25 min",
-          "texto": "Create the brain folder in Drive with canon and decisions, and put the kit text in each bot's first message. In Settings › Permissions, add to always ask: \"create, change or delete any file in the brain folder\".",
+          "texto": "Create the brain folder in Drive with the canon and decisions. The Drive you connected in lesson 4 already works for all bots. Put the folder name in the kit text and send it to each bot, as a new message in its chat. In Settings › Permissions, add to always ask: \"create, change or delete any file in the brain folder\".",
           "pronto": "you ask a bot to add a decision and a card shows up asking for your yes."
         }
       ]
@@ -375,7 +375,7 @@
       "links": [
         {
           "t": "Brain with a gatekeeper: the kit that checks each fact on its own before it goes into the folder",
-          "href": "https://inematds.github.io/grokbot-completo/guia/",
+          "href": "https://inematds.github.io/cerebro-com-portaria/guia/",
           "icone": "portao"
         }
       ]

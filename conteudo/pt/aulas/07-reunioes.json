@@ -162,7 +162,7 @@
         {
           "rot": "Arquivo · 07-reuniao.txt (tag aula7)",
           "icone": "calendario",
-          "conteudo": "Antes: na véspera, me lembre o que pedi à confecção na última conversa e quais peças estão atrasadas.\nDurante: só anote; responda no chat da reunião apenas se eu chamar pelo seu nome.\nDepois: uma lista do que cada lado prometeu, com data; o e-mail de resumo para a confecção fica em rascunho.\nAviso aos participantes: abro a reunião dizendo que o meu assistente está anotando."
+          "conteudo": "Antes: na véspera, me diga quem vem, o que pedi à confecção na última conversa e quais peças estão atrasadas.\nDurante: só anote; responda no chat da reunião apenas se eu chamar pelo seu nome.\nDepois: uma lista do que cada lado prometeu, com data; o e-mail de resumo para a confecção fica em rascunho.\nAviso aos participantes: abro a reunião dizendo que o meu assistente está anotando."
         }
       ]
     },
@@ -182,7 +182,7 @@
             "Depois",
             "Aviso aos participantes"
           ],
-          "min": 10
+          "min": 4
         }
       ],
       "ok": "OK: {n} partes, com o aviso aos participantes",
