@@ -5,7 +5,7 @@
   "titulo": "O bot nas suas reuniões",
   "titulo_curto": "Reuniões",
   "minutos": 15,
-  "lead": "Você sai de uma chamada de 40 minutos e o resumo, as decisões e as tarefas com responsável já estão no chat. Uma hora antes, o mesmo bot preparou a reunião. Nesta aula você coloca o bot nas suas reuniões de vídeo, com aviso aos participantes e sem ele enviar nada sozinho.",
+  "lead": "A conversa com a confecção acaba e a Lia não precisa lembrar de nada: o que cada lado prometeu já está no chat, com datas. Na véspera, o bot juntou o que estava pendente. Nesta aula você coloca o bot nas suas reuniões de vídeo, com aviso aos participantes e sem ele enviar nada sozinho.",
   "objetivo": "pedir ao bot o preparo de uma reunião, levá-lo para anotar avisando os participantes e pedir o e-mail de seguimento em rascunho.",
   "competencias": [
     "preparar-reuniao-com-bot",
@@ -45,7 +45,7 @@
           "icone": "calendario",
           "col": 1,
           "lin": 1,
-          "detalhe": "\"Prepare a reunião das 15h: quem vem, o que combinamos da última vez e o que eu devo para eles, numa página.\" Ele busca os participantes na agenda, os últimos e-mails e a última proposta no Drive."
+          "detalhe": "\"Para a conversa de amanhã com a confecção: o que pedi da última vez, o que já chegou e o que falta, em tópicos.\" Ele junta a agenda, os últimos e-mails e a planilha de pedidos."
         },
         {
           "id": "entra",
@@ -81,7 +81,7 @@
           "icone": "enviar",
           "col": 2,
           "lin": 2,
-          "detalhe": "\"Com o que decidimos, prepare o e-mail de seguimento, com as tarefas de cada lado e a data da próxima reunião. Não envie.\""
+          "detalhe": "\"Escreva para a confecção o resumo do que combinamos hoje, com as entregas e as datas. Deixe em rascunho.\""
         },
         {
           "id": "prazos",
@@ -90,7 +90,7 @@
           "icone": "alvo",
           "col": 1,
           "lin": 2,
-          "detalhe": "\"Coloque na minha agenda os prazos que prometemos.\" Com uma regra de perguntar antes de criar eventos, vem um cartão; você aprova."
+          "detalhe": "\"Ponha na agenda as datas de entrega que a confecção prometeu.\" Com uma regra de perguntar antes de criar eventos, vem um cartão; você aprova."
         }
       ],
       "ligacoes": [
@@ -122,7 +122,7 @@
           ],
           "ligar": [],
           "titulo": "Antes.",
-          "texto": "É o que mais economiza tempo e quase ninguém faz. Gostou? Vire skill e rotina: 30 minutos antes de cada reunião com cliente."
+          "texto": "Dois minutos de preparo mudam a conversa. Funcionou? Vire skill e rotina: na véspera de cada reunião com fornecedor."
         },
         {
           "acende": [
@@ -191,7 +191,7 @@
     },
     {
       "tipo": "diagrama",
-      "titulo": "Painel, automático e os 3 tropeços",
+      "titulo": "Painel, automático, tropeços e quando não levar",
       "sub": "Clique em cada bloco.",
       "nos": [
         {
@@ -218,6 +218,12 @@
           "sub": "várias reuniões",
           "icone": "lupa",
           "detalhe": "Como ele guarda tudo, pergunte: \"o que prometemos a este fornecedor no último mês e o que falta?\". Ótimo antes de renovar um contrato."
+        },
+        {
+          "titulo": "Quando não",
+          "sub": "assunto sensível",
+          "icone": "x",
+          "detalhe": "Leve o bot em reunião de trabalho com decisões e tarefas. Conversa muito sensível (pessoal, jurídica) fica sem ele: desligar a interatividade só cala o bot, ele continua anotando."
         }
       ]
     },
@@ -230,7 +236,7 @@
           "id": "e1",
           "titulo": "E1 · O preparo",
           "min": "10 min",
-          "texto": "Passe o seu plano no conferidor. Uma hora antes da próxima reunião, peça o preparo numa página.",
+          "texto": "Passe o seu plano no conferidor. Na véspera da próxima reunião, peça o preparo numa página.",
           "pronto": "o conferidor diz <b>OK: 4 partes</b> e a página lista quem vem e o que está pendente."
         },
         {
@@ -292,7 +298,7 @@
             "Avisar os participantes no começo."
           ],
           "certa": 3,
-          "explica": "Todo mundo deve saber que há um assistente anotando. Na União Europeia é obrigação legal; aqui, é o mínimo de respeito.",
+          "explica": "Todo mundo deve saber que há um assistente anotando. Em alguns lugares, como a União Europeia, isso é exigido por lei.",
           "ref": "s1"
         }
       ]

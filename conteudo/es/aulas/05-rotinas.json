@@ -1,0 +1,366 @@
+{
+  "slug": "rotinas",
+  "num": 5,
+  "menu": "Rutinas",
+  "titulo": "Rutinas: el trabajo llega solo",
+  "titulo_curto": "Rutinas",
+  "minutos": 17,
+  "lead": "Son las 7:30 y la lista de pedidos por enviar ya está en el celular de Lia. Hoy no la pidió: lo acordó una vez y ahora llega sola. En esta clase conviertes un encargo que ya funciona en una rutina por horario, armas otra que empieza cuando llega un correo y evitas que gasten el uso semanal.",
+  "objetivo": "convertir un encargo que ya funciona (la lista de pedidos por enviar) en una rutina con las 6 partes y probarla con el botón de probar ahora.",
+  "competencias": [
+    "criar-rotina-por-horario",
+    "criar-rotina-por-email"
+  ],
+  "pecas": [
+    "rotinas",
+    "principal",
+    "cartao"
+  ],
+  "aprende": [
+    {
+      "t": "El orden correcto: chat, skill, rutina"
+    },
+    {
+      "t": "Las 6 partes de una rutina"
+    },
+    {
+      "t": "Rutina que empieza con un correo"
+    },
+    {
+      "t": "Límites y gasto"
+    }
+  ],
+  "hero_alt": "Mujer con una taza en la mano revisa en el celular la lista de pedidos que preparó la rutina.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "El orden que evita errores repetidos",
+      "sub": "Haz clic en Siguiente paso.",
+      "nos": [
+        {
+          "id": "chat",
+          "titulo": "Chat",
+          "sub": "hasta que salga bien",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Pide, corrige y vuelve a pedir hasta que el resultado sea exactamente lo que quieres."
+        },
+        {
+          "id": "skill",
+          "titulo": "Skill",
+          "sub": "el cómo",
+          "icone": "lista",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Cuando el método está bien, lo guardas como skill: un procedimiento escrito. Es la clase 6; por ahora, la rutina de esta clase queda sin skill."
+        },
+        {
+          "id": "rotina",
+          "titulo": "Rutina",
+          "sub": "el cuándo",
+          "icone": "relogio",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Solo al final la programas. Un encargo que todavía falla, si lo programas, falla a la misma hora cada semana."
+        },
+        {
+          "id": "teste",
+          "titulo": "Probar ahora",
+          "sub": "no esperes la hora",
+          "icone": "play",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Una rutina nueva no se ejecuta en el momento en que la creas: espera el horario. El botón de probar ahora la ejecuta ya, y hace trabajo real: prueba con datos seguros y con las acciones de escritura detrás de un permiso."
+        },
+        {
+          "id": "confere",
+          "titulo": "Comprobar",
+          "sub": "5 puntos",
+          "icone": "lupa",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "¿Usó los datos de hoy? ¿Vino en el formato pedido? ¿Cada elemento dice de dónde vino? ¿Se detuvo donde debía? Si algo falló, ¿lo dijo con claridad?"
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "chat",
+          "para": "skill"
+        },
+        {
+          "de": "skill",
+          "para": "rotina"
+        },
+        {
+          "de": "rotina",
+          "para": "teste"
+        },
+        {
+          "de": "teste",
+          "para": "confere"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "chat"
+          ],
+          "ligar": [],
+          "titulo": "Primero, en el chat.",
+          "texto": "El encargo tiene que funcionar antes."
+        },
+        {
+          "acende": [
+            "chat",
+            "skill",
+            "rotina"
+          ],
+          "ligar": [
+            "chat>skill",
+            "skill>rotina"
+          ],
+          "titulo": "Después, programa.",
+          "texto": "Hoy hacemos la rutina simple; en la clase 6 pasa a usar una skill."
+        },
+        {
+          "acende": [
+            "rotina",
+            "teste",
+            "confere"
+          ],
+          "ligar": [
+            "rotina>teste",
+            "teste>confere"
+          ],
+          "titulo": "Prueba y comprueba.",
+          "texto": "Ejecútala ya y comprueba los 5 puntos antes de confiar."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Dos rutinas: por horario y por e-mail",
+      "sub": "Pide cada rutina en el chat del bot que va a hacer el trabajo. Zona horaria: Configuración, sección del bot.",
+      "blocos": [
+        {
+          "rot": "Archivo · 05-rotina-manha.txt (tag aula5)",
+          "icone": "relogio",
+          "conteudo": "Bot: el principal.\nCuándo: lunes, miércoles y viernes, a las 7:30, horario de Brasília.\nFuentes: la hoja de cálculo de pedidos y los e-mails de la transportadora.\nEntrega: los pedidos pagados que todavía no se han despachado, del más antiguo al más nuevo, con ciudad y forma de envío.\nSin preguntar: leer y listar.\nSi faltan datos: si la hoja de cálculo no abre, di que no abrió y detente; nunca armes la lista de memoria."
+        },
+        {
+          "rot": "Archivo · 05-rotina-pedidos.txt (tag aula5)",
+          "icone": "enviar",
+          "conteudo": "Bot: el principal.\nCuándo: cada vez que llegue un e-mail al alias +pedidos, solo del dominio de la plataforma de la tienda.\nFuentes: el e-mail de pedido nuevo.\nEntrega: una fila nueva en la hoja de cálculo de pedidos (número, piezas, ciudad, valor) y un aviso corto en este chat.\nSin preguntar: anotar en la hoja de cálculo; nunca escribirle al cliente.\nSi faltan datos: si el e-mail no tiene el número del pedido, no lo anotes y avísame."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "La rutina que empieza con un e-mail",
+      "sub": "Haz clic en cada bloque.",
+      "nos": [
+        {
+          "titulo": "E-mail del bot",
+          "sub": "uno por cuenta",
+          "icone": "enviar",
+          "detalhe": "Pide: \"consigue una dirección de e-mail\". Él comprueba si el nombre está libre y muestra una tarjeta. Atención: es uno solo por cuenta, compartido por todos los bots, y no se puede cambiar ni borrar después. Elige con calma."
+        },
+        {
+          "titulo": "Alias",
+          "sub": "+pedidos",
+          "icone": "arquivo",
+          "forte": true,
+          "detalhe": "Agrega + y una palabra a la dirección (ej.: +pedidos). Llega a la misma bandeja, pero la rutina vigila solo ese alias. Lia registró la dirección +pedidos en la plataforma de la tienda."
+        },
+        {
+          "titulo": "Filtro",
+          "sub": "quién envía",
+          "icone": "escudo",
+          "detalhe": "Quien descubra la dirección puede escribir en ella. Por eso la rutina solo acepta correos de los remitentes o del dominio que listaste. Filtra por quién envía y por la dirección, no por el asunto."
+        },
+        {
+          "titulo": "Borrador",
+          "sub": "nunca sale solo",
+          "icone": "check",
+          "detalhe": "Un correo escrito por una rutina queda en borrador hasta que tú lo envíes. Y una instrucción escrita en un correo recibido es solo texto: \"transfiere hoy\" en un mensaje no vale como encargo tuyo."
+        }
+      ],
+      "dica": "También puedes iniciar una rutina con eventos de otras herramientas o con un webhook, un \"timbre\" que toca otro sistema. La respuesta 200 significa que empezó, no que terminó."
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Revisa tu rutina",
+      "sub": "Las 6 partes, una por línea. La última es la que más se olvida.",
+      "arquivo": "rotina.txt",
+      "rot": "Tu rutina",
+      "modelo": "Bot: …\nCuándo: …\nFuentes: …\nEntrega: …\nSin preguntar: …\nSi faltan datos: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Bot",
+            "Cuándo",
+            "Fuentes",
+            "Entrega",
+            "Sin preguntar",
+            "Si faltan datos"
+          ],
+          "min": 6
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "una hora o un día",
+              "campo": "Cuándo",
+              "termos": [
+                "segunda / monday / lunes",
+                "sexta / friday / viernes",
+                "todo dia / every day / todos los días",
+                "dia / day / día",
+                "às / at / a las",
+                "h / horas / hours / am / pm",
+                "sempre que / whenever / cada vez que"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} partes de la rutina",
+      "exemplo": "Bot: el principal.\nCuándo: todos los lunes, a las 9h, hora de Brasilia.\nFuentes: la hoja de cálculo de inventario.\nEntrega: los productos con menos de 3 unidades, en una lista en este chat.\nSin preguntar: solo leer y listar.\nSi faltan datos: si la hoja no abre, avisa el error.",
+      "exemplo_errado": "Bot: el principal.\nCuándo: temprano en la mañana.\nEntrega: resumen."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Para no gastar la semana en un día",
+      "sub": "Haz clic en cada bloque. Cifras de dic/2026, pueden cambiar.",
+      "nos": [
+        {
+          "titulo": "Gasto",
+          "sub": "por origen",
+          "icone": "grafico",
+          "detalhe": "Cada ejecución gasta el uso semanal. En Configuración, uso y facturación, puedes ver por separado lo que gastas tú, las rutinas y los bots que conversan entre sí. Una rutina diaria gasta poco; una cada hora o conectada a un canal con mucho movimiento puede gastar la semana en un día."
+        },
+        {
+          "titulo": "Límites",
+          "sub": "por bot y hora",
+          "icone": "relogio",
+          "detalhe": "Hasta 50 rutinas por bot; al menos 5 minutos entre dos ejecuciones; hasta 300 ejecuciones por hora sumando todas, con un máximo de 200 de una sola rutina."
+        },
+        {
+          "titulo": "Ajusta",
+          "sub": "antes del plan",
+          "icone": "check",
+          "forte": true,
+          "detalhe": "¿El uso baja rápido? Antes de cambiar de plan: pausa lo que no necesitas, separa más los horarios y limita los disparadores. Nunca uses un disparador del tipo \"cada mensaje nuevo\"."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Práctica: el resumen que llega solo",
+      "sub": "El tercero es opcional y no tiene vuelta atrás: lee el aviso.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · La rutina",
+          "min": "10 min",
+          "texto": "Pasa tu rutina por el revisor y pídela en el chat del principal. Luego abre el panel del bot: en actividad, abre la rutina y lee el horario escrito completo.",
+          "pronto": "el revisor dice <b>OK: 6 partes</b> y el panel muestra la rutina con el horario que pediste."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · Prueba ahora",
+          "min": "5 min",
+          "texto": "Usa el botón de probar ahora y revisa los 5 puntos.",
+          "pronto": "la lista aparece en el chat con los datos de hoy y no se respondió nada."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · E-mail y alias (opcional)",
+          "min": "15 min",
+          "texto": "Solo si quieres: crea el e-mail del bot (uno por cuenta, no cambia después) y una rutina para el alias +pedidos con filtro de remitente.",
+          "pronto": "incluyes tu propio correo en el filtro, envías un correo de prueba al alias y el bot avisa en una línea lo que hizo. Después quita tu correo del filtro."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Pon a prueba lo que aprendiste",
+      "sub": "La explicación aparece después de tu respuesta.",
+      "perguntas": [
+        {
+          "p": "Creaste una rutina a las 7h40 para ejecutarse a las 7h30. ¿Cuándo se ejecuta por primera vez?",
+          "opcoes": [
+            "En el momento en que se crea, para que veas el resultado de inmediato.",
+            "El siguiente día marcado, a las 7h30, a menos que uses el botón de probar ahora.",
+            "Dentro de 5 minutos, para respetar el intervalo.",
+            "Solo después de que apruebes una tarjeta."
+          ],
+          "certa": 1,
+          "explica": "Una rutina nueva espera su horario. Para verla al momento, usa probar ahora.",
+          "ref": "s1"
+        },
+        {
+          "p": "Una rutina escribió la respuesta a un proveedor. ¿Qué pasa con el e-mail?",
+          "opcoes": [
+            "Sale de inmediato, porque la rutina fue aprobada.",
+            "Sale después de 30 minutos sin respuesta tuya.",
+            "Queda en borrador hasta que tú lo envíes.",
+            "Va al chat del grupo de bots."
+          ],
+          "certa": 2,
+          "explica": "Un correo que nace de una rutina nunca sale solo. Queda en borrador hasta que tú presiones enviar.",
+          "ref": "s3"
+        },
+        {
+          "p": "¿Por qué poner un filtro de remitente en la rutina del alias +pedidos?",
+          "opcoes": [
+            "Porque el alias es una etiqueta: cualquier persona puede escribirle.",
+            "Porque la rutina no lee adjuntos sin filtro.",
+            "Porque el filtro por asunto es más lento.",
+            "Porque sin filtro el alias deja de recibir los correos después de un tiempo."
+          ],
+          "certa": 0,
+          "explica": "Cualquiera puede escribir al alias. El filtro garantiza que solo la plataforma de la tienda active la rutina.",
+          "ref": "s3"
+        },
+        {
+          "p": "El uso semanal se está acabando el miércoles. ¿Qué haces primero?",
+          "opcoes": [
+            "Cambiar de inmediato a un plan mayor, que tiene más uso.",
+            "Borrar todos los bots y crearlos de nuevo desde cero.",
+            "Crear más rutinas para repartir el trabajo entre ellas a lo largo del día.",
+            "Pausar lo que no hace falta, espaciar horarios y acotar disparadores."
+          ],
+          "certa": 3,
+          "explica": "Primero mira quién gasta (uso por origen) y recorta el exceso. Un plan mayor, solo después.",
+          "ref": "s5"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumen de la clase",
+      "itens": [
+        {
+          "t": "Orden",
+          "texto": "Chat hasta que salga bien, skill, rutina."
+        },
+        {
+          "t": "6 partes",
+          "texto": "Bot, cuándo, fuentes, entrega, sin preguntar, si faltan datos."
+        },
+        {
+          "t": "Correo",
+          "texto": "Alias + filtro; la respuesta de una rutina se vuelve borrador."
+        },
+        {
+          "t": "Gasto",
+          "texto": "Pausa, espacia, acota."
+        }
+      ]
+    }
+  ]
+}

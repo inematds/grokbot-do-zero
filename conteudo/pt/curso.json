@@ -117,7 +117,7 @@
     "baixar_ics": "Baixar para o calendário (.ics)",
     "ind_estudo": "Estudo (aulas)",
     "ind_pratica": "Prática declarada",
-    "ind_nota": "Prática = exercícios que você marcou como feitos. A comprovação vem na prova da certificação.",
+    "ind_nota": "Prática = exercícios que você marcou como feitos.",
     "estudo": {
       "titulo": "Seu estudo",
       "continuar": "Continuar de onde parei",
@@ -255,7 +255,7 @@
         "icone": "nuvem",
         "col": 3,
         "lin": 3,
-        "detalhe": "Cada bot trabalha num computador na nuvem, com navegador e arquivos. Entra em sites que não têm app e segue trabalhando com o seu computador desligado."
+        "detalhe": "Os seus bots trabalham num computador na nuvem, o mesmo para todos, cada um na sua tela, com navegador e arquivos. Entra em sites que não têm app e segue trabalhando com o seu computador desligado."
       },
       {
         "id": "cartao",

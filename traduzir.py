@@ -19,7 +19,8 @@ PULA = {"slug", "id", "tipo", "icone", "href", "url", "mp4", "poster", "vtt", "e
         "vai", "nota",  # 7.5.1: simconversa ("vai" = id da próxima fala; "fim" é booleano)
         "termos", "video_ok", "video_erro",  # 7.11.15: termos do conferidor não se traduzem; a família já traz PT, EN e ES ("close / close-up / primer plano")
         "aceita", "mostra", "sufixo", "sistema", "arquivo",  # 7.14.19: simterm usa comandos/saídas do PT; simportao: nome do arquivo
-        "href_en", "href_es", "pagina"}  # 7.14.19: link por idioma em volta/lado_card; página do vídeo (videos.*.idiomas)
+        "href_en", "href_es", "pagina",
+        "pecas", "acende", "ligar", "de", "para"}  # 2026-12-07: ids do mapa e do fluxo (grokbot-do-zero: traduzidos quebravam o EN/ES); 7.14.19: link por idioma em volta/lado_card; página do vídeo (videos.*.idiomas)
 SE_SLUG = {"aula", "ref", "chave", "inicio"}  # pulados só quando o valor é slug ("filas", "fim_ruim"); "Aula" no ui traduz
 UI_PADRAO = {"aula": "Aula", "comecar": "Começar a aula", "nesta_vai": "Nesta aula você vai",
              "trocar_tema": "Trocar tema claro/escuro",

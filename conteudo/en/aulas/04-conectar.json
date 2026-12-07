@@ -1,0 +1,381 @@
+{
+  "slug": "conectar",
+  "num": 4,
+  "menu": "Apps",
+  "titulo": "Connect apps without handing over passwords",
+  "titulo_curto": "Connect without a password",
+  "minutos": 16,
+  "lead": "To organize your email, the bot needs to get into it. Do I give my password to an AI? No. In this lesson you connect email, calendar and Drive, and give access to the sites where you work, without the bot ever seeing a password.",
+  "objetivo": "connect email, calendar and Drive and ask what needs to be done by Friday, with @ for each app, without the bot replying to anything.",
+  "competencias": [
+    "conectar-apps-sem-senha",
+    "usar-cofre-e-assumir-controle"
+  ],
+  "pecas": [
+    "apps",
+    "computador",
+    "regras"
+  ],
+  "aprende": [
+    {
+      "t": "Connected app or site through the browser"
+    },
+    {
+      "t": "Connect email, calendar and Drive"
+    },
+    {
+      "t": "The vault and the steps only you do"
+    },
+    {
+      "t": "Connect only what the task needs"
+    }
+  ],
+  "hero_alt": "A woman approves on her phone the bot's access to her email, without typing a password in the chat.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Two paths, no password in the chat",
+      "sub": "Click Next step.",
+      "nos": [
+        {
+          "id": "pedido",
+          "titulo": "Task",
+          "sub": "needs a service",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Read email, check the calendar, log in to the supplier's site."
+        },
+        {
+          "id": "app",
+          "titulo": "App",
+          "sub": "connected",
+          "icone": "chip",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "The best path when it exists: the bot works directly with the data, faster and with fewer errors than clicking through screens. A tool outside the catalog with an AI connector (MCP server): ask the bot to connect using its address, or add a custom connector at the end of the catalog."
+        },
+        {
+          "id": "permissao",
+          "titulo": "Permission",
+          "sub": "not the password",
+          "icone": "check",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "You go to Google's own screen and accept. What gets saved is a permission; the bot uses your email without ever having the password."
+        },
+        {
+          "id": "site",
+          "titulo": "Site",
+          "sub": "no app",
+          "icone": "nuvem",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Supplier portal, bank, client platform: the bot logs in through the browser on its own computer, in the cloud."
+        },
+        {
+          "id": "cofre",
+          "titulo": "Vault",
+          "sub": "or manager",
+          "icone": "cadeado",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "On the login screen it looks, in this order: the Grok Bot vault, your connected password manager and, last, a secure form for you to type in. The password goes straight to the page; the bot doesn't see it and it doesn't stay in the chat."
+        },
+        {
+          "id": "sessao",
+          "titulo": "Session",
+          "sub": "stays open",
+          "icone": "relogio",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Once logged in, the session stays open on its computer. Next time, it goes straight in. All your bots use the same computer: if one logged in, they're all in."
+        },
+        {
+          "id": "controle",
+          "titulo": "You",
+          "sub": "take control",
+          "icone": "usuario",
+          "col": 2,
+          "lin": 3,
+          "detalhe": "Company login, passkey, captcha, bank confirmation on your phone: the bot hands the computer over to you. You do just that step and tell it to continue."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "pedido",
+          "para": "app",
+          "rot": "yes"
+        },
+        {
+          "de": "app",
+          "para": "permissao"
+        },
+        {
+          "de": "pedido",
+          "para": "site",
+          "rot": "no"
+        },
+        {
+          "de": "site",
+          "para": "cofre"
+        },
+        {
+          "de": "cofre",
+          "para": "sessao"
+        },
+        {
+          "de": "cofre",
+          "para": "controle",
+          "rot": "locks"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "pedido",
+            "app",
+            "permissao"
+          ],
+          "ligar": [
+            "pedido>app",
+            "app>permissao"
+          ],
+          "titulo": "Is there an app? Connect it.",
+          "texto": "Log in on the service itself, and only the permission is kept."
+        },
+        {
+          "acende": [
+            "pedido",
+            "site",
+            "cofre",
+            "sessao"
+          ],
+          "ligar": [
+            "pedido>site",
+            "site>cofre",
+            "cofre>sessao"
+          ],
+          "titulo": "No app? Browser and vault.",
+          "texto": "The password goes straight into the page, and the session stays open."
+        },
+        {
+          "acende": [
+            "cofre",
+            "controle"
+          ],
+          "ligar": [
+            "cofre>controle"
+          ],
+          "titulo": "A step only you can do.",
+          "texto": "Captcha or bank: you take control for that step only."
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Connect and use",
+      "sub": "Use the magnifying glass to find the part where you connect apps. The catalog has tabs by type, a search box, and a count of how many you've connected.",
+      "passos": [
+        {
+          "titulo": "Connect",
+          "texto": [
+            "Search for Gmail and add it. On the Google screen, sign in and accept. If it gets stuck, use reconnect on the app's record."
+          ]
+        },
+        {
+          "titulo": "Check the record",
+          "texto": [
+            "The account must show as connected. For read and write permissions, leave it on auto review. Repeat with your calendar and Drive."
+          ]
+        },
+        {
+          "titulo": "Use it with @",
+          "texto": [
+            "In the chat, type @ and pick the app. Or ask: \"add the Notion app\". A connected app works for all bots and never does more than your account can."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "What to save and what to never paste",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Vault",
+          "sub": "logins and contacts",
+          "icone": "cadeado",
+          "detalhe": "It's in Settings: logins, cards, and contacts. Add a hint (\"for store purchases\") and it picks the right one. You can import a CSV spreadsheet from your browser or password manager (under 5 MB, read on your computer); then delete the file, since it has the passwords in plain text. It works for all bots; a saved password is never shown again, not even to you."
+        },
+        {
+          "titulo": "Secrets",
+          "sub": "its own card",
+          "icone": "escudo",
+          "forte": true,
+          "detalhe": "API keys and other secrets: the bot asks for them through a card with a hidden field, outside the conversation. Never paste a password, code, or key in the regular chat."
+        },
+        {
+          "titulo": "Payment",
+          "sub": "save it or not",
+          "icone": "grafico",
+          "detalhe": "Heads up, this is the exception to the yes rule: with a card saved in the vault, the bot sees the number and can use it without asking each time. If you want to approve every purchase, don't save it: use the secure form without checking the option to store it."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The weekly summary, with @",
+      "sub": "Copy, adjust, and paste it in the main bot's chat. Type a real @ and pick the app from the list.",
+      "blocos": [
+        {
+          "rot": "File · 04-semana.txt (tag aula4)",
+          "icone": "calendario",
+          "conteudo": "Apps: @Gmail @Google Agenda @Google Drive\nI want: what I need to handle by Friday: clothing workshop deliveries on the calendar, carrier emails about problems, and items with fewer than 3 units in the inventory spreadsheet.\nLimit: read only; don't change anything."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check your weekly request",
+      "sub": "Three lines: which apps, what you want, and the limit.",
+      "arquivo": "semana.txt",
+      "rot": "Your request",
+      "modelo": "Apps: @…\nI want: …\nLimit: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Apps",
+            "I want",
+            "Limit"
+          ],
+          "min": 5
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "a limit with not, without or never",
+              "campo": "Limit",
+              "termos": [
+                "não / no / not / don't / do not",
+                "sem / sin / without",
+                "nunca / never",
+                "nada / nothing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} lines, with a clear limit",
+      "exemplo": "Apps: @Gmail @Google Drive\nI want: emails from customers complaining about delays this week, with each one's order from the spreadsheet.\nLimit: don't reply to anyone.",
+      "exemplo_errado": "Apps: @Gmail\nI want: organize everything."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: connected and no passwords",
+      "sub": "The third one is optional.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Connect",
+          "min": "10 min",
+          "texto": "Connect email, calendar and Drive from the catalog.",
+          "pronto": "each one's record shows the account as connected."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · The week",
+          "min": "10 min",
+          "texto": "Run your request through the checker and paste it in the main bot's chat.",
+          "pronto": "the checker says <b>OK: 3 linhas</b> and the answer lists what needs to be done by Friday, with no reply sent. No stock spreadsheet? Take that part out of the request."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · A site with no app",
+          "min": "15 min",
+          "texto": "Save the login for a website you use in the vault and ask the bot to check something there.",
+          "pronto": "it brings back the information, and the password never shows up in the chat."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "When you connect Gmail, what gets saved?",
+          "opcoes": [
+            "Your Google password, encrypted.",
+            "A copy of all your emails, saved on the bot's computer.",
+            "A permission you gave on the Google screen.",
+            "Nothing: you sign in again every time."
+          ],
+          "certa": 2,
+          "explica": "You sign in to Google, not to Grok Bot. What stays is the permission; the password never goes through the bot.",
+          "ref": "s1"
+        },
+        {
+          "p": "The bot needs an API key. Where do you put it?",
+          "opcoes": [
+            "In the secret card it shows you, with the hidden field.",
+            "In the chat, since it's private.",
+            "In a file on Drive.",
+            "In memory, with \"remember that\"."
+          ],
+          "certa": 0,
+          "explica": "Secrets go in their own card, which keeps the value out of the conversation. Never in the regular chat.",
+          "ref": "s3"
+        },
+        {
+          "p": "Does splitting work across different bots protect one site from another?",
+          "opcoes": [
+            "Yes, each bot has its own vault.",
+            "Yes, if each one has a different name and photo in the dashboard.",
+            "Only on the phone.",
+            "No: they all share the computer, the sessions, and the vault."
+          ],
+          "certa": 3,
+          "explica": "Splitting keeps things organized, but it's not a security barrier. What protects you is the rules and connecting only what's needed.",
+          "ref": "s1"
+        },
+        {
+          "p": "The bank's website asks for a confirmation on your phone. What happens?",
+          "opcoes": [
+            "The bot skips the confirmation.",
+            "The bot hands over the computer and you take control just for that step.",
+            "The bot gives up on the task.",
+            "The bot asks you to type the code you received in the regular chat."
+          ],
+          "certa": 1,
+          "explica": "Captcha, company login, or bank: you do the step and tell it to continue.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "App first",
+          "texto": "Faster; it saves a permission, not a password."
+        },
+        {
+          "t": "Vault",
+          "texto": "For sites with no app; the password goes straight into the page."
+        },
+        {
+          "t": "Never in the chat",
+          "texto": "Password, code, or key: only in the card."
+        },
+        {
+          "t": "Minimum",
+          "texto": "Connect only what the task needs; start with reading."
+        }
+      ]
+    }
+  ]
+}

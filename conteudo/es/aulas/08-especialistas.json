@@ -1,0 +1,366 @@
+{
+  "slug": "especialistas",
+  "num": 8,
+  "menu": "Equipo",
+  "titulo": "Tu equipo de especialistas",
+  "titulo_curto": "Especialistas",
+  "minutos": 15,
+  "lead": "La segunda semana, Lia notó que el mismo bot respondía a clientes y se ocupaba del inventario, y empezó a mezclar las dos cosas. Un bot por trabajo lo resuelve, porque cada uno tiene su propia memoria. En esta clase decides qué especialistas necesita tu negocio y creas el primero.",
+  "objetivo": "crear el primer especialista con el primer mensaje completo y probarlo con un trabajo antiguo antes de soltarlo.",
+  "competencias": [
+    "decidir-especialistas",
+    "criar-e-testar-especialista"
+  ],
+  "pecas": [
+    "especialistas",
+    "principal",
+    "memoria"
+  ],
+  "aprende": [
+    {
+      "t": "Por qué varios bots: la memoria"
+    },
+    {
+      "t": "Cuándo un trabajo merece un bot"
+    },
+    {
+      "t": "Crear, probar y darle una cara"
+    },
+    {
+      "t": "Lo que comparten los bots"
+    }
+  ],
+  "hero_alt": "Dueña de negocio señala una de tres tarjetas de colores en un tablero, cada una una función.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Del principal al primer especialista",
+      "sub": "Haz clic en Siguiente paso.",
+      "nos": [
+        {
+          "id": "principal",
+          "titulo": "Principal",
+          "sub": "empieza aquí",
+          "icone": "robo",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Todo empieza en el principal: es tu punto de contacto y reparte el trabajo."
+        },
+        {
+          "id": "repete",
+          "titulo": "¿Se repite?",
+          "sub": "fuentes, reglas, hora",
+          "icone": "relogio",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Cuando un tipo de encargo vuelve siempre, con sus propias fuentes, reglas u horario, merece un bot propio."
+        },
+        {
+          "id": "cria",
+          "titulo": "Crea",
+          "sub": "1.er mensaje",
+          "icone": "caneta",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Botón + en la barra lateral, elige forma, color y nombre. El primer mensaje le da el trabajo y le pide que lo recuerde. Atajo: pídele al principal \"crea un bot que se encargue de…\" y revisa el primer mensaje."
+        },
+        {
+          "id": "testa",
+          "titulo": "Prueba",
+          "sub": "trabajo antiguo",
+          "icone": "lupa",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Dale un trabajo que ya hiciste (la reposición de hace dos meses) y compara. Donde no coincida, corrige y pídele que lo recuerde."
+        },
+        {
+          "id": "rascunho",
+          "titulo": "Borrador",
+          "sub": "1 a 2 semanas",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Él prepara todo y tú revisas. Cuando acierte siempre en un tipo de tarea, crea una regla para que lo haga solo. La autonomía se gana poco a poco."
+        },
+        {
+          "id": "proximo",
+          "titulo": "Siguiente",
+          "sub": "uno a la vez",
+          "icone": "camadas",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "No armes cinco bots el primer día. Uno, dos semanas, ajusta, y solo entonces el siguiente."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "principal",
+          "para": "repete"
+        },
+        {
+          "de": "repete",
+          "para": "cria",
+          "rot": "sí"
+        },
+        {
+          "de": "cria",
+          "para": "testa"
+        },
+        {
+          "de": "testa",
+          "para": "rascunho"
+        },
+        {
+          "de": "rascunho",
+          "para": "proximo"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "principal",
+            "repete"
+          ],
+          "ligar": [
+            "principal>repete"
+          ],
+          "titulo": "¿Por qué separar?",
+          "texto": "Cada bot tiene su propia memoria. Un bot solo de inventario acumula todo sobre inventario; si también escribe posts, mezcla."
+        },
+        {
+          "acende": [
+            "repete",
+            "cria",
+            "testa"
+          ],
+          "ligar": [
+            "repete>cria",
+            "cria>testa"
+          ],
+          "titulo": "Crea y prueba.",
+          "texto": "Como harías con una persona nueva: trabajo ya hecho, comparar, corregir."
+        },
+        {
+          "acende": [
+            "testa",
+            "rascunho",
+            "proximo"
+          ],
+          "ligar": [
+            "testa>rascunho",
+            "rascunho>proximo"
+          ],
+          "titulo": "Confianza poco a poco.",
+          "texto": "Borrador primero, regla después, un bot a la vez."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Especialistas que caben en un negocio pequeño",
+      "sub": "Toca cada bloque. Empieza por el que te quita la tarea que más odias y que más se repite.",
+      "nos": [
+        {
+          "titulo": "Atención al cliente",
+          "sub": "sin responder",
+          "icone": "megafone",
+          "detalhe": "Lee las preguntas que llegan por el sitio web y por correo y deja lista la respuesta, con el enlace de la prenda correcta. Quien envía eres tú."
+        },
+        {
+          "titulo": "Inventario",
+          "sub": "sin pedir",
+          "icone": "arquivo",
+          "forte": true,
+          "detalhe": "Compara la hoja de cálculo con las ventas del sitio y prepara la reposición de las prendas que se acaban. No manda el pedido al taller. Fue el primero de Lia: ella se enteraba de la prenda agotada solo cuando la clienta reclamaba."
+        },
+        {
+          "titulo": "Vitrina",
+          "sub": "sin publicar",
+          "icone": "caneta",
+          "detalhe": "Elige las prendas nuevas de la semana y escribe los textos de las fotos con el tono de la tienda. Quien publica eres tú."
+        },
+        {
+          "titulo": "Cobranza",
+          "sub": "sin cobrar",
+          "icone": "grafico",
+          "detalhe": "Lista los pedidos con pago pendiente desde hace más de 2 días y escribe el recordatorio para cada cliente. Quien lo envía eres tú."
+        }
+      ],
+      "legenda": "Ninguno termina la acción por su cuenta: el último paso, el que tiene consecuencias, siempre es tuyo."
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "El primer mensaje de un especialista",
+      "sub": "Pégalo en el chat del bot nuevo, justo después de crearlo.",
+      "blocos": [
+        {
+          "rot": "Archivo · 08-especialista.txt (tag aula8)",
+          "icone": "robo",
+          "conteudo": "Nombre: Bia / Inventario\nTrabajo: cuidar el inventario de la tienda: comparar la hoja de cálculo con las ventas del sitio y preparar la reposición.\nFuentes: la hoja de inventario, la hoja de pedidos y la lista de precios del taller de confección en Drive.\nCómo entregar: cada lunes, las prendas con menos de 3 unidades y un borrador del pedido de reposición.\nNunca: enviar el pedido al taller ni cambiar precios.\nRecuerda: este es tu trabajo fijo; úsalo en todo encargo de inventario de aquí en adelante."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Revisa el primer mensaje",
+      "sub": "Seis líneas. El nombre lleva la función después de una barra, para que encuentres el bot de un vistazo.",
+      "arquivo": "especialista.txt",
+      "rot": "Tu primer mensaje",
+      "modelo": "Nombre: … / …\nTrabajo: …\nFuentes: …\nCómo entregar: …\nNunca: …\nRecuerda: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Nombre",
+            "Trabajo",
+            "Fuentes",
+            "Cómo entregar",
+            "Nunca",
+            "Recuerda"
+          ],
+          "min": 5
+        }
+      ],
+      "ok": "OK: {n} líneas, trabajo y frontera escritos",
+      "exemplo": "Nombre: Téo / Ventas\nTrabajo: responder los contactos nuevos del sitio.\nFuentes: el formulario del sitio y mi agenda.\nCómo entregar: borradores en el chat cada mañana.\nNunca: enviar nada ni dar descuentos.\nRecuerda: este es tu trabajo fijo de aquí en adelante.",
+      "exemplo_errado": "Nombre: Bot\nTrabajo: ayudar en todo."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Qué comparten los bots y qué no",
+      "sub": "Haz clic en cada bloque. Esto decide dónde van los candados.",
+      "nos": [
+        {
+          "titulo": "Comparten",
+          "sub": "casi todo",
+          "icone": "camadas",
+          "detalhe": "La computadora en la nube (archivos y sesiones abiertas), las apps conectadas, la bóveda y la biblioteca de skills."
+        },
+        {
+          "titulo": "No",
+          "sub": "la memoria",
+          "icone": "memoria",
+          "detalhe": "Cada uno tiene la suya, salvo pocos datos como tu nombre y tu zona horaria."
+        },
+        {
+          "titulo": "Entonces",
+          "sub": "reglas, no bots",
+          "icone": "cadeado",
+          "forte": true,
+          "detalhe": "Separar ordena, pero no protege: si el bot de vitrina entró al banco, el de inventario también está dentro. Los límites se ponen con reglas."
+        },
+        {
+          "titulo": "Cara",
+          "sub": "y orden",
+          "icone": "usuario",
+          "detalhe": "En el panel, haz clic en la foto: elige forma y color, genera un avatar describiéndolo o sube una imagen. Fija los más usados, agrúpalos en secciones y oculta el resto (un bot oculto sigue trabajando)."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Práctica: el primer especialista",
+      "sub": "Hazlo en orden.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · El equipo en papel",
+          "min": "10 min",
+          "texto": "Escribe el principal y uno o dos especialistas, un trabajo cada uno.",
+          "pronto": "cada especialista tiene una frase de trabajo y una frontera (lo que nunca hace)."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · Crea y prueba",
+          "min": "25 min",
+          "texto": "Pasa el primer mensaje por el verificador, crea el bot y dale un trabajo que tú ya hiciste.",
+          "pronto": "el verificador dice <b>OK: 6 linhas</b>, el bot aparece en la barra con nombre y función, y comparaste su resultado con el tuyo."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · El segundo",
+          "min": "20 min",
+          "texto": "Después de una o dos semanas con el primero acertando, crea el segundo especialista de la misma forma. El proyecto final de la clase 11 pide dos.",
+          "pronto": "la barra lateral muestra el principal y dos especialistas, cada uno con un solo trabajo."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Pon a prueba lo que aprendiste",
+      "sub": "La explicación aparece después de tu respuesta.",
+      "perguntas": [
+        {
+          "p": "¿Por qué varios bots funcionan mejor que uno solo?",
+          "opcoes": [
+            "Porque gastan menos uso.",
+            "Porque cada uno tiene su memoria y se vuelve bueno en su trabajo.",
+            "Porque cada uno tiene su bóveda de contraseñas separada y protegida.",
+            "Porque el principal no puede usar apps."
+          ],
+          "certa": 1,
+          "explica": "La memoria es por bot. Un bot que hace todo mezcla temas que no tienen nada que ver.",
+          "ref": "s1"
+        },
+        {
+          "p": "¿Cuándo un tipo de encargo merece un bot propio?",
+          "opcoes": [
+            "Desde el primer día, para tener el equipo armado.",
+            "Cuando quieras un avatar diferente.",
+            "Cuando vuelve siempre, con fuentes, reglas u horario propios.",
+            "Nunca: el principal hace todo."
+          ],
+          "certa": 2,
+          "explica": "Empieza en el principal. Cuando un encargo se repite con su propia forma, se gana un bot.",
+          "ref": "s1"
+        },
+        {
+          "p": "El bot de contenido entró al sitio del banco. El bot de facturas…",
+          "opcoes": [
+            "también está dentro: los bots comparten la computadora y las sesiones.",
+            "no está, porque cada bot trabaja en una computadora solo suya, separada.",
+            "solo entra si le vuelves a dar la contraseña.",
+            "pierde el acceso al banco."
+          ],
+          "certa": 0,
+          "explica": "Las sesiones y la bóveda se comparten. Separar bots no es barrera; las reglas sí.",
+          "ref": "s5"
+        },
+        {
+          "p": "¿Cómo probar un especialista nuevo?",
+          "opcoes": [
+            "Dejarlo trabajar solo una semana y ver.",
+            "Pedirle que evalúe su propio trabajo y se ponga una calificación.",
+            "Crear otro bot igual y comparar los dos.",
+            "Darle un trabajo que ya hiciste y compararlo con el tuyo."
+          ],
+          "certa": 3,
+          "explica": "Como con una persona nueva: trabajo conocido, comparación, corrección. Después, una o dos semanas en borrador.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumen de la clase",
+      "itens": [
+        {
+          "t": "Inicio",
+          "texto": "Principal; un especialista a la vez."
+        },
+        {
+          "t": "1.er mensaje",
+          "texto": "Trabajo, fuentes, entrega, nunca, recuerda."
+        },
+        {
+          "t": "Prueba",
+          "texto": "Trabajo antiguo; después borrador."
+        },
+        {
+          "t": "Freno",
+          "texto": "Reglas, no bots separados."
+        }
+      ]
+    }
+  ]
+}

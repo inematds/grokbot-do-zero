@@ -1,0 +1,362 @@
+{
+  "slug": "computador-celular",
+  "num": 10,
+  "menu": "Phone",
+  "titulo": "The bot's computer and your phone",
+  "titulo_curto": "Computer and phone",
+  "minutos": 15,
+  "lead": "Lia is at the bus stop and wants to know how the morning went on the marketplace where the store also sells. The marketplace has no connected app. She talks to the bot on her phone, and it logs into the dashboard through its own computer's browser. In this lesson you learn to watch that computer, when to take control and how to carry your team in your pocket.",
+  "objetivo": "sign in to the phone app with the same account, dictate a request to the main bot away from the office and open its computer to watch it work.",
+  "competencias": [
+    "acompanhar-computador-do-bot",
+    "delegar-pelo-celular"
+  ],
+  "pecas": [
+    "computador",
+    "voce"
+  ],
+  "aprende": [
+    {
+      "t": "Watch the bot's computer live"
+    },
+    {
+      "t": "When to take control"
+    },
+    {
+      "t": "Purchases with a request card"
+    },
+    {
+      "t": "The phone: voice, shortcuts, and the device's apps"
+    }
+  ],
+  "hero_alt": "A man walks down the street talking to the bot on his phone, in voice mode.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "A voice request, from the street",
+      "sub": "Click Next step.",
+      "nos": [
+        {
+          "id": "voz",
+          "titulo": "Voice",
+          "sub": "from the phone",
+          "icone": "megafone",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Microphone to dictate, or the wave button to talk by voice. On iPhone, you can call it with a Siri shortcut or the Action button."
+        },
+        {
+          "id": "site",
+          "titulo": "Site",
+          "sub": "no app",
+          "icone": "nuvem",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "The bot opens the marketplace dashboard in its computer's browser. The first time, it uses the login from the vault; after that, the session is already open."
+        },
+        {
+          "id": "trava",
+          "titulo": "Stuck?",
+          "sub": "captcha, bank",
+          "icone": "cadeado",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Company login, access key, a captcha it can't solve, QR code, bank confirmation: it tells you in the chat and hands you the computer."
+        },
+        {
+          "id": "controle",
+          "titulo": "You",
+          "sub": "take control",
+          "icone": "usuario",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Open its computer and take control. The mouse and keyboard are yours, inside the bot's screen. Do just that one step, let go, and tell it in the chat to continue. You can do it from your phone."
+        },
+        {
+          "id": "resposta",
+          "titulo": "Answer",
+          "sub": "in the chat",
+          "icone": "chat",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "\"7 sales came in; two customers asked about size M, with no reply.\" If the site asks to verify again, it stops and tells you, instead of trying to get around it."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "voz",
+          "para": "site"
+        },
+        {
+          "de": "site",
+          "para": "trava",
+          "rot": "sometimes"
+        },
+        {
+          "de": "trava",
+          "para": "controle"
+        },
+        {
+          "de": "controle",
+          "para": "resposta",
+          "rot": "continues"
+        },
+        {
+          "de": "site",
+          "para": "resposta",
+          "rot": "ok"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "voz",
+            "site"
+          ],
+          "ligar": [
+            "voz>site"
+          ],
+          "titulo": "You ask from anywhere.",
+          "texto": "The work happens in the cloud, not on your phone."
+        },
+        {
+          "acende": [
+            "site",
+            "trava",
+            "controle"
+          ],
+          "ligar": [
+            "site>trava",
+            "trava>controle"
+          ],
+          "titulo": "Only the step it can't do.",
+          "texto": "You take over, do it, and let go."
+        },
+        {
+          "acende": [
+            "controle",
+            "resposta"
+          ],
+          "ligar": [
+            "controle>resposta",
+            "site>resposta"
+          ],
+          "titulo": "The answer arrives.",
+          "texto": "It reads email access codes itself, from the connected email or its own email."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "The cloud computer and yours",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Watch live",
+          "sub": "in the panel",
+          "icone": "play",
+          "detalhe": "In the bot's panel, under activity, you'll find its computer and its status (sleeping, working, connecting). Open it to see the desktop and the browser: clicks, typing, pages. You can close everything, even your own computer: the work keeps going in the cloud."
+        },
+        {
+          "titulo": "One machine",
+          "sub": "separate screens",
+          "icone": "camadas",
+          "detalhe": "All bots use the same computer, each on its own screen, at the same time. Sessions, files and passwords are shared: they are screens to work on, not separate vaults."
+        },
+        {
+          "titulo": "Shopping",
+          "sub": "order card",
+          "icone": "check",
+          "detalhe": "\"Find packing tape, a box of 12 rolls, delivered by Friday.\" Cards come back with photos and why each fits; once you choose, an order card shows store, items, address, payment and total. Canceling costs nothing."
+        },
+        {
+          "titulo": "YOUR computer",
+          "sub": "never allow",
+          "icone": "escudo",
+          "forte": true,
+          "detalhe": "A bot may ask to run something on the computer in front of you. In Settings, computer section: always ask (the default), always allow or never allow. Our advice: never, unless you have a concrete reason."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "A request to make from the street",
+      "sub": "Read it aloud into the microphone, in your own words.",
+      "blocos": [
+        {
+          "rot": "File · 10-pedidos-voz.txt (tag aula10)",
+          "icone": "megafone",
+          "conteudo": "Where I am: at the bus stop, with just my phone.\nRequest: log into the dashboard of the marketplace where the store sells and tell me how many sales came in today and whether any customer asked a question that still has no reply.\nLimit: don't answer any question; just bring me their text.\nLet me know when: you finish, or if the site asks to confirm access."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check your voice request",
+      "sub": "Before you leave, write the request with the 4 lines. On the street, just speak.",
+      "arquivo": "pedido-voz.txt",
+      "rot": "Your request",
+      "modelo": "Where I am: …\nRequest: …\nLimit: …\nLet me know when: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Where I am",
+            "Request",
+            "Limit",
+            "Let me know when"
+          ],
+          "min": 6
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "a limit with not, without or never",
+              "campo": "Limit",
+              "termos": [
+                "não / no / not / don't / do not",
+                "sem / sin / without",
+                "nunca / never",
+                "nada / nothing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} lines, with a clear limit",
+      "exemplo": "Where I am: in the car, with only my phone.\nRequest: check if the garment maker replied about the delay and summarize.\nLimit: don't reply to the garment maker.\nLet me know when: you finish or if you need me.",
+      "exemplo_errado": "Request: fix the delay.\nLimit: whatever it takes."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "The team in your pocket",
+      "sub": "Tap each block. Dec/2026.",
+      "nos": [
+        {
+          "titulo": "The app",
+          "sub": "same account",
+          "icone": "usuario",
+          "detalhe": "iPhone with iOS 18 or newer, or Android 9 or newer. Same bots, chats, routines and computer, on the same plan, with no extra charge. You can approve cards, watch the computer and pause routines."
+        },
+        {
+          "titulo": "Phone apps",
+          "sub": "with the app open",
+          "icone": "calendario",
+          "detalhe": "Phone only: read and edit the phone's calendar (it never invites anyone), find a contact, set an alarm or timer and, on iPhone, reminders. Authorize each phone app in the connect apps section. On Mac there is something similar: messages, notes, reminders, calendar and contacts."
+        },
+        {
+          "titulo": "On X",
+          "sub": "outside the EU",
+          "icone": "chat",
+          "detalhe": "You can talk to the bots through X chat or tag the bot in a post (\"summarize this thread\"). It requires your X account linked to your Grok account and doesn't work with European Union accounts. Each request uses up usage."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: from the street",
+      "sub": "Do them in order.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "S1 · Install",
+          "min": "5 min",
+          "texto": "Install Grok Bot from your phone's app store, if you haven't yet, and sign in with the same account.",
+          "pronto": "the same bots and chats show up on your phone."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · Dictate and watch",
+          "min": "15 min",
+          "texto": "Run the request through the checker. Away from the office, dictate it to the main bot and open its computer.",
+          "pronto": "the checker says <b>OK: 4 lines</b> and you watched the bot's browser working, live, on your phone."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · Your computer",
+          "min": "2 min",
+          "texto": "In Settings, computer section, find the option for running on this computer.",
+          "pronto": "the option is set to never allow (or you have a concrete, written reason for another one)."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "The site asks for a captcha the bot can't solve. What do you do?",
+          "opcoes": [
+            "Send the password through the chat.",
+            "Take control, solve only the captcha, and tell it to continue.",
+            "Turn off the bot's computer.",
+            "Ask it to try to get around the check some other way."
+          ],
+          "certa": 1,
+          "explica": "You do only the step it can't and hand it back. Never get around a check.",
+          "ref": "s1"
+        },
+        {
+          "p": "You closed your laptop. What happens to the bot's work?",
+          "opcoes": [
+            "It stops and starts again when you open it.",
+            "It moves to your phone.",
+            "It keeps going on the cloud computer.",
+            "It's canceled after 30 minutes."
+          ],
+          "certa": 2,
+          "explica": "The bot's computer is in the cloud. Closing yours changes nothing for it.",
+          "ref": "s2"
+        },
+        {
+          "p": "What's the recommendation for letting the bot run things on YOUR computer?",
+          "opcoes": [
+            "Never allow it, unless you have a concrete reason.",
+            "Always allow, to save time.",
+            "Always ask, which is the default.",
+            "Allow it only at night."
+          ],
+          "certa": 0,
+          "explica": "Its work happens in the cloud. Open your computer to it only with a clear reason.",
+          "ref": "s2"
+        },
+        {
+          "p": "In guided shopping (product search), what comes before any charge?",
+          "opcoes": [
+            "The bot's auto review, which checks the amount before paying.",
+            "The plan's weekly usage.",
+            "The open session on the website.",
+            "The request card, which waits for you to pay or cancel."
+          ],
+          "certa": 3,
+          "explica": "The order card shows store, items, address and total, and waits for you to pay or cancel. Remember the exception from lesson 4: a card saved in the vault can be used by the bot without asking each time.",
+          "ref": "s2"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Computer",
+          "texto": "Look whenever you want; take over only the step it can't do."
+        },
+        {
+          "t": "Sites",
+          "texto": "Vault and open session."
+        },
+        {
+          "t": "Your PC",
+          "texto": "Closed to the bots."
+        },
+        {
+          "t": "Phone",
+          "texto": "Ask from anywhere."
+        }
+      ]
+    }
+  ]
+}

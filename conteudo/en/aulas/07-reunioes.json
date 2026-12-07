@@ -1,0 +1,325 @@
+{
+  "slug": "reunioes",
+  "num": 7,
+  "menu": "Meetings",
+  "titulo": "The bot in your meetings",
+  "titulo_curto": "Meetings",
+  "minutos": 15,
+  "lead": "The call with the clothing maker ends and Lia doesn't need to remember anything: what each side promised is already in the chat, with dates. The day before, the bot gathered what was pending. In this lesson you bring the bot into your video meetings, with a notice to attendees and without it sending anything on its own.",
+  "objetivo": "ask the bot to prepare a meeting, bring it in to take notes while letting attendees know, and ask for the follow-up email as a draft.",
+  "competencias": [
+    "preparar-reuniao-com-bot",
+    "usar-bot-anotador"
+  ],
+  "pecas": [
+    "principal",
+    "apps",
+    "rotinas",
+    "cartao"
+  ],
+  "aprende": [
+    {
+      "t": "Before: the prep on one page"
+    },
+    {
+      "t": "During: join, take notes and reply in the chat"
+    },
+    {
+      "t": "After: summary, follow-up and deadlines"
+    },
+    {
+      "t": "When not to bring the bot"
+    }
+  ],
+  "hero_alt": "Woman on a video call while the assistant takes notes in a window beside it.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "A meeting with the bot",
+      "sub": "Works with Google Meet, Zoom and Microsoft Teams, on plans that include meetings (Dec 2026: Super, Ultra, Team and Enterprise). Click Next step.",
+      "nos": [
+        {
+          "id": "antes",
+          "titulo": "Before",
+          "sub": "the prep",
+          "icone": "calendario",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "\"For tomorrow's call with the clothing maker: what I ordered last time, what has arrived and what's missing, in bullet points.\" It pulls together the calendar, the latest emails and the orders spreadsheet."
+        },
+        {
+          "id": "entra",
+          "titulo": "Joins",
+          "sub": "with a card",
+          "icone": "check",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Paste the meeting link in the chat and ask it to join and take notes. A card appears: approve it. The meeting organizer has to let it in, like any guest."
+        },
+        {
+          "id": "durante",
+          "titulo": "During",
+          "sub": "takes notes and replies",
+          "icone": "chat",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "It joins with a name that says whose it is and that it's transcribing. Called by name in the meeting chat, it replies there. In Zoom, a private message gets a private reply. A request for something it shouldn't give: it doesn't give it and lets you know."
+        },
+        {
+          "id": "depois",
+          "titulo": "After",
+          "sub": "summary and tasks",
+          "icone": "lista",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Summary and tasks in the chat; a long report goes to a page. You can ask for the summary or transcript of any past meeting."
+        },
+        {
+          "id": "seguimento",
+          "titulo": "Follow-up",
+          "sub": "draft",
+          "icone": "enviar",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "\"Write the clothing maker a summary of what we agreed today, with the deliveries and dates. Leave it as a draft.\""
+        },
+        {
+          "id": "prazos",
+          "titulo": "Deadlines",
+          "sub": "with your yes",
+          "icone": "alvo",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "\"Put the delivery dates the clothing maker promised on the calendar.\" With a rule to ask before creating events, a card shows up; you approve it."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "antes",
+          "para": "entra"
+        },
+        {
+          "de": "entra",
+          "para": "durante"
+        },
+        {
+          "de": "durante",
+          "para": "depois"
+        },
+        {
+          "de": "depois",
+          "para": "seguimento"
+        },
+        {
+          "de": "seguimento",
+          "para": "prazos"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "antes"
+          ],
+          "ligar": [],
+          "titulo": "Before.",
+          "texto": "Two minutes of prep change the conversation. Did it work? Make it a skill and a routine: the day before every supplier meeting."
+        },
+        {
+          "acende": [
+            "antes",
+            "entra",
+            "durante"
+          ],
+          "ligar": [
+            "antes>entra",
+            "entra>durante"
+          ],
+          "titulo": "During.",
+          "texto": "Always say at the start that your assistant is taking notes. It's respectful, and in Europe it's required."
+        },
+        {
+          "acende": [
+            "durante",
+            "depois",
+            "seguimento",
+            "prazos"
+          ],
+          "ligar": [
+            "durante>depois",
+            "depois>seguimento",
+            "seguimento>prazos"
+          ],
+          "titulo": "After.",
+          "texto": "Anything that sends or changes your calendar waits for your yes."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Before, during and after",
+      "sub": "Copy it into the bot's chat and adjust it to your meeting. The after line also works for the manual (lesson 3): every summary comes out in the same order.",
+      "blocos": [
+        {
+          "rot": "File · 07-reuniao.txt (tag aula7)",
+          "icone": "calendario",
+          "conteudo": "Before: the day before, remind me what I asked the garment maker in our last conversation and which pieces are late.\nDuring: just take notes; reply in the meeting chat only if I call you by name.\nAfter: a list of what each side promised, with dates; the summary email to the garment maker stays as a draft.\nNotice to attendees: I open the meeting saying my assistant is taking notes."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check your meeting plan",
+      "sub": "Four lines. The notice to attendees is not optional.",
+      "arquivo": "reuniao.txt",
+      "rot": "Your plan",
+      "modelo": "Before: …\nDuring: …\nAfter: …\nNotice to attendees: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Before",
+            "During",
+            "After",
+            "Notice to attendees"
+          ],
+          "min": 10
+        }
+      ],
+      "ok": "OK: {n} parts, with the notice to attendees",
+      "exemplo": "Before: the day before, what I agreed with the collection photographer and what is still missing.\nDuring: just take notes; reply when I call you.\nAfter: the photo delivery dates and the summary email as a draft.\nNotice to attendees: I say at the start that the assistant is taking notes.",
+      "exemplo_errado": "Before: prepare.\nDuring: take notes on everything."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Dashboard, automatic, pitfalls and when not to bring it",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Panel",
+          "sub": "upcoming meetings",
+          "icone": "camadas",
+          "detalhe": "In the bot's dashboard, under activity, you see upcoming meetings with a countdown. In each one's menu: turn off interactivity (it only listens and takes notes, great with a new client), cancel, or remove it from the meeting."
+        },
+        {
+          "titulo": "Automatic",
+          "sub": "by routine",
+          "icone": "relogio",
+          "detalhe": "Ask it to join a meeting or a series, or create a routine: \"join every client meeting and take notes\". Note: when it joins by routine, it takes notes but does not reply in the meeting chat."
+        },
+        {
+          "titulo": "Snags",
+          "sub": "3 common",
+          "icone": "x",
+          "forte": true,
+          "detalhe": "Stuck in the waiting room: the organizer needs to admit it. Wrong link: check the time under upcoming meetings in the dashboard. A request made from a meeting room's device counts as a request from the room, not from a person."
+        },
+        {
+          "titulo": "Cross-check",
+          "sub": "several meetings",
+          "icone": "lupa",
+          "detalhe": "Since it keeps everything, ask: \"what did we promise this supplier in the last month and what is still pending?\". Great before renewing a contract."
+        },
+        {
+          "titulo": "When not",
+          "sub": "sensitive topic",
+          "icone": "x",
+          "detalhe": "Bring the bot to work meetings with decisions and tasks. Very sensitive conversations (personal, legal) happen without it: turning off interactivity only silences the bot, it keeps taking notes."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: the next meeting",
+      "sub": "No plan with meetings? Do only E1. No one to meet with? Open a meeting of your own and join from your phone as a second attendee.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · The prep",
+          "min": "10 min",
+          "texto": "Run your plan through the checker. The day before your next meeting, ask for the prep on one page.",
+          "pronto": "the checker says <b>OK: 4 parts</b> and the page lists who is coming and what is pending."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · Take notes and follow up",
+          "min": "20 min",
+          "texto": "Bring the bot to take notes, tell the attendees, and at the end ask for the follow-up email.",
+          "pronto": "the summary arrives in the chat with decisions and tasks, and the email is a draft, not sent."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "The bot got stuck in the waiting room. Why?",
+          "opcoes": [
+            "The link was for last week's meeting, at a different time.",
+            "The meeting organizer has not let it in yet.",
+            "Interactivity was turned off.",
+            "The card expired after 30 minutes."
+          ],
+          "certa": 1,
+          "explica": "The bot joins as a guest: the organizer needs to admit it. If it is not your meeting, tell the organizer.",
+          "ref": "s4"
+        },
+        {
+          "p": "The bot joined the meeting through a routine. You ask something in the meeting chat. What happens?",
+          "opcoes": [
+            "It replies in the meeting chat.",
+            "It replies by private message.",
+            "It takes notes, but doesn't answer.",
+            "It leaves the meeting."
+          ],
+          "certa": 2,
+          "explica": "The routine only takes notes. To ask it things during the call, ask it to join that specific meeting.",
+          "ref": "s4"
+        },
+        {
+          "p": "Which meeting is better without the bot?",
+          "opcoes": [
+            "A sensitive talk about an employee.",
+            "The weekly team meeting.",
+            "A meeting with a supplier to set deadlines.",
+            "A client meeting that produces tasks."
+          ],
+          "certa": 0,
+          "explica": "Very sensitive topics (personal, legal) go without the bot. Turning off interactivity only silences the bot: it keeps taking notes.",
+          "ref": "s4"
+        },
+        {
+          "p": "What must you do when the bot takes notes in a meeting?",
+          "opcoes": [
+            "Turn off interactivity.",
+            "Record video of the meeting.",
+            "Always use Zoom.",
+            "Tell the attendees at the start."
+          ],
+          "certa": 3,
+          "explica": "Everyone should know an assistant is taking notes. In some places, like the European Union, the law requires it.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Before",
+          "texto": "Prep on one page."
+        },
+        {
+          "t": "During",
+          "texto": "Link, approval, notice to attendees."
+        },
+        {
+          "t": "After",
+          "texto": "Summary, draft email, deadlines with your yes."
+        }
+      ]
+    }
+  ]
+}

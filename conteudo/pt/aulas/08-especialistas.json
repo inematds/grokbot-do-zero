@@ -5,7 +5,7 @@
   "titulo": "A sua equipe de especialistas",
   "titulo_curto": "Especialistas",
   "minutos": 15,
-  "lead": "Um assistente que faz tudo acaba fazendo tudo mais ou menos. Três bots, cada um com um trabalho só, fazem bem feito, porque cada um só pensa naquilo. Nesta aula você decide quais especialistas o seu negócio precisa e cria o primeiro: o da tarefa que você mais odeia.",
+  "lead": "Na segunda semana, a Lia notou: o mesmo bot respondia cliente e cuidava do estoque, e começou a misturar os dois. Um bot por trabalho resolve, porque cada um tem a sua memória. Nesta aula você decide quais especialistas o seu negócio precisa e cria o primeiro.",
   "objetivo": "criar o primeiro especialista com a primeira mensagem completa e testá-lo com um trabalho antigo antes de soltá-lo.",
   "competencias": [
     "decidir-especialistas",
@@ -161,10 +161,10 @@
       "sub": "Clique em cada bloco. Comece pelo que tira a tarefa que você mais odeia e mais se repete.",
       "nos": [
         {
-          "titulo": "Vendas",
-          "sub": "sem enviar",
+          "titulo": "Atendimento",
+          "sub": "sem responder",
           "icone": "megafone",
-          "detalhe": "Toda manhã separa os contatos que chegaram pelo seu cliente ideal e deixa as respostas escritas, com horários livres para os bons. Não envia."
+          "detalhe": "Lê as perguntas que chegam pelo site e pelo e-mail e deixa a resposta pronta, com o link da peça certa. Quem envia é você."
         },
         {
           "titulo": "Estoque",
@@ -174,19 +174,19 @@
           "detalhe": "Compara a planilha com as vendas do site e prepara a reposição das peças acabando. Não manda o pedido à confecção. Foi o primeiro da Lia: ela descobria a peça esgotada só quando a cliente reclamava."
         },
         {
-          "titulo": "Conteúdo",
+          "titulo": "Vitrine",
           "sub": "sem publicar",
           "icone": "caneta",
-          "detalhe": "Com o que aconteceu na semana, escreve a newsletter e três posts no seu tom. Não publica."
+          "detalhe": "Escolhe as peças novas da semana e escreve as legendas das fotos no tom da loja. Quem publica é você."
         },
         {
-          "titulo": "Anúncios",
-          "sub": "sem mexer",
+          "titulo": "Cobrança",
+          "sub": "sem cobrar",
           "icone": "grafico",
-          "detalhe": "Compara o gasto de cada campanha com o orçamento e recomenda onde mexer. Não muda orçamento nenhum."
+          "detalhe": "Lista os pedidos com pagamento pendente há mais de 2 dias e escreve o lembrete para cada cliente. Quem manda é você."
         }
       ],
-      "legenda": "Repare: todos terminam numa fronteira. Eles preparam e recomendam; o que tem consequência, você aprova."
+      "legenda": "Nenhum deles termina a ação sozinho: o último passo, o que tem consequência, é sempre seu."
     },
     {
       "tipo": "codigo",
@@ -196,7 +196,7 @@
         {
           "rot": "Arquivo · 08-especialista.txt (tag aula8)",
           "icone": "robo",
-          "conteudo": "Nome: Bia / Estoque\nTrabalho: cuidar do estoque da loja: comparar a planilha com as vendas do site e preparar a reposição.\nFontes: a planilha de estoque, a planilha de pedidos e a ficha da confecção na pasta cérebro.\nComo entregar: toda segunda, as peças com menos de 3 unidades e um rascunho do pedido de reposição.\nNunca: mandar o pedido à confecção nem mudar preço.\nLembre: guarde tudo isso como o seu jeito de trabalhar."
+          "conteudo": "Nome: Bia / Estoque\nTrabalho: cuidar do estoque da loja: comparar a planilha com as vendas do site e preparar a reposição.\nFontes: a planilha de estoque, a planilha de pedidos e a lista de preços da confecção no Drive.\nComo entregar: toda segunda, as peças com menos de 3 unidades e um rascunho do pedido de reposição.\nNunca: mandar o pedido à confecção nem mudar preço.\nLembre: este é o seu trabalho fixo; use isso em todo pedido de estoque daqui para a frente."
         }
       ]
     },
@@ -222,7 +222,7 @@
         }
       ],
       "ok": "OK: {n} linhas, trabalho e fronteira escritos",
-      "exemplo": "Nome: Téo / Vendas\nTrabalho: responder os contatos novos do site.\nFontes: o formulário do site e a minha agenda.\nComo entregar: rascunhos no chat toda manhã.\nNunca: enviar nada nem dar desconto.\nLembre: guarde isso como o seu jeito de trabalhar.",
+      "exemplo": "Nome: Téo / Vendas\nTrabalho: responder os contatos novos do site.\nFontes: o formulário do site e a minha agenda.\nComo entregar: rascunhos no chat toda manhã.\nNunca: enviar nada nem dar desconto.\nLembre: este é o seu trabalho fixo daqui para a frente.",
       "exemplo_errado": "Nome: Bot\nTrabalho: ajudar em tudo."
     },
     {
@@ -247,7 +247,7 @@
           "sub": "regras, não bots",
           "icone": "cadeado",
           "forte": true,
-          "detalhe": "Separar organiza, mas não protege: se o bot de conteúdo entrou no banco, o de estoque também está dentro. Trava se põe com regras."
+          "detalhe": "Separar organiza, mas não protege: se o bot de vitrine entrou no banco, o de estoque também está dentro. Trava se põe com regras."
         },
         {
           "titulo": "Cara",
@@ -275,6 +275,13 @@
           "min": "25 min",
           "texto": "Passe a primeira mensagem no conferidor, crie o bot e dê um trabalho que você já fez.",
           "pronto": "o conferidor diz <b>OK: 6 linhas</b>, o bot aparece na barra com nome e função, e você comparou o resultado dele com o seu."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · O segundo",
+          "min": "20 min",
+          "texto": "Depois de uma ou duas semanas com o primeiro acertando, crie o segundo especialista do mesmo jeito. O projeto final da aula 11 pede dois.",
+          "pronto": "a barra lateral mostra o principal e dois especialistas, cada um com um trabalho só."
         }
       ]
     },

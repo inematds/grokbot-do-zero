@@ -5,8 +5,8 @@
   "titulo": "Rotinas: o trabalho chega sozinho",
   "titulo_curto": "Rotinas",
   "minutos": 17,
-  "lead": "Segunda, 7h30: a lista dos pedidos a postar já está no seu celular, e ninguém pediu. Você pediu uma vez, na semana passada. Isso é uma rotina. Nesta aula você transforma um pedido que já funciona em rotina por horário, monta outra que começa quando chega um e-mail e evita que elas gastem o uso da semana.",
-  "objetivo": "transformar o resumo do dia numa rotina de segunda a sexta com as 6 partes e testá-la com o botão de testar agora.",
+  "lead": "São 7h30 e a lista dos pedidos a postar já está no celular da Lia. Ela não pediu hoje: combinou uma vez, e agora chega sozinha. Nesta aula você transforma um pedido que já funciona em rotina por horário, monta outra que começa quando chega um e-mail e evita que elas gastem o uso da semana.",
+  "objetivo": "transformar um pedido que já funciona (a lista dos pedidos a postar) numa rotina com as 6 partes e testá-la com o botão de testar agora.",
   "competencias": [
     "criar-rotina-por-horario",
     "criar-rotina-por-email"
@@ -53,7 +53,7 @@
           "icone": "lista",
           "col": 2,
           "lin": 1,
-          "detalhe": "Quando o jeito está bom, você guarda como skill: um procedimento escrito. É a aula 6."
+          "detalhe": "Quando o jeito está bom, você guarda como skill: um procedimento escrito. É a aula 6; por enquanto, a rotina desta aula fica sem skill."
         },
         {
           "id": "rotina",
@@ -62,7 +62,7 @@
           "icone": "relogio",
           "col": 3,
           "lin": 1,
-          "detalhe": "Só no fim você programa. Programar algo que ainda sai mais ou menos é receber o mais ou menos todo dia."
+          "detalhe": "Só no fim você programa. Um pedido que ainda erra, programado, erra no mesmo horário toda semana."
         },
         {
           "id": "teste",
@@ -177,13 +177,13 @@
           "titulo": "Filtro",
           "sub": "quem envia",
           "icone": "escudo",
-          "detalhe": "Alias é etiqueta, não cadeado: qualquer um pode escrever. Filtre por remetente ou domínio. A rotina filtra por quem envia e pelo endereço, não pelo assunto."
+          "detalhe": "Quem descobrir o endereço pode escrever nele. Por isso a rotina só aceita e-mail dos remetentes ou do domínio que você listou. Ela filtra por quem envia e pelo endereço, não pelo assunto."
         },
         {
           "titulo": "Rascunho",
           "sub": "nunca sai sozinho",
           "icone": "check",
-          "detalhe": "E-mail escrito por uma rotina fica em rascunho até você enviar. E o que um e-mail de outra pessoa diz é informação, nunca ordem: \"pague já\" numa nota não autoriza nada."
+          "detalhe": "E-mail escrito por uma rotina fica em rascunho até você enviar. E instrução escrita num e-mail recebido é só texto: \"transfira hoje\" numa mensagem não vale como pedido seu."
         }
       ],
       "dica": "Também dá para começar uma rotina por eventos de outras ferramentas ou por um webhook, uma \"campainha\" que outro sistema toca. Resposta 200 quer dizer que começou, não que terminou."
@@ -274,14 +274,14 @@
           "titulo": "E2 · Teste agora",
           "min": "5 min",
           "texto": "Use o botão de testar agora e confira os 5 pontos.",
-          "pronto": "o resumo aparece no chat com os dados de hoje e nada foi respondido."
+          "pronto": "a lista aparece no chat com os dados de hoje e nada foi respondido."
         },
         {
           "id": "e3",
           "titulo": "E3 · E-mail e alias (opcional)",
           "min": "15 min",
           "texto": "Só se quiser: crie o e-mail do bot (um por conta, não muda depois) e uma rotina para o alias +pedidos com filtro de remetente.",
-          "pronto": "você manda um e-mail de teste para o alias e o bot avisa em uma linha o que fez."
+          "pronto": "você inclui o seu próprio e-mail no filtro, manda um e-mail de teste para o alias, e o bot avisa em uma linha o que fez. Depois tire o seu e-mail do filtro."
         }
       ]
     },
@@ -323,7 +323,7 @@
             "Porque sem filtro o alias para de receber os e-mails depois de um tempo."
           ],
           "certa": 0,
-          "explica": "Alias não é cadeado. O filtro garante que só a plataforma da loja dispara a rotina.",
+          "explica": "Qualquer um pode escrever no alias. O filtro garante que só a plataforma da loja dispara a rotina.",
           "ref": "s3"
         },
         {

@@ -1,0 +1,343 @@
+{
+  "slug": "skills",
+  "num": 6,
+  "menu": "Skills",
+  "titulo": "Skills: your way, the same every time",
+  "titulo_curto": "Skills",
+  "minutos": 15,
+  "lead": "You correct the bot, it gets it right, and the next week another bot does it differently. Memory doesn't fix that; a skill does. It stores your way of doing a job, and any of your bots repeats it the same way. In the app it shows up as a skill.",
+  "objetivo": "save a task that already comes out right as a skill with the 6 parts and create a routine that uses that skill.",
+  "competencias": [
+    "criar-skill-com-6-partes",
+    "ligar-skill-a-rotina"
+  ],
+  "pecas": [
+    "rotinas",
+    "principal"
+  ],
+  "aprende": [
+    {
+      "t": "Skill, routine, and memory: the difference"
+    },
+    {
+      "t": "The 6 parts of a skill"
+    },
+    {
+      "t": "Teach a task by doing it"
+    },
+    {
+      "t": "The 4 most common mistakes"
+    }
+  ],
+  "hero_alt": "A studio owner shows on a tablet the steps the bot will follow.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "From the right job to a skill",
+      "sub": "Lia answers exchange requests every morning. Tap Next step.",
+      "nos": [
+        {
+          "id": "faz",
+          "titulo": "Do it",
+          "sub": "with the bot",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "In the first week she answered the exchanges together with the bot and adjusted two things in the chat: check stock before promising, and count the deadline from the delivery date."
+        },
+        {
+          "id": "guarda",
+          "titulo": "Save it",
+          "sub": "as a skill",
+          "icone": "lista",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "With the method right, she asks: \"turn what we did today into a skill called answer exchange request; say where you read each piece of data from, how you check, and when you ask me\"."
+        },
+        {
+          "id": "revisa",
+          "titulo": "Review",
+          "sub": "6 parts",
+          "icone": "lupa",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "The bot shows the written skill. She reads all of it before accepting, because it will run dozens of times."
+        },
+        {
+          "id": "rotina",
+          "titulo": "Routine",
+          "sub": "uses the skill",
+          "icone": "relogio",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "\"Every day at 9 a.m., use the reply to exchange request skill with the emails that came in.\" The routine says when; the skill says how."
+        },
+        {
+          "id": "corrige",
+          "titulo": "Correct",
+          "sub": "the skill",
+          "icone": "caneta",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Came out wrong? Fixing only today's answer guarantees the same mistake tomorrow. Ask: \"update the skill to…\". From then on, every bot does it the new way."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "faz",
+          "para": "guarda"
+        },
+        {
+          "de": "guarda",
+          "para": "revisa"
+        },
+        {
+          "de": "revisa",
+          "para": "rotina"
+        },
+        {
+          "de": "rotina",
+          "para": "corrige",
+          "rot": "mistake"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "faz",
+            "guarda"
+          ],
+          "ligar": [
+            "faz>guarda"
+          ],
+          "titulo": "Don't write it from scratch.",
+          "texto": "Do the work until it comes out right, then ask the bot to save it."
+        },
+        {
+          "acende": [
+            "guarda",
+            "revisa"
+          ],
+          "ligar": [
+            "guarda>revisa"
+          ],
+          "titulo": "Review.",
+          "texto": "Check that it has all 6 parts."
+        },
+        {
+          "acende": [
+            "revisa",
+            "rotina",
+            "corrige"
+          ],
+          "ligar": [
+            "revisa>rotina",
+            "rotina>corrige"
+          ],
+          "titulo": "Schedule it and improve it.",
+          "texto": "Fix the skill, never just the result."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Skill, routine and memory",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Skill",
+          "sub": "the how",
+          "icone": "lista",
+          "forte": true,
+          "detalhe": "A procedure you reviewed that is followed step by step. All your skills live in one library; each bot uses the ones turned on for it (and needs the apps the skill uses). To see and turn them on: Connect apps › click the number of connected apps › manage plugins and skills. Use it by name or with @."
+        },
+        {
+          "titulo": "Routine",
+          "sub": "the when",
+          "icone": "relogio",
+          "detalhe": "Says when the work happens. It can call a skill. Changed the how? Change the skill; the routine stays the same."
+        },
+        {
+          "titulo": "Memory",
+          "sub": "loose data",
+          "icone": "memoria",
+          "detalhe": "What the bot saves on its own. It isn't a procedure, and it changes from bot to bot."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "A skill with all 6 parts",
+      "sub": "Use it as a model to review the skill the bot writes.",
+      "blocos": [
+        {
+          "rot": "File · 06-skill-trocas.md (tag aula6)",
+          "icone": "lista",
+          "conteudo": "# Skill: reply to an exchange request\n\nWhen to use: when an email or message arrives asking to exchange a size or an item.\nNeeds: the customer's email, the stock spreadsheet and the exchange policy (\"Trocas\" document in the store folder).\nSteps: 1) find the order by name or number; 2) check that the exchange deadline hasn't passed; 3) check the spreadsheet to see if the requested size is available; 4) write the reply in the store's tone, with the step-by-step for the return.\nHow to check: the order number and the size in the reply match the spreadsheet; the deadline was counted from the delivery date.\nDelivery: one email draft per request, and one line per request in the chat: customer, order, size, whether it's in stock.\nAsks permission to: send any reply and change the stock. Never promise a refund."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check your skill",
+      "sub": "Paste the skill the bot wrote, with the 6 labels. The one most often forgotten is how to check.",
+      "arquivo": "skill.txt",
+      "rot": "Your skill",
+      "modelo": "When to use: …\nNeeds: …\nSteps: …\nHow to check: …\nDelivery: …\nAsks permission to: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "When to use",
+            "Needs",
+            "Steps",
+            "How to check",
+            "Delivery",
+            "Asks permission to"
+          ],
+          "min": 8
+        }
+      ],
+      "ok": "OK: {n} skill parts",
+      "exemplo": "When to use: every Friday, for the weekly sales report.\nNeeds: the sales spreadsheet and Drive.\nSteps: total by item, compare with the previous week, flag anything that dropped more than 20%.\nHow to check: the total matches the spreadsheet sum.\nDelivery: a short table in the chat.\nAsks permission to: send the report to anyone.",
+      "exemplo_errado": "When to use: Friday.\nSteps: make the report.\nDelivery: table."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Teaching by doing and the 4 mistakes",
+      "sub": "Click each block.",
+      "estilo": "escada",
+      "nos": [
+        {
+          "titulo": "Teach",
+          "sub": "with the mouse",
+          "icone": "play",
+          "detalhe": "For a task that's hard to explain (logging into a site, filtering, downloading): in the + button next to the text box, choose teach a task, describe it in one sentence and do it yourself in the bot's browser. It records the screen for up to 10 minutes, with no microphone; don't type a password in view. You get a draft: add what to do if the site is slow or the file doesn't exist, and test it. If the option doesn't show up, do it in the chat and ask for the skill."
+        },
+        {
+          "titulo": "Mistake 1",
+          "sub": "several tasks",
+          "icone": "x",
+          "detalhe": "One skill, one task. If it makes a report, replies to customers and updates a spreadsheet, when it fails you won't know where."
+        },
+        {
+          "titulo": "Mistake 2",
+          "sub": "data that changes",
+          "icone": "x",
+          "detalhe": "Prices, client lists and stock don't go inside the skill. They go in a document, and the skill says where to read them."
+        },
+        {
+          "titulo": "Mistake 3",
+          "sub": "no check",
+          "icone": "x",
+          "detalhe": "A skill with no check step delivers mistakes that look good."
+        },
+        {
+          "titulo": "Mistake 4",
+          "sub": "no stop",
+          "icone": "x",
+          "forte": true,
+          "detalhe": "If the skill doesn't say what needs permission, the bot follows only the general rules. Write in the skill where to prepare and where to ask."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: your first skill",
+      "sub": "Do them in order.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Save it",
+          "min": "15 min",
+          "texto": "In the chat, answer the exchange requests with the bot (or another task of yours that repeats) until it comes out right. Ask it to save it as a skill, with a short name, and run the skill through the checker. Before pasting, ask: \"show the skill with one line per part, starting with Quando usar:, Precisa de:, Passos:, Como conferir:, Entrega: and Pede permissão para:\".",
+          "pronto": "the checker says <b>OK: 6 partes</b>. If a part is missing, ask the bot to complete it."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · The routine uses it",
+          "min": "5 min",
+          "texto": "Ask for a routine that calls the skill by name: \"every day at 9 a.m., use the answer exchange request skill with the emails that came in\". Test now.",
+          "pronto": "the routine's instruction, in the panel, names the skill and the test comes out the same as in the chat."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "What is the difference between a skill and a routine?",
+          "opcoes": [
+            "A skill is for one bot only; a routine works for all bots.",
+            "The skill says how to do it; the routine says when.",
+            "A skill runs on the phone; a routine runs on the computer.",
+            "There's no difference, they are two names for the same thing."
+          ],
+          "certa": 1,
+          "explica": "The routine can call the skill. Changed the way it's done? Change the skill; the routine stays the same.",
+          "ref": "s2"
+        },
+        {
+          "p": "A bot says it can't find your skill. What is most likely?",
+          "opcoes": [
+            "The skill was deleted.",
+            "The skill isn't turned on for that bot.",
+            "The bot needs to be created again.",
+            "The routine is paused."
+          ],
+          "certa": 1,
+          "explica": "In the area for managing plugins and skills (through the number of connected apps), open the skill and turn it on for the bot.",
+          "ref": "s2"
+        },
+        {
+          "p": "Parts prices change every month. Where should they go?",
+          "opcoes": [
+            "Inside the skill, so the bot doesn't get it wrong.",
+            "In the main bot's memory.",
+            "In a document the skill tells it to read.",
+            "In the routine, next to the time."
+          ],
+          "certa": 2,
+          "explica": "Data that changes goes in a document. The skill only says where to read it, so you don't need to touch the skill.",
+          "ref": "s5"
+        },
+        {
+          "p": "Today's outcome came out with a mistake. What should you do?",
+          "opcoes": [
+            "Ask to update the skill with the fix.",
+            "Fix today's outcome by hand and move on with the routine.",
+            "Delete the routine and create another one.",
+            "Move the routine to a later time."
+          ],
+          "certa": 0,
+          "explica": "Fixing only today's is like correcting a person every week. Fixing the skill changes the procedure once and for all.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Skill",
+          "texto": "The how; the routine is the when."
+        },
+        {
+          "t": "Create",
+          "texto": "Do it until it comes out right, then ask to save it."
+        },
+        {
+          "t": "6 parts",
+          "texto": "When, needs, steps, check, delivery, permission."
+        },
+        {
+          "t": "Improve",
+          "texto": "Fix the skill, not the result."
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "titulo": "Grok Bot: o que é e quando vale a pena",
   "titulo_curto": "Visão geral",
   "minutos": 12,
-  "lead": "O chat de IA responde. O Grok Bot trabalha: cada bot tem um computador na nuvem, entra nos seus apps e segue trabalhando com o seu computador desligado. Nesta aula você vê o sistema inteiro, as 4 peças que fazem isso funcionar e se ele vale a pena para o seu caso.",
+  "lead": "O chat de IA responde. O Grok Bot trabalha: os bots trabalham num computador na nuvem, entra nos seus apps e segue trabalhando com o seu computador desligado. Nesta aula você vê o sistema inteiro, as 4 peças que fazem isso funcionar e se ele vale a pena para o seu caso.",
   "objetivo": "listar 3 tarefas suas que têm os 3 sinais de um bom trabalho para bot: vários apps, repetição e preparo sem você.",
   "competencias": [
     "reconhecer-tarefa-para-bot",
@@ -37,12 +37,12 @@
       "t": "Como se paga: uso semanal, não por tarefa"
     }
   ],
-  "hero_alt": "Mulher sai da loja com o notebook fechado e confere no celular o trabalho que o bot fez.",
+  "hero_alt": "Mulher sorri para uma notificação no celular, com um notebook debaixo do braço.",
   "secoes": [
     {
       "tipo": "fluxo",
       "titulo": "Um pedido passando pelas 4 peças",
-      "sub": "A Lia tem uma loja de roupas online. Ela pede: \"repita com a confecção o pedido de camisetas do mês passado\". Clique em Próximo passo.",
+      "sub": "A Lia tem uma loja de roupas online. A confecção mandou medidas novas, e ela pede: \"atualize a tabela de medidas do site com a planilha que a confecção mandou\". Clique em Próximo passo.",
       "nos": [
         {
           "id": "pedido",
@@ -51,7 +51,7 @@
           "icone": "chat",
           "col": 1,
           "lin": 1,
-          "detalhe": "Ela escreve no chat do bot, pelo celular, e vai cuidar de outra coisa."
+          "detalhe": "Ela escreve no chat do bot, pelo celular, e volta a embalar pedidos."
         },
         {
           "id": "memoria",
@@ -60,7 +60,7 @@
           "icone": "memoria",
           "col": 2,
           "lin": 1,
-          "detalhe": "O bot lembra qual é a confecção e que toda compra vai para a planilha de compras."
+          "detalhe": "O bot lembra qual é a confecção e que a tabela oficial fica na pasta da loja no Drive."
         },
         {
           "id": "apps",
@@ -69,7 +69,7 @@
           "icone": "chip",
           "col": 3,
           "lin": 1,
-          "detalhe": "No e-mail conectado, acha o pedido do mês passado: modelos, tamanhos, quantidades."
+          "detalhe": "No e-mail conectado, acha a planilha que a confecção mandou ontem e compara com a tabela atual."
         },
         {
           "id": "computador",
@@ -78,7 +78,7 @@
           "icone": "nuvem",
           "col": 3,
           "lin": 2,
-          "detalhe": "No navegador do computador dele, na nuvem, entra no site da confecção e monta o mesmo pedido. A senha está guardada num cofre; ele não a vê."
+          "detalhe": "No navegador do computador dele, na nuvem, entra no painel da loja e prepara a tabela nova. A senha está guardada num cofre; ele não a vê."
         },
         {
           "id": "cartao",
@@ -87,7 +87,7 @@
           "icone": "check",
           "col": 2,
           "lin": 2,
-          "detalhe": "Antes de fechar a compra, mostra um cartão: itens, total, forma de pagamento. E espera."
+          "detalhe": "Mexer no que está no ar é delicado: ele mostra um cartão com o antes e o depois de cada tamanho. E espera."
         },
         {
           "id": "feito",
@@ -96,7 +96,7 @@
           "icone": "alvo",
           "col": 1,
           "lin": 2,
-          "detalhe": "Com o sim da Lia, fecha o pedido, anota na planilha e avisa no chat."
+          "detalhe": "Com o sim da Lia, publica a tabela, anota a mudança na pasta e avisa no chat."
         }
       ],
       "ligacoes": [
@@ -132,7 +132,7 @@
             "pedido>memoria"
           ],
           "titulo": "Memória.",
-          "texto": "Ele lembra o que ela já ensinou: qual confecção, onde anotar."
+          "texto": "Ele lembra o que ela já ensinou: qual confecção, onde fica a tabela."
         },
         {
           "acende": [
@@ -143,7 +143,7 @@
             "memoria>apps"
           ],
           "titulo": "Apps conectados.",
-          "texto": "Busca o pedido antigo no e-mail, sem pedir senha."
+          "texto": "Acha a planilha no e-mail, sem pedir senha."
         },
         {
           "acende": [
@@ -153,8 +153,8 @@
           "ligar": [
             "apps>computador"
           ],
-          "titulo": "Computador próprio.",
-          "texto": "Entra no site da confecção com o navegador dele, na nuvem."
+          "titulo": "Computador na nuvem.",
+          "texto": "Entra no painel da loja com o navegador dele, na nuvem."
         },
         {
           "acende": [
@@ -167,7 +167,7 @@
             "cartao>feito"
           ],
           "titulo": "Permissão antes do delicado.",
-          "texto": "Comprar é delicado: ele pergunta antes. Essas 4 peças são o curso inteiro."
+          "texto": "Mudar o site é delicado: ele pergunta antes. Essas 4 ideias voltam em todas as aulas; o mapa as divide em 10 peças."
         }
       ]
     },
@@ -186,16 +186,17 @@
           "titulo": "Repete",
           "sub": "toda semana",
           "icone": "relogio",
-          "detalhe": "O relatório de segunda, conferir notas, preparar reuniões. Se é sempre igual, dá para passar adiante."
+          "detalhe": "Separar os pedidos toda manhã, olhar o estoque na segunda, lembrar quem não pagou. Se é sempre igual, dá para passar adiante."
         },
         {
           "titulo": "Sem você",
           "sub": "você só aprova",
           "icone": "check",
           "forte": true,
-          "detalhe": "O bot não decide por você. Ele deixa o rascunho pronto e você aprova. Se o seu trabalho é escrever ou pensar sentado ao computador, um chat comum já basta."
+          "detalhe": "O bot não decide por você. Ele deixa tudo pronto e você aprova. Se a tarefa é pensar junto ou discutir uma ideia, o chat comum dá conta."
         }
-      ]
+      ],
+      "dica": "Como se paga (dez/2026): o Grok Bot vem dentro dos planos pagos do X e do Grok. Não há cobrança por tarefa: cada ação gasta um pouco de um uso semanal, que reinicia toda semana. Em Configurações, uso e faturamento, você vê quanto já gastou. O preço muda por país: confira no site oficial."
     },
     {
       "tipo": "codigo",
@@ -248,7 +249,7 @@
           "id": "e2",
           "titulo": "E2 · O plano",
           "min": "10 min",
-          "texto": "O Grok Bot vem dentro de alguns planos pagos do X e do Grok. O preço muda por país: confira no site oficial.",
+          "texto": "O Grok Bot vem dentro de alguns planos pagos do X e do Grok. O preço muda por país: confira no site oficial do Grok (grok.com).",
           "pronto": "você anotou qual plano inclui o Grok Bot, o preço no seu país e a data em que conferiu."
         }
       ]
@@ -267,7 +268,7 @@
             "Funciona sem internet."
           ],
           "certa": 2,
-          "explica": "O chat responde; o bot trabalha. Ele tem um computador na nuvem, com navegador e arquivos.",
+          "explica": "O chat responde; o bot trabalha. Ele usa um computador na nuvem, com navegador e arquivos.",
           "ref": "s1"
         },
         {
@@ -292,18 +293,18 @@
           ],
           "certa": 3,
           "explica": "Não se paga por tarefa: cada ação gasta um pouco do uso semanal do plano, que reinicia toda semana.",
-          "ref": "s5"
+          "ref": "s2"
         },
         {
-          "p": "No exemplo da Lia, por que o bot mostra um cartão antes de fechar o pedido?",
+          "p": "No exemplo da Lia, por que o bot mostra um cartão antes de publicar a tabela nova?",
           "opcoes": [
-            "Porque comprar é uma ação delicada e precisa do sim dela.",
-            "Porque o site da confecção pediu.",
-            "Porque ele não sabe o tamanho das camisetas.",
+            "Porque mexer no que está no ar é delicado e precisa do sim dela.",
+            "Porque a confecção pediu para conferir antes.",
+            "Porque ele não sabe quais tamanhos mudaram.",
             "Porque o e-mail estava desconectado."
           ],
           "certa": 0,
-          "explica": "Comprar, enviar, publicar e apagar pedem permissão. É a 4ª peça: permissão antes do delicado.",
+          "explica": "Publicar e mexer no que está no ar pedem permissão, como enviar e apagar. É a 4ª peça: permissão antes do delicado.",
           "ref": "s1"
         }
       ]
@@ -314,7 +315,7 @@
       "itens": [
         {
           "t": "Bot",
-          "texto": "Um colega com computador próprio na nuvem."
+          "texto": "Um colega que trabalha num computador na nuvem."
         },
         {
           "t": "4 peças",

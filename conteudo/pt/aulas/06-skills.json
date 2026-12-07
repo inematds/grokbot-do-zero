@@ -6,7 +6,7 @@
   "titulo_curto": "Skills",
   "minutos": 15,
   "lead": "Você corrige o bot, ele acerta, e na semana seguinte outro bot faz diferente. Memória não resolve isso; uma skill resolve. Ela guarda o seu jeito de fazer um trabalho, e qualquer bot seu repete igual. No app ela aparece como habilidade.",
-  "objetivo": "guardar um trabalho que já sai certo como skill com as 6 partes e fazer a rotina da aula 5 usar essa skill.",
+  "objetivo": "guardar um trabalho que já sai certo como skill com as 6 partes e criar uma rotina que use essa skill.",
   "competencias": [
     "criar-skill-com-6-partes",
     "ligar-skill-a-rotina"
@@ -43,7 +43,7 @@
           "icone": "chat",
           "col": 1,
           "lin": 1,
-          "detalhe": "Ela faz as respostas de troca com o bot e corrige duas vezes: \"veja o estoque antes\" e \"conte o prazo a partir da entrega\"."
+          "detalhe": "Na primeira semana ela respondeu as trocas junto com o bot e ajustou duas coisas no chat: olhar o estoque antes de prometer e contar o prazo pela data de entrega."
         },
         {
           "id": "guarda",
@@ -52,7 +52,7 @@
           "icone": "lista",
           "col": 2,
           "lin": 1,
-          "detalhe": "Quando sai certo, ela pede: \"guarde o processo que acabamos de usar como uma skill chamada responder pedido de troca, com de onde vêm os dados, como conferir e o que precisa da minha permissão\"."
+          "detalhe": "Com o jeito certo, ela pede: \"transforme o que fizemos hoje numa skill chamada responder pedido de troca; diga de onde lê cada dado, como confere e quando me pergunta\"."
         },
         {
           "id": "revisa",
@@ -61,7 +61,7 @@
           "icone": "lupa",
           "col": 3,
           "lin": 1,
-          "detalhe": "O bot escreve e mostra. Ela lê antes de aceitar: algo que se repete toda semana merece dois minutos de revisão."
+          "detalhe": "O bot mostra a skill escrita. Ela lê inteira antes de aceitar, porque aquilo vai rodar dezenas de vezes."
         },
         {
           "id": "rotina",
@@ -79,7 +79,7 @@
           "icone": "caneta",
           "col": 2,
           "lin": 2,
-          "detalhe": "Saiu algo errado? Não corrija só o resultado do dia: \"atualize a skill para…\". A partir daí, todos os bots fazem do jeito novo."
+          "detalhe": "Saiu errado? Ajustar só a resposta de hoje garante o mesmo erro amanhã. Peça: \"atualize a skill para…\". Daí em diante, todos os bots fazem do jeito novo."
         }
       ],
       "ligacoes": [
@@ -149,7 +149,7 @@
           "sub": "o como",
           "icone": "lista",
           "forte": true,
-          "detalhe": "Um procedimento que você revisou e que é seguido passo a passo. Todas as suas skills ficam numa biblioteca só, que todos os seus bots usam (o bot precisa ter os apps que a skill usa). Use pelo nome ou com @."
+          "detalhe": "Um procedimento que você revisou e que é seguido passo a passo. Todas as suas skills ficam numa biblioteca só; cada bot usa as que estiverem ativadas para ele (e precisa ter os apps que a skill usa). Para ver e ativar: Conectar apps › clique no número de apps conectados › gerenciar plugins e habilidades. Use pelo nome ou com @."
         },
         {
           "titulo": "Rotina",
@@ -250,14 +250,14 @@
           "id": "e1",
           "titulo": "E1 · Guarde",
           "min": "15 min",
-          "texto": "Faça o resumo da manhã no chat até sair certo e peça para guardar como skill. Passe a skill no conferidor.",
+          "texto": "No chat, responda com o bot os pedidos de troca (ou outra tarefa sua que se repete) até sair certo. Peça para guardar como skill, com um nome curto, e passe a skill no conferidor. Antes de colar, peça: \"mostre a skill com uma linha por parte, começando por Quando usar:, Precisa de:, Passos:, Como conferir:, Entrega: e Pede permissão para:\".",
           "pronto": "o conferidor diz <b>OK: 6 partes</b>. Se faltar alguma, peça ao bot para completar."
         },
         {
           "id": "e2",
           "titulo": "E2 · A rotina usa",
           "min": "5 min",
-          "texto": "Peça para editar a rotina da aula 5: \"use a skill resumo da manhã\". Teste agora.",
+          "texto": "Peça uma rotina que chame a skill pelo nome: \"todo dia às 9h, use a skill responder pedido de troca com os e-mails que chegaram\". Teste agora.",
           "pronto": "a instrução da rotina, no painel, cita a skill pelo nome e o teste sai igual ao do chat."
         }
       ]

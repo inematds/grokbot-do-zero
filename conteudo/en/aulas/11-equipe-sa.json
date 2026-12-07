@@ -1,0 +1,352 @@
+{
+  "slug": "equipe-sa",
+  "num": 11,
+  "menu": "Review",
+  "titulo": "Models, spending, and the monthly review",
+  "titulo_curto": "Healthy team",
+  "minutos": 16,
+  "lead": "A team of bots piles up apps nobody uses, routines that fail silently, and open sessions on forgotten websites. In this last lesson you learn to bring in and share models without leaking anything, to see what costs money, and to do a 10-minute review each month. Then you finish with your final project.",
+  "objetivo": "set the monthly review as a routine and build your minimum team: main bot, 2 specialists, 2 routines, 1 skill and the brain folder.",
+  "competencias": [
+    "revisar-equipe-de-bots",
+    "controlar-gasto",
+    "compartilhar-sem-vazar"
+  ],
+  "pecas": [
+    "apps",
+    "regras",
+    "rotinas",
+    "computador",
+    "especialistas"
+  ],
+  "aprende": [
+    {
+      "t": "Bring in and publish models without leaking anything"
+    },
+    {
+      "t": "See what uses up the week's usage"
+    },
+    {
+      "t": "The monthly review in 6 points"
+    },
+    {
+      "t": "The final project"
+    }
+  ],
+  "hero_alt": "A shop owner checks a list with six items ticked, phone beside her.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "The monthly review, in 6 points",
+      "sub": "10 minutes on the first Monday of the month. Click Next step.",
+      "nos": [
+        {
+          "id": "rotinas",
+          "titulo": "Routines",
+          "sub": "pause",
+          "icone": "relogio",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Look at each bot's routines. Pause the ones that no longer help; the ones that fail need a clear reason."
+        },
+        {
+          "id": "apps",
+          "titulo": "Apps",
+          "sub": "disconnect",
+          "icone": "chip",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "In the section for managing plugins and skills, check the installed apps. Any that nobody uses? Disconnect it."
+        },
+        {
+          "id": "sessoes",
+          "titulo": "Sessions",
+          "sub": "close",
+          "icone": "nuvem",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "If a bot logged into a site it no longer needs, ask it to log out. When you wrap up a project, the order is: routines, sessions, apps, files and, last, the bot. Deleting the bot doesn't delete its files or sessions."
+        },
+        {
+          "id": "arquivos",
+          "titulo": "Files",
+          "sub": "sensitive",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Ask the bot for a list of files with sensitive data on its computer, and delete the ones you don't need."
+        },
+        {
+          "id": "cofre",
+          "titulo": "Vault",
+          "sub": "clean up",
+          "icone": "escudo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Delete logins for sites you no longer use. And decide if you still want a saved payment card."
+        },
+        {
+          "id": "regras",
+          "titulo": "Rules",
+          "sub": "short",
+          "icone": "cadeado",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "In Settings, permissions: are the rules still short and concrete, and is anything delicate still on always ask?"
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "rotinas",
+          "para": "apps"
+        },
+        {
+          "de": "apps",
+          "para": "sessoes"
+        },
+        {
+          "de": "sessoes",
+          "para": "arquivos"
+        },
+        {
+          "de": "arquivos",
+          "para": "cofre"
+        },
+        {
+          "de": "cofre",
+          "para": "regras"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "rotinas",
+            "apps",
+            "sessoes"
+          ],
+          "ligar": [
+            "rotinas>apps",
+            "apps>sessoes"
+          ],
+          "titulo": "What is turned on.",
+          "texto": "Routines that failed, idle apps, and sites still logged in."
+        },
+        {
+          "acende": [
+            "sessoes",
+            "arquivos",
+            "cofre",
+            "regras"
+          ],
+          "ligar": [
+            "sessoes>arquivos",
+            "arquivos>cofre",
+            "cofre>regras"
+          ],
+          "titulo": "What was stored.",
+          "texto": "Files, vault and, last, your rules. Turn the review into a routine: the main bot asks item by item and only changes things with your ok."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The review as a routine, and the cleanup before sharing",
+      "sub": "The first becomes a routine in the main bot's chat. You use the second before publishing a bot as a template.",
+      "blocos": [
+        {
+          "rot": "File · 11-revisao-mensal.txt (tag aula11)",
+          "icone": "calendario",
+          "conteudo": "On the first Monday of each month, at 8 a.m., bring me 6 items, one at a time. For each one, tell me what you found and ask me a question:\n1. Routines that failed this month, with the reason. Should I pause any?\n2. Connected apps no bot used. Should I disconnect any?\n3. Sites where I (the bot) am still logged in without needing to be. Should I log out?\n4. Files with customer data on my computer. Should I delete any?\n5. Logins in the vault for sites you no longer seem to use. Should I delete any?\n6. Your rules for asking and allowing. Want to reread them?\nDon't change anything without your ok on each item."
+        },
+        {
+          "rot": "File · 11-limpar-copia.txt (tag aula11)",
+          "icone": "escudo",
+          "conteudo": "I want to turn you into a template other stores can use.\nMake a two-column table: on the left, each part of you that only makes sense for my store; on the right, what you would put in its place.\nI approve the table. Only then do you build the copy. You yourself don't change."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Templates and pages",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Bring in",
+          "sub": "a copy of your own",
+          "icone": "baixar",
+          "detalhe": "In the section for connecting apps, bot templates open a catalog by category. Adding one brings in a copy of your own: instructions, skills and routines, never the creator's computer, sessions or history. Templates are made by other users: review routines and skills before connecting anything."
+        },
+        {
+          "titulo": "Publish",
+          "sub": "clean up first",
+          "icone": "compartilhar",
+          "forte": true,
+          "detalhe": "The link shows the bot's identity, description, skills and routines. First, ask for the cleanup (text from the kit). Then, with the share button at the top of the chat, create a copy, publish it and copy the link. From the same menu you can update or delete the template (the link stops working)."
+        },
+        {
+          "titulo": "Pages",
+          "sub": "to read",
+          "icone": "arquivo",
+          "detalhe": "The bot builds a page with text, tables, charts and filters: \"make a page comparing the three quotes in this email\". It stays private until you share it; people who open it can read and filter, only the bot changes it. A routine can update it every Friday."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "What uses up the most weekly usage",
+      "sub": "In Settings, usage and billing: the chart by source or by bot shows who is spending. Or ask the bot: \"how is my usage?\".",
+      "nos": [
+        {
+          "titulo": "Frequent routine",
+          "sub": "24×",
+          "icone": "relogio",
+          "detalhe": "An hourly routine uses 24 times more than a daily one. Do you really need it?"
+        },
+        {
+          "titulo": "Broad trigger",
+          "sub": "busy channel",
+          "icone": "enviar",
+          "detalhe": "Any message in a busy channel triggers the bot for no reason."
+        },
+        {
+          "titulo": "Large group",
+          "sub": "every reply",
+          "icone": "camadas",
+          "detalhe": "Every reply from every bot counts, including the ones they exchange with each other."
+        },
+        {
+          "titulo": "Context",
+          "sub": "the invisible one",
+          "icone": "memoria",
+          "forte": true,
+          "detalhe": "The more information the bot carries in each request, the more it spends every time. Give each bot only what its job needs."
+        }
+      ],
+      "dica": "Extra credits pay for usage beyond the limit and expire in 2 years (Dec/2026). Only turn them on if you run short for several weeks in a row, after cutting the excess."
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check your final project",
+      "sub": "Seven lines: your minimum team.",
+      "arquivo": "projeto-final.txt",
+      "rot": "Your project",
+      "modelo": "Main: …\nSpecialist 1: …\nSpecialist 2: …\nRoutine 1: …\nRoutine 2: …\nSkill: …\nBrain folder: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Main",
+            "Specialist 1",
+            "Specialist 2",
+            "Routine 1",
+            "Routine 2",
+            "Skill",
+            "Brain folder"
+          ],
+          "min": 8
+        }
+      ],
+      "ok": "OK: {n} pieces of the minimum team",
+      "exemplo": "Main: with the store manual and the 3 rules.\nSpecialist 1: Bia / Inventory, prepares restocking.\nSpecialist 2: Téo / Sales, drafts replies to contacts.\nRoutine 1: orders to ship, Monday, Wednesday and Friday at 7:30 a.m.\nRoutine 2: alias +pedidos, only emails from the store platform.\nSkill: reply to exchange request.\nBrain folder: in Drive, with canon and decisions.",
+      "exemplo_errado": "Main: yes.\nSpecialist 1: sales.\nSkill: exchanges."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: the minimum team",
+      "sub": "The final project brings the whole course together.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · The review as a routine",
+          "min": "10 min",
+          "texto": "Create the first-Monday-of-the-month routine with the kit text and test now.",
+          "pronto": "the 6 questions arrive one at a time and nothing changes without your ok."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · The final project",
+          "min": "60 min",
+          "texto": "Build the minimum team with the previous lessons and run the summary through the checker.",
+          "pronto": "the checker says <b>OK: 7 pieces</b> and each piece exists in the app (bots in the sidebar, routines in the panel, skill in the library, folder in Drive)."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "You add a bot template from the catalog. What comes with it?",
+          "opcoes": [
+            "The computer and open sessions of whoever created the template.",
+            "The creator's chat history.",
+            "Your own copy with instructions, skills and routines.",
+            "The passwords in the creator's vault."
+          ],
+          "certa": 2,
+          "explica": "You get your own copy. Never the computer, sessions or history of whoever made it. Review it before connecting.",
+          "ref": "s3"
+        },
+        {
+          "p": "You deleted a bot you no longer use. Its files and sessions…",
+          "opcoes": [
+            "stay on the computer: delete and close them separately.",
+            "disappear along with the bot.",
+            "go to the main bot.",
+            "are deleted at the end of the month."
+          ],
+          "certa": 0,
+          "explica": "Deleting the bot doesn't delete files or sessions. When you wrap up a project: routines, sessions, apps, files, and only then the bot.",
+          "ref": "s1"
+        },
+        {
+          "p": "A routine runs every hour. Compared to a daily one, it spends…",
+          "opcoes": [
+            "the same, because the plan is fixed.",
+            "2 times more.",
+            "less, because each run is short.",
+            "24 times more."
+          ],
+          "certa": 3,
+          "explica": "24 runs per day versus 1. Ask if it really needs to be every hour.",
+          "ref": "s4"
+        },
+        {
+          "p": "In the monthly review routine, what does the bot do?",
+          "opcoes": [
+            "Disconnects idle apps and deletes whatever is left on the computer.",
+            "It asks item by item and only changes something with your ok.",
+            "Closes all open sessions.",
+            "Publishes the team as a template."
+          ],
+          "certa": 1,
+          "explica": "It asks, and you decide what to disconnect and delete. It's the same boundary as the whole course.",
+          "ref": "s2"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Course summary",
+      "itens": [
+        {
+          "t": "4 pieces",
+          "texto": "Memory, apps, computer, permission."
+        },
+        {
+          "t": "Boundary",
+          "texto": "The bot prepares; anything with consequences, you approve."
+        },
+        {
+          "t": "Month",
+          "texto": "6-point review on the first Monday of the month."
+        },
+        {
+          "t": "Team",
+          "texto": "Main, 2 specialists, 2 routines, 1 skill, brain folder."
+        }
+      ]
+    }
+  ]
+}

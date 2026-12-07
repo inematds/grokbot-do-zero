@@ -1,0 +1,331 @@
+{
+  "slug": "visao-geral",
+  "num": 1,
+  "menu": "Visión",
+  "titulo": "Grok Bot: qué es y cuándo vale la pena",
+  "titulo_curto": "Visión general",
+  "minutos": 12,
+  "lead": "El chat de IA responde. Grok Bot trabaja: los bots trabajan en una computadora en la nube, entran en tus apps y siguen trabajando con tu computadora apagada. En esta clase ves el sistema completo, las 4 piezas que lo hacen funcionar y si vale la pena para tu caso.",
+  "objetivo": "anotar 3 tareas tuyas que tengan las 3 señales de un buen trabajo para bot: varias apps, repetición y preparación sin ti.",
+  "competencias": [
+    "reconocer-tarea-para-bot",
+    "entender-las-4-piezas"
+  ],
+  "pecas": [
+    "voce",
+    "principal",
+    "rotinas",
+    "memoria",
+    "especialistas",
+    "cerebro",
+    "apps",
+    "regras",
+    "computador",
+    "cartao"
+  ],
+  "aprende": [
+    {
+      "t": "La diferencia entre el chat y el bot"
+    },
+    {
+      "t": "Las 4 piezas: memoria, apps, computadora y permiso"
+    },
+    {
+      "t": "Las 3 señales de que vale la pena"
+    },
+    {
+      "t": "Cómo se paga: uso semanal, no por tarea"
+    }
+  ],
+  "hero_alt": "Mujer sonríe a una notificación en el celular, con una laptop bajo el brazo.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Un encargo pasando por las 4 piezas",
+      "sub": "Lia tiene una tienda de ropa en línea. El taller de confección mandó medidas nuevas, y ella pide: \"actualiza la tabla de medidas del sitio con la hoja de cálculo que mandó el taller\". Haz clic en Siguiente paso.",
+      "nos": [
+        {
+          "id": "pedido",
+          "titulo": "Encargo",
+          "sub": "una frase",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Ella escribe en el chat del bot, desde el celular, y vuelve a empacar pedidos."
+        },
+        {
+          "id": "memoria",
+          "titulo": "Memoria",
+          "sub": "lo que recuerda",
+          "icone": "memoria",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "El bot recuerda cuál es el taller y que la tabla oficial está en la carpeta de la tienda en Drive."
+        },
+        {
+          "id": "apps",
+          "titulo": "Apps",
+          "sub": "correo",
+          "icone": "chip",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "En el correo conectado, encuentra la hoja de cálculo que el taller mandó ayer y la compara con la tabla actual."
+        },
+        {
+          "id": "computador",
+          "titulo": "Computadora",
+          "sub": "sitio",
+          "icone": "nuvem",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "En el navegador de su computadora, en la nube, entra al panel de la tienda y prepara la tabla nueva. La contraseña está guardada en una bóveda; él no la ve."
+        },
+        {
+          "id": "cartao",
+          "titulo": "Tarjeta",
+          "sub": "permiso",
+          "icone": "check",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Cambiar lo que está publicado es delicado: muestra una tarjeta con el antes y el después de cada talla. Y espera."
+        },
+        {
+          "id": "feito",
+          "titulo": "Hecho",
+          "sub": "anotado",
+          "icone": "alvo",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Con el sí de Lia, publica la tabla, anota el cambio en la carpeta y avisa en el chat."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "pedido",
+          "para": "memoria"
+        },
+        {
+          "de": "memoria",
+          "para": "apps"
+        },
+        {
+          "de": "apps",
+          "para": "computador"
+        },
+        {
+          "de": "computador",
+          "para": "cartao"
+        },
+        {
+          "de": "cartao",
+          "para": "feito",
+          "rot": "sí"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "pedido",
+            "memoria"
+          ],
+          "ligar": [
+            "pedido>memoria"
+          ],
+          "titulo": "Memoria.",
+          "texto": "Recuerda lo que ella ya le enseñó: qué taller, dónde está la tabla."
+        },
+        {
+          "acende": [
+            "memoria",
+            "apps"
+          ],
+          "ligar": [
+            "memoria>apps"
+          ],
+          "titulo": "Apps conectadas.",
+          "texto": "Encuentra la hoja de cálculo en el correo, sin pedir contraseña."
+        },
+        {
+          "acende": [
+            "apps",
+            "computador"
+          ],
+          "ligar": [
+            "apps>computador"
+          ],
+          "titulo": "Computadora en la nube.",
+          "texto": "Entra al panel de la tienda con su navegador, en la nube."
+        },
+        {
+          "acende": [
+            "computador",
+            "cartao",
+            "feito"
+          ],
+          "ligar": [
+            "computador>cartao",
+            "cartao>feito"
+          ],
+          "titulo": "Permiso antes de lo delicado.",
+          "texto": "Cambiar el sitio es delicado: pregunta antes. Estas 4 ideas vuelven en todas las clases; el mapa las divide en 10 piezas."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Las 3 señales de que vale la pena",
+      "sub": "Toca cada bloque. Una buena tarea para un bot tiene los tres.",
+      "nos": [
+        {
+          "titulo": "Varias apps",
+          "sub": "correo, agenda, sitio",
+          "icone": "camadas",
+          "detalhe": "Leer un correo, mirar la agenda, buscar un documento, responder. Un chat no hace eso solo; el bot sí."
+        },
+        {
+          "titulo": "Se repite",
+          "sub": "cada semana",
+          "icone": "relogio",
+          "detalhe": "Separar los pedidos cada mañana, revisar el inventario el lunes, recordar quién no pagó. Si siempre es igual, se puede delegar."
+        },
+        {
+          "titulo": "Sin ti",
+          "sub": "tú solo apruebas",
+          "icone": "check",
+          "forte": true,
+          "detalhe": "El bot no decide por ti. Deja todo listo y tú apruebas. Si la tarea es pensar juntos o discutir una idea, el chat común alcanza."
+        }
+      ],
+      "dica": "Cómo se paga (dic/2026): Grok Bot viene incluido en los planes pagos de X y de Grok. No hay cobro por tarea: cada acción gasta un poco de un uso semanal, que se reinicia cada semana. En Configuración, uso y facturación, ves cuánto ya gastaste. El precio cambia según el país: consulta el sitio oficial."
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Tu lista de 3 tareas",
+      "sub": "Cópiala, llénala con 3 tareas tuyas y revísala abajo.",
+      "blocos": [
+        {
+          "rot": "Archivo · 01-compensa.md (tag aula1)",
+          "icone": "arquivo",
+          "conteudo": "# ¿Me conviene? (clase 1)\n\nUn bot conviene cuando la tarea tiene las 3 señales:\n1. pasa por más de una app (correo, agenda, hoja de cálculo, sitio);\n2. se repite igual cada semana;\n3. se puede preparar sin ti: tú solo revisas y apruebas.\n\nAnota 3 tareas tuyas. Para cada una, llena las 4 líneas:\n\nTarea: [lo que haces]\nApps: [por dónde pasa]\nSe repite: [cuándo: cada día, cada lunes, cada fin de mes]\nSin mí: [lo que el bot puede dejar listo para que tú solo lo apruebes]\n\nEjemplo (tienda de ropa en línea):\nTarea: responder solicitudes de cambio que llegan por correo\nApps: correo, hoja de inventario, sitio de la paquetería\nSe repite: cada día por la mañana\nSin mí: borrador de la respuesta con la talla disponible y el paso del cambio"
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Revisa una tarea",
+      "sub": "Pega una de tus tareas con las 4 líneas. La página revisa la forma; el juicio es tuyo.",
+      "arquivo": "tarefa.txt",
+      "rot": "Tu tarea",
+      "modelo": "Tarea: …\nApps: …\nSe repite: …\nSin mí: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Tarea",
+            "Apps",
+            "Se repite",
+            "Sin mí"
+          ],
+          "min": 8
+        }
+      ],
+      "ok": "OK: {n} líneas, la tarea tiene las 3 señales escritas",
+      "exemplo": "Tarea: separar los pedidos pagados que aún no se han despachado\nApps: correo de la plataforma, hoja de cálculo de pedidos y sitio de la paquetería\nSe repite: todas las mañanas\nSin mí: la lista del día, del más antiguo al más nuevo",
+      "exemplo_errado": "Tarea: escribir posts\nApps: ninguna"
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Práctica: ¿te conviene?",
+      "sub": "Sin instalar nada todavía.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Tres tareas",
+          "min": "15 min",
+          "texto": "Completa la plantilla con 3 tareas tuyas y pasa cada una por el verificador.",
+          "pronto": "las 3 tareas dan <b>OK: 4 líneas</b> en el verificador."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · El plan",
+          "min": "10 min",
+          "texto": "Grok Bot viene incluido en algunos planes pagos de X y de Grok. El precio cambia según el país: consulta el sitio oficial de Grok (grok.com).",
+          "pronto": "anotaste qué plan incluye Grok Bot, el precio en tu país y la fecha en que lo revisaste."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Pon a prueba lo que aprendiste",
+      "sub": "La explicación aparece después de tu respuesta.",
+      "perguntas": [
+        {
+          "p": "¿Qué hace Grok Bot que un chat de IA común no hace?",
+          "opcoes": [
+            "Escribe mejores textos y con menos errores de ortografía.",
+            "Responde más rápido.",
+            "Trabaja en su propia computadora, aunque la tuya esté apagada.",
+            "Funciona sin internet."
+          ],
+          "certa": 2,
+          "explica": "El chat responde; el bot trabaja. Usa una computadora en la nube, con navegador y archivos.",
+          "ref": "s1"
+        },
+        {
+          "p": "¿Qué tarea NO es buena candidata para un bot?",
+          "opcoes": [
+            "Escribir un texto pensándolo juntos, sentado frente a la computadora.",
+            "Separar cada mañana los pedidos pagados por despachar, cruzándolos con la hoja de cálculo.",
+            "Preparar el resumen del correo cada mañana.",
+            "Separar las solicitudes de cambio que llegaron por correo."
+          ],
+          "certa": 0,
+          "explica": "Si estás ahí, escribiendo y pensando, basta un chat común. El bot brilla cuando el trabajo ocurre mientras tú haces otra cosa.",
+          "ref": "s2"
+        },
+        {
+          "p": "¿Cómo se cobra Grok Bot (dic/2026)?",
+          "opcoes": [
+            "Por tarea hecha.",
+            "Por bot creado.",
+            "Por minuto de computadora encendida en la nube, cobrado a la tarjeta.",
+            "Dentro del plan, con un límite de uso por semana."
+          ],
+          "certa": 3,
+          "explica": "No se paga por tarea: cada acción gasta un poco del uso semanal del plan, que se reinicia cada semana.",
+          "ref": "s2"
+        },
+        {
+          "p": "En el ejemplo de Lia, ¿por qué el bot muestra una tarjeta antes de publicar la tabla nueva?",
+          "opcoes": [
+            "Porque cambiar lo que está publicado es delicado y necesita el sí de ella.",
+            "Porque el taller pidió revisarla antes.",
+            "Porque no sabe qué tallas cambiaron.",
+            "Porque el correo estaba desconectado."
+          ],
+          "certa": 0,
+          "explica": "Publicar y cambiar lo que está publicado piden permiso, como enviar y borrar. Es la 4ª pieza: permiso antes de lo delicado.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumen de la clase",
+      "itens": [
+        {
+          "t": "Bot",
+          "texto": "Un colega que trabaja en una computadora en la nube."
+        },
+        {
+          "t": "4 piezas",
+          "texto": "Memoria, apps, computadora, permiso."
+        },
+        {
+          "t": "Vale la pena",
+          "texto": "Varias apps, se repite, se puede preparar sin ti."
+        }
+      ]
+    }
+  ]
+}

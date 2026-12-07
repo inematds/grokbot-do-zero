@@ -6,7 +6,7 @@
   "titulo_curto": "Conectar sem senha",
   "minutos": 16,
   "lead": "Para organizar o seu e-mail, o bot precisa entrar nele. Dou a minha senha para uma IA? Não. Nesta aula você conecta e-mail, agenda e Drive e dá acesso aos sites onde trabalha, sem o bot ver senha nenhuma.",
-  "objetivo": "conectar e-mail e agenda e pedir o resumo da semana com @ para cada app, sem o bot responder nada.",
+  "objetivo": "conectar e-mail, agenda e Drive e pedir o que resolver até sexta, com @ para cada app, sem o bot responder nada.",
   "competencias": [
     "conectar-apps-sem-senha",
     "usar-cofre-e-assumir-controle"
@@ -219,7 +219,7 @@
           "titulo": "Pagamento",
           "sub": "salvar ou não",
           "icone": "grafico",
-          "detalhe": "Cartão salvo no cofre: o bot vê o número e pode usar sem perguntar a cada vez. Se você quer aprovar cada compra, não salve: use o formulário seguro sem marcar a opção de guardar."
+          "detalhe": "Atenção, é a exceção à regra do sim: cartão salvo no cofre, o bot vê o número e pode usar sem perguntar a cada vez. Se você quer aprovar cada compra, não salve: use o formulário seguro sem marcar a opção de guardar."
         }
       ]
     },
@@ -281,7 +281,7 @@
           "id": "e1",
           "titulo": "E1 · Conecte",
           "min": "10 min",
-          "texto": "Conecte o e-mail e a agenda pelo catálogo.",
+          "texto": "Conecte o e-mail, a agenda e o Drive pelo catálogo.",
           "pronto": "a ficha de cada um mostra a conta como conectada."
         },
         {
@@ -289,7 +289,7 @@
           "titulo": "E2 · A semana",
           "min": "10 min",
           "texto": "Passe o seu pedido no conferidor e cole no chat do principal.",
-          "pronto": "o conferidor diz <b>OK: 3 linhas</b> e a resposta lista as reuniões e os e-mails parados, sem nenhuma resposta enviada."
+          "pronto": "o conferidor diz <b>OK: 3 linhas</b> e a resposta lista o que resolver até sexta, sem nenhuma resposta enviada. Sem planilha de estoque? Tire essa parte do pedido."
         },
         {
           "id": "e3",

@@ -1,0 +1,366 @@
+{
+  "slug": "especialistas",
+  "num": 8,
+  "menu": "Team",
+  "titulo": "Your team of specialists",
+  "titulo_curto": "Specialists",
+  "minutos": 15,
+  "lead": "In the second week, Lia noticed: the same bot was answering customers and handling stock, and it started mixing the two. One bot per job fixes it, because each one has its own memory. In this lesson you decide which specialists your business needs and create the first one.",
+  "objetivo": "create your first specialist with a complete first message and test it on a past job before letting it loose.",
+  "competencias": [
+    "decide-specialists",
+    "create-and-test-specialist"
+  ],
+  "pecas": [
+    "especialistas",
+    "principal",
+    "memoria"
+  ],
+  "aprende": [
+    {
+      "t": "Why several bots: memory"
+    },
+    {
+      "t": "When a job deserves its own bot"
+    },
+    {
+      "t": "Create, test and give it a face"
+    },
+    {
+      "t": "What the bots share"
+    }
+  ],
+  "hero_alt": "Business owner points to one of three colored cards on a board, each one a role.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "From the main bot to the first specialist",
+      "sub": "Click Next step.",
+      "nos": [
+        {
+          "id": "principal",
+          "titulo": "Main",
+          "sub": "start here",
+          "icone": "robo",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "It all starts with the main bot: it's your point of contact and splits up the work."
+        },
+        {
+          "id": "repete",
+          "titulo": "Repeats?",
+          "sub": "sources, rules, time",
+          "icone": "relogio",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "When a type of request keeps coming back, with its own sources, rules or schedule, it deserves its own bot."
+        },
+        {
+          "id": "cria",
+          "titulo": "Create",
+          "sub": "1st message",
+          "icone": "caneta",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Tap the + button in the sidebar, pick a shape, color and name. The first message gives it the job and asks it to remember. Shortcut: ask the main bot \"create a bot that handles…\" and review the first message."
+        },
+        {
+          "id": "testa",
+          "titulo": "Test",
+          "sub": "past job",
+          "icone": "lupa",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Give it a job you've already done (the restock from two months ago) and compare. Where it doesn't match, correct it and ask it to remember."
+        },
+        {
+          "id": "rascunho",
+          "titulo": "Draft",
+          "sub": "1 to 2 weeks",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "It prepares everything and you review. When it always gets a type of task right, create a rule so it does that on its own. Autonomy is earned little by little."
+        },
+        {
+          "id": "proximo",
+          "titulo": "Next",
+          "sub": "one at a time",
+          "icone": "camadas",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Don't set up five bots on day one. Start with one, run it for two weeks, adjust, and only then add the next."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "principal",
+          "para": "repete"
+        },
+        {
+          "de": "repete",
+          "para": "cria",
+          "rot": "yes"
+        },
+        {
+          "de": "cria",
+          "para": "testa"
+        },
+        {
+          "de": "testa",
+          "para": "rascunho"
+        },
+        {
+          "de": "rascunho",
+          "para": "proximo"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "principal",
+            "repete"
+          ],
+          "ligar": [
+            "principal>repete"
+          ],
+          "titulo": "Why separate them?",
+          "texto": "Each bot has its own memory. A bot that only handles inventory builds up everything about inventory. If it also writes posts, things get mixed up."
+        },
+        {
+          "acende": [
+            "repete",
+            "cria",
+            "testa"
+          ],
+          "ligar": [
+            "repete>cria",
+            "cria>testa"
+          ],
+          "titulo": "Create and test.",
+          "texto": "Do what you'd do with a new hire: give it work you've already done, compare, correct."
+        },
+        {
+          "acende": [
+            "testa",
+            "rascunho",
+            "proximo"
+          ],
+          "ligar": [
+            "testa>rascunho",
+            "rascunho>proximo"
+          ],
+          "titulo": "Build trust little by little.",
+          "texto": "Drafts first, rules later, one bot at a time."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Specialists that fit a small business",
+      "sub": "Tap each block. Start with the one that takes over the task you hate most and repeat most.",
+      "nos": [
+        {
+          "titulo": "Customer service",
+          "sub": "without replying",
+          "icone": "megafone",
+          "detalhe": "Reads the questions that come in through the website and email and leaves the answer ready, with the link to the right item. You're the one who sends it."
+        },
+        {
+          "titulo": "Inventory",
+          "sub": "doesn't order",
+          "icone": "arquivo",
+          "forte": true,
+          "detalhe": "It compares the spreadsheet with your website sales and prepares restocking for items running low. It doesn't send the order to the supplier. This was Lia's first one: they only found out an item was sold out when a customer complained."
+        },
+        {
+          "titulo": "Showcase",
+          "sub": "doesn't publish",
+          "icone": "caneta",
+          "detalhe": "Picks the week's new items and writes the photo captions in the store's tone. You're the one who posts."
+        },
+        {
+          "titulo": "Billing",
+          "sub": "without charging",
+          "icone": "grafico",
+          "detalhe": "Lists orders with payment pending for more than 2 days and writes the reminder for each customer. You're the one who sends it."
+        }
+      ],
+      "legenda": "None of them finishes the action alone: the last step, the one with consequences, is always yours."
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "A specialist's first message",
+      "sub": "Paste it into the new bot's chat right after you create it.",
+      "blocos": [
+        {
+          "rot": "File · 08-especialista.txt (tag aula8)",
+          "icone": "robo",
+          "conteudo": "Name: Bia / Stock\nJob: take care of the store's stock: compare the spreadsheet with the website sales and prepare the restock.\nSources: the stock spreadsheet, the orders spreadsheet and the clothing maker's price list in Drive.\nHow to deliver: every Monday, the items with fewer than 3 units and a draft of the restock order.\nNever: send the order to the clothing maker or change prices.\nRemember: this is your fixed job; use it in every stock request from now on."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check the first message",
+      "sub": "Six lines. The name includes the job after a slash, so you can spot the bot at a glance.",
+      "arquivo": "especialista.txt",
+      "rot": "Your first message",
+      "modelo": "Name: … / …\nJob: …\nSources: …\nHow to deliver: …\nNever: …\nRemember: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Name",
+            "Job",
+            "Sources",
+            "How to deliver",
+            "Never",
+            "Remember"
+          ],
+          "min": 5
+        }
+      ],
+      "ok": "OK: {n} lines, job and boundary written",
+      "exemplo": "Name: Téo / Sales\nJob: reply to new contacts from the website.\nSources: the website form and my calendar.\nHow to deliver: drafts in the chat every morning.\nNever: send anything or give discounts.\nRemember: this is your fixed job from now on.",
+      "exemplo_errado": "Name: Bot\nJob: help with everything."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "What the bots share and what they don't",
+      "sub": "Click each block. This decides where the locks go.",
+      "nos": [
+        {
+          "titulo": "They share",
+          "sub": "almost everything",
+          "icone": "camadas",
+          "detalhe": "The cloud computer (files and open sessions), the connected apps, the vault, and the skills library."
+        },
+        {
+          "titulo": "Not",
+          "sub": "the memory",
+          "icone": "memoria",
+          "detalhe": "Each one has its own, except for a few details like your name and your time zone."
+        },
+        {
+          "titulo": "So",
+          "sub": "rules, not bots",
+          "icone": "cadeado",
+          "forte": true,
+          "detalhe": "Separating keeps things organized, but it doesn't protect you: if the storefront bot got into the bank, the inventory bot is in too. Locks come from rules."
+        },
+        {
+          "titulo": "Face",
+          "sub": "and order",
+          "icone": "usuario",
+          "detalhe": "In the panel, click the photo: pick a shape and color, generate an avatar by describing it, or upload an image. Pin the ones you use most, group them into sections, and hide the rest (a hidden bot keeps working)."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: the first specialist",
+      "sub": "Do them in order.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · The team on paper",
+          "min": "10 min",
+          "texto": "Write down the main bot and one or two specialists, one job each.",
+          "pronto": "each specialist has a one-sentence job and a boundary (what it never does)."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · Create and test",
+          "min": "25 min",
+          "texto": "Run the first message through the checker, create the bot, and give it a job you've already done yourself.",
+          "pronto": "the checker says <b>OK: 6 linhas</b>, the bot shows up in the sidebar with its name and role, and you compared its result with yours."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · The second one",
+          "min": "20 min",
+          "texto": "After one or two weeks of the first one getting it right, create the second specialist the same way. The final project in lesson 11 asks for two.",
+          "pronto": "the sidebar shows the main bot and two specialists, each with just one job."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "Why do several bots work better than just one?",
+          "opcoes": [
+            "Because they use less usage.",
+            "Because each one has its own memory and gets good at its job.",
+            "Because each one has its own separate, protected password vault.",
+            "Because the main bot can't use apps."
+          ],
+          "certa": 1,
+          "explica": "Memory is per bot. A bot that does everything mixes topics that have nothing to do with each other.",
+          "ref": "s1"
+        },
+        {
+          "p": "When does a type of request deserve its own bot?",
+          "opcoes": [
+            "Right on day one, so you have the team set up already.",
+            "When you want a different avatar.",
+            "When it keeps coming back, with its own sources, rules, or schedule.",
+            "Never: the main bot does everything."
+          ],
+          "certa": 2,
+          "explica": "Start with the main bot. When a request keeps repeating in its own way, it gets a bot.",
+          "ref": "s1"
+        },
+        {
+          "p": "The content bot logged into the bank's website. The invoice bot…",
+          "opcoes": [
+            "is in too: the bots share the computer and the sessions.",
+            "isn't, because each bot works on its own separate computer.",
+            "only gets in if you give the password again.",
+            "loses access to the bank."
+          ],
+          "certa": 0,
+          "explica": "Sessions and the vault are shared. Separating bots isn't a barrier; rules are.",
+          "ref": "s5"
+        },
+        {
+          "p": "How do you test a new specialist?",
+          "opcoes": [
+            "Let it work alone for a week and see.",
+            "Ask it to review its own work and give it a score.",
+            "Create an identical bot and compare the two.",
+            "Give it a job you've already done and compare it with yours."
+          ],
+          "certa": 3,
+          "explica": "Just like with a new hire: a known job, a comparison, a correction. Then one or two weeks in draft mode.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Start",
+          "texto": "Main; one specialist at a time."
+        },
+        {
+          "t": "1st message",
+          "texto": "Job, sources, delivery, never, remember."
+        },
+        {
+          "t": "Test",
+          "texto": "Old job; then draft."
+        },
+        {
+          "t": "Lock",
+          "texto": "Rules, not separate bots."
+        }
+      ]
+    }
+  ]
+}

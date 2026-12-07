@@ -1,0 +1,343 @@
+{
+  "slug": "skills",
+  "num": 6,
+  "menu": "Skills",
+  "titulo": "Skills: a tu manera, igual cada vez",
+  "titulo_curto": "Skills",
+  "minutos": 15,
+  "lead": "Corriges al bot, acierta, y a la semana siguiente otro bot lo hace distinto. La memoria no resuelve eso; una skill sí. Guarda tu manera de hacer un trabajo, y cualquier bot tuyo lo repite igual. En la app aparece como habilidad.",
+  "objetivo": "guardar un trabajo que ya sale bien como skill con las 6 partes y crear una rutina que use esa skill.",
+  "competencias": [
+    "criar-skill-com-6-partes",
+    "ligar-skill-a-rotina"
+  ],
+  "pecas": [
+    "rotinas",
+    "principal"
+  ],
+  "aprende": [
+    {
+      "t": "Skill, rutina y memoria: la diferencia"
+    },
+    {
+      "t": "Las 6 partes de una skill"
+    },
+    {
+      "t": "Enseñar una tarea haciéndola"
+    },
+    {
+      "t": "Los 4 errores más comunes"
+    }
+  ],
+  "hero_alt": "Dueño de un taller muestra en la tableta el paso a paso que seguirá el bot.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Del trabajo bien hecho a la skill",
+      "sub": "Lia responde solicitudes de cambio cada mañana. Haz clic en Siguiente paso.",
+      "nos": [
+        {
+          "id": "faz",
+          "titulo": "Hace",
+          "sub": "con el bot",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "La primera semana respondió las solicitudes de cambio junto con el bot y ajustó dos cosas en el chat: revisar el inventario antes de prometer y contar el plazo desde la fecha de entrega."
+        },
+        {
+          "id": "guarda",
+          "titulo": "Guarda",
+          "sub": "como skill",
+          "icone": "lista",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Con el método correcto, pide: \"convierte lo que hicimos hoy en una skill llamada responder solicitud de cambio; di de dónde lees cada dato, cómo lo compruebas y cuándo me preguntas\"."
+        },
+        {
+          "id": "revisa",
+          "titulo": "Revisa",
+          "sub": "6 partes",
+          "icone": "lupa",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "El bot muestra la skill escrita. Lia la lee completa antes de aceptarla, porque eso va a ejecutarse decenas de veces."
+        },
+        {
+          "id": "rotina",
+          "titulo": "Rutina",
+          "sub": "usa la skill",
+          "icone": "relogio",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "\"Todos los días a las 9h, usa la skill responder solicitud de cambio con los correos que llegaron.\" La rutina dice cuándo; la skill dice cómo."
+        },
+        {
+          "id": "corrige",
+          "titulo": "Corrige",
+          "sub": "la skill",
+          "icone": "caneta",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "¿Salió mal? Ajustar solo la respuesta de hoy garantiza el mismo error mañana. Pide: \"actualiza la skill para…\". De ahí en adelante, todos los bots lo hacen de la nueva forma."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "faz",
+          "para": "guarda"
+        },
+        {
+          "de": "guarda",
+          "para": "revisa"
+        },
+        {
+          "de": "revisa",
+          "para": "rotina"
+        },
+        {
+          "de": "rotina",
+          "para": "corrige",
+          "rot": "error"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "faz",
+            "guarda"
+          ],
+          "ligar": [
+            "faz>guarda"
+          ],
+          "titulo": "No escribas desde cero.",
+          "texto": "Haz el trabajo hasta que salga bien y pide que lo guarde."
+        },
+        {
+          "acende": [
+            "guarda",
+            "revisa"
+          ],
+          "ligar": [
+            "guarda>revisa"
+          ],
+          "titulo": "Revisa.",
+          "texto": "Comprueba que tenga las 6 partes."
+        },
+        {
+          "acende": [
+            "revisa",
+            "rotina",
+            "corrige"
+          ],
+          "ligar": [
+            "revisa>rotina",
+            "rotina>corrige"
+          ],
+          "titulo": "Prográmala y mejórala.",
+          "texto": "Corrige la skill, nunca solo el resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Skill, rutina y memoria",
+      "sub": "Haz clic en cada bloque.",
+      "nos": [
+        {
+          "titulo": "Skill",
+          "sub": "el cómo",
+          "icone": "lista",
+          "forte": true,
+          "detalhe": "Un procedimiento que revisaste y que se sigue paso a paso. Todas tus skills están en una sola biblioteca; cada bot usa las que estén activadas para él (y necesita tener las apps que usa la skill). Para verlas y activarlas: Conectar apps › haz clic en el número de apps conectadas › administrar plugins y habilidades. Úsala por su nombre o con @."
+        },
+        {
+          "titulo": "Rutina",
+          "sub": "el cuándo",
+          "icone": "relogio",
+          "detalhe": "Dice cuándo se hace el trabajo. Puede llamar a una skill. ¿Cambió el cómo? Cambia la skill; la rutina queda igual."
+        },
+        {
+          "titulo": "Memoria",
+          "sub": "datos sueltos",
+          "icone": "memoria",
+          "detalhe": "Lo que el bot guarda por su cuenta. No es un procedimiento y cambia de un bot a otro."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Una skill con las 6 partes",
+      "sub": "Úsala como modelo para revisar la skill que escriba el bot.",
+      "blocos": [
+        {
+          "rot": "Archivo · 06-skill-trocas.md (tag aula6)",
+          "icone": "lista",
+          "conteudo": "# Skill: responder solicitud de cambio\n\nCuándo usarla: cuando llegue un correo o mensaje pidiendo cambio de talla o de prenda.\nNecesita: el correo del cliente, la hoja de inventario y la política de cambios (documento \"Trocas\" en la carpeta de la tienda).\nPasos: 1) buscar el encargo por nombre o número; 2) ver si el plazo de cambio no venció; 3) ver en la hoja si la talla pedida existe; 4) escribir la respuesta con el tono de la tienda, con el paso a paso de la devolución.\nCómo comprobar: el número de encargo y la talla de la respuesta coinciden con la hoja; el plazo se contó desde la fecha de entrega.\nEntrega: un borrador de correo por encargo, y una línea por encargo en el chat: cliente, encargo, talla, si hay inventario.\nPide permiso para: enviar cualquier respuesta y tocar el inventario. Nunca prometer reembolso."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Revisa tu skill",
+      "sub": "Pega la skill que escribió el bot, con las 6 etiquetas. La que más se olvida es cómo comprobar.",
+      "arquivo": "skill.txt",
+      "rot": "Tu skill",
+      "modelo": "Cuándo usarla: …\nNecesita: …\nPasos: …\nCómo comprobar: …\nEntrega: …\nPide permiso para: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Cuándo usarla",
+            "Necesita",
+            "Pasos",
+            "Cómo comprobar",
+            "Entrega",
+            "Pide permiso para"
+          ],
+          "min": 8
+        }
+      ],
+      "ok": "OK: {n} partes de la skill",
+      "exemplo": "Cuándo usarla: cada viernes, para el informe de ventas de la semana.\nNecesita: la hoja de ventas y el Drive.\nPasos: sumar por prenda, comparar con la semana anterior, marcar lo que bajó más de 20%.\nCómo comprobar: el total coincide con la suma de la hoja.\nEntrega: una tabla corta en el chat.\nPide permiso para: enviar el informe a cualquier persona.",
+      "exemplo_errado": "Cuándo usarla: viernes.\nPasos: hacer el informe.\nEntrega: tabla."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Enseñar haciendo y los 4 errores",
+      "sub": "Haz clic en cada bloque.",
+      "estilo": "escada",
+      "nos": [
+        {
+          "titulo": "Enseñar",
+          "sub": "con el mouse",
+          "icone": "play",
+          "detalhe": "Para una tarea difícil de explicar (entrar a un sitio, filtrar, descargar): en el botón + junto a la caja de texto, elige enseñar una tarea, descríbela en una frase y hazla tú en el navegador del bot. Graba la pantalla hasta 10 minutos, sin micrófono; no escribas contraseñas a la vista. Sale un borrador: agrega qué hacer si el sitio tarda o el archivo no existe, y pruébalo. Si la opción no aparece, hazlo en el chat y pide la skill."
+        },
+        {
+          "titulo": "Error 1",
+          "sub": "varias tareas",
+          "icone": "x",
+          "detalhe": "Una skill, una tarea. Si hace el informe, responde al cliente y actualiza la hoja, cuando falle no sabrás dónde."
+        },
+        {
+          "titulo": "Error 2",
+          "sub": "dato que cambia",
+          "icone": "x",
+          "detalhe": "Precio, lista de clientes e inventario no van dentro de la skill. Van en un documento, y la skill dice dónde leer."
+        },
+        {
+          "titulo": "Error 3",
+          "sub": "sin comprobar",
+          "icone": "x",
+          "detalhe": "Una skill sin paso de comprobación entrega errores bien presentados."
+        },
+        {
+          "titulo": "Error 4",
+          "sub": "sin pausa",
+          "icone": "x",
+          "forte": true,
+          "detalhe": "Si la skill no dice para qué pide permiso, el bot sigue solo las reglas generales. Escribe en la skill dónde preparar y dónde preguntar."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Práctica: tu primera skill",
+      "sub": "Hazlo en orden.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Guarda",
+          "min": "15 min",
+          "texto": "En el chat, responde con el bot las solicitudes de cambio (u otra tarea tuya que se repite) hasta que salga bien. Pide que la guarde como skill, con un nombre corto, y pasa la skill por el comprobador. Antes de pegarla, pide: \"muestra la skill con una línea por parte, empezando por Cuándo usarla:, Necesita:, Pasos:, Cómo comprobar:, Entrega: y Pide permiso para:\".",
+          "pronto": "el verificador dice <b>OK: 6 partes</b>. Si falta alguna, pide al bot que la complete."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · La rutina la usa",
+          "min": "5 min",
+          "texto": "Pide una rutina que llame a la skill por su nombre: \"todos los días a las 9:00, usa la skill responder solicitud de cambio con los correos que llegaron\". Pruébala ahora.",
+          "pronto": "la instrucción de la rutina, en el panel, menciona la skill por su nombre y la prueba sale igual que en el chat."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Pon a prueba lo que aprendiste",
+      "sub": "La explicación aparece después de tu respuesta.",
+      "perguntas": [
+        {
+          "p": "¿Cuál es la diferencia entre skill y rutina?",
+          "opcoes": [
+            "La skill es para un solo bot; la rutina vale para todos los bots.",
+            "La skill dice cómo hacerlo; la rutina dice cuándo.",
+            "La skill corre en el celular; la rutina corre en la computadora.",
+            "No hay diferencia, son dos nombres de lo mismo."
+          ],
+          "certa": 1,
+          "explica": "La rutina puede llamar a la skill. ¿Cambió la forma? Cambia la skill; la rutina sigue igual.",
+          "ref": "s2"
+        },
+        {
+          "p": "Un bot dice que no encuentra tu skill. ¿Qué es lo más probable?",
+          "opcoes": [
+            "La skill fue borrada.",
+            "La skill no está activada para ese bot.",
+            "Hay que volver a crear el bot.",
+            "La rutina está pausada."
+          ],
+          "certa": 1,
+          "explica": "En la sección para gestionar plugins y habilidades (en el número de apps conectadas), abre la skill y actívala para el bot.",
+          "ref": "s2"
+        },
+        {
+          "p": "El precio de las piezas cambia cada mes. ¿Dónde debe ir?",
+          "opcoes": [
+            "Dentro de la skill, para que el bot no se equivoque.",
+            "En la memoria del bot principal.",
+            "En un documento que la skill manda leer.",
+            "En la rutina, junto al horario."
+          ],
+          "certa": 2,
+          "explica": "El dato que cambia va en un documento. La skill solo dice dónde leer; así no tienes que tocarla.",
+          "ref": "s5"
+        },
+        {
+          "p": "El resultado de hoy salió con un error. ¿Qué haces?",
+          "opcoes": [
+            "Pedir que actualice la skill con la corrección.",
+            "Corregir a mano el resultado de hoy y seguir adelante con la rutina.",
+            "Borrar la rutina y crear otra.",
+            "Cambiar el horario de la rutina a más tarde."
+          ],
+          "certa": 0,
+          "explica": "Corregir solo el de hoy es como corregir a una persona cada semana. Corregir la skill cambia el procedimiento de una vez.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumen de la clase",
+      "itens": [
+        {
+          "t": "Skill",
+          "texto": "El cómo; la rutina es el cuándo."
+        },
+        {
+          "t": "Crear",
+          "texto": "Hazlo hasta que salga bien y pide guardarlo."
+        },
+        {
+          "t": "6 partes",
+          "texto": "Cuándo, necesita, pasos, comprobar, entrega, permiso."
+        },
+        {
+          "t": "Mejorar",
+          "texto": "Corrige la skill, no el resultado."
+        }
+      ]
+    }
+  ]
+}

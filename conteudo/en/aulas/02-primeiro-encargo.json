@@ -1,0 +1,334 @@
+{
+  "slug": "primeiro-encargo",
+  "num": 2,
+  "menu": "Request",
+  "titulo": "Install and make your first request",
+  "titulo_curto": "The first request",
+  "minutos": 15,
+  "lead": "A well-asked bot saves you hours; a poorly asked one makes you lose time fixing things. The difference lies in 4 parts every request needs. In this lesson you install Grok Bot, get to know the screen, and make your first request to your main bot.",
+  "objetivo": "install Grok Bot and give the main bot a request with the 4 parts: what you want, from where, limits, and when to ask.",
+  "competencias": [
+    "install-grok-bot",
+    "write-request-in-4-parts"
+  ],
+  "pecas": [
+    "voce",
+    "principal"
+  ],
+  "aprende": [
+    {
+      "t": "Install and sign in"
+    },
+    {
+      "t": "The screen: sidebar, chat, and bot panel"
+    },
+    {
+      "t": "The 4 parts of a request"
+    },
+    {
+      "t": "Adjust the result and ask it to remember"
+    }
+  ],
+  "hero_alt": "A man dictates his first request to the bot into his phone's microphone.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "From download to first result",
+      "sub": "Click Next step.",
+      "nos": [
+        {
+          "id": "baixar",
+          "titulo": "Download",
+          "sub": "computer or phone",
+          "icone": "baixar",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "There's an app for macOS, Windows, Linux, iPhone, and Android on the official Grok Bot website."
+        },
+        {
+          "id": "entrar",
+          "titulo": "Sign in",
+          "sub": "through the browser",
+          "icone": "usuario",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Sign-in finishes in the browser. With an X plan, you sign in with your X account; with a Grok subscription, you link the two in this step."
+        },
+        {
+          "id": "principal",
+          "titulo": "Main",
+          "sub": "with a star",
+          "icone": "robo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "The app creates the first bot on its own, with a star in the sidebar. It's your main assistant: it sends updates, splits up the work, and offers to help."
+        },
+        {
+          "id": "pedido",
+          "titulo": "Request",
+          "sub": "4 parts",
+          "icone": "chat",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "What you want back, where it gets it from, what limits apply, and when it should ask."
+        },
+        {
+          "id": "trabalha",
+          "titulo": "It works",
+          "sub": "you step away",
+          "icone": "nuvem",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "The chat shows what it's looking at. You don't need to wait: it lets you know when it's done."
+        },
+        {
+          "id": "ajuste",
+          "titulo": "Adjust",
+          "sub": "and it remembers",
+          "icone": "memoria",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Didn't like it? Say it like you would to a person: \"shorter, with the time first.\" Want it always like that? \"Remember that my summaries look like this.\""
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "baixar",
+          "para": "entrar"
+        },
+        {
+          "de": "entrar",
+          "para": "principal"
+        },
+        {
+          "de": "principal",
+          "para": "pedido"
+        },
+        {
+          "de": "pedido",
+          "para": "trabalha"
+        },
+        {
+          "de": "trabalha",
+          "para": "ajuste"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "baixar",
+            "entrar",
+            "principal"
+          ],
+          "ligar": [
+            "baixar>entrar",
+            "entrar>principal"
+          ],
+          "titulo": "Install and sign in.",
+          "texto": "In a few minutes your first bot already exists."
+        },
+        {
+          "acende": [
+            "principal",
+            "pedido",
+            "trabalha"
+          ],
+          "ligar": [
+            "principal>pedido",
+            "pedido>trabalha"
+          ],
+          "titulo": "Ask with the 4 parts.",
+          "texto": "It works and lets you know when it's done."
+        },
+        {
+          "acende": [
+            "trabalha",
+            "ajuste"
+          ],
+          "ligar": [
+            "trabalha>ajuste"
+          ],
+          "titulo": "Adjust once.",
+          "texto": "Ask it to remember the format. Next time it comes out right."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "The screen you'll see in every lesson",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Sidebar",
+          "sub": "on the left",
+          "icone": "menu",
+          "detalhe": "The + button creates a bot. The magnifying glass (or Ctrl/Cmd+K) searches bots, chats and settings; it's also how you get to the part where you connect apps. Below are your bots and groups; the one with the star is the main bot."
+        },
+        {
+          "titulo": "Chat",
+          "sub": "in the center",
+          "icone": "chat",
+          "forte": true,
+          "detalhe": "You type at the bottom, like in a messaging app, and attach files, images, audio and video. The microphone dictates; the wave button opens a voice conversation."
+        },
+        {
+          "titulo": "Panel",
+          "sub": "on the bot's name",
+          "icone": "camadas",
+          "detalhe": "Click the bot's name, above the chat. Under activity you'll find the routines, the suggestions, its computer and the voice (choose voice and language). In the library, everything it has created."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The first request, in 4 parts",
+      "sub": "Copy, adjust and paste it into the main bot's chat. It only works after you connect your email and calendar (lesson 4); before that, it will ask you to connect them.",
+      "blocos": [
+        {
+          "rot": "File · 02-primeiro-encargo.txt (tag aula2)",
+          "icone": "chat",
+          "conteudo": "I want: a table with the exchange requests and returns that came in since Friday: customer, item, size and reason.\nFrom where: my email and the site's orders spreadsheet.\nLimit: don't reply to any customer and don't touch the spreadsheet.\nAsk before: opening any link a customer has sent."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check your request",
+      "sub": "Paste your request with the 4 labels. Under limits, say what it should NOT do.",
+      "arquivo": "pedido.txt",
+      "rot": "Your request",
+      "modelo": "I want: …\nFrom where: …\nLimit: …\nAsk before: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "I want",
+            "From where",
+            "Limit",
+            "Ask before"
+          ],
+          "min": 8
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "a limit with not, without or never",
+              "campo": "Limit",
+              "termos": [
+                "não / no / not / don't / do not",
+                "sem / sin / without",
+                "nunca / never",
+                "nada / nothing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} parts, with a clear limit",
+      "exemplo": "I want: the exchange requests that came in since yesterday, in a list with customer and size.\nFrom where: my email and the orders spreadsheet.\nLimit: don't reply and don't delete anything.\nAsk before: opening an attachment from someone I don't know.",
+      "exemplo_errado": "I want: look at my emails and handle it.\nFrom where: email.\nLimit: do whatever you think is best."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: your first request",
+      "sub": "Do them in order.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "S1 · Install",
+          "min": "10 min",
+          "texto": "Install it from the App Store or Google Play (the Grok Bot app is published by xAI). On a computer, go to grok.com, the official Grok site, with your account and follow the download link there. Don't download it from other sites. Open the main bot's chat.",
+          "pronto": "the bot with the star shows up in the sidebar and its chat opens."
+        },
+        {
+          "id": "e2",
+          "titulo": "S2 · The request",
+          "min": "15 min",
+          "texto": "Write your request in the checker until it says OK. Paste it into the main bot's chat (if it asks you to connect your email, follow lesson 4 and come back).",
+          "pronto": "the checker says <b>OK: 4 parts</b> and the bot returns the result without having sent anything."
+        },
+        {
+          "id": "e3",
+          "titulo": "S3 · Make it remember",
+          "min": "5 min",
+          "texto": "Ask for a change in the format and say: \"remember that I want it this way\".",
+          "pronto": "the next day, the same request comes back in the new format without you repeating the change."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "What are the 4 parts of a good request?",
+          "opcoes": [
+            "Name, date, customer and amount.",
+            "What you want, from where, limits and when to ask.",
+            "Bot, time, source and format.",
+            "Context, example, tone and the length of text you expect."
+          ],
+          "certa": 1,
+          "explica": "Like with a new coworker: what to deliver, where to look, what not to do and when to check with you.",
+          "ref": "s4"
+        },
+        {
+          "p": "What is \"Don't reply to anything\" at the end of the request?",
+          "opcoes": [
+            "A source.",
+            "A format.",
+            "A permanent rule.",
+            "A limit."
+          ],
+          "certa": 3,
+          "explica": "It's a limit for that request. Permanent rules go in the settings (lesson 3).",
+          "ref": "s4"
+        },
+        {
+          "p": "The result came out too long. How do you make it always come out short?",
+          "opcoes": [
+            "Delete the bot and create another one.",
+            "Ask for the change and say \"remember I want it this way.\"",
+            "Copy the whole request, with the change, every time you ask.",
+            "Change the bot's voice in the dashboard."
+          ],
+          "certa": 1,
+          "explica": "It saves it to memory, and next time it already comes out in the right format.",
+          "ref": "s1"
+        },
+        {
+          "p": "The first time you sign in, which bot does the app create on its own?",
+          "opcoes": [
+            "One bot for each app you use.",
+            "The main one, with a star in the sidebar.",
+            "None: you create the first one with the + button.",
+            "A test bot that disappears after a week."
+          ],
+          "certa": 1,
+          "explica": "The app creates the main bot on its own. It's your general assistant and the starting point for everything.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Main",
+          "texto": "Created on its own, with a star."
+        },
+        {
+          "t": "4 parts",
+          "texto": "What, from where, limits, when to ask."
+        },
+        {
+          "t": "Remember",
+          "texto": "Adjust once and ask it to remember."
+        }
+      ]
+    }
+  ]
+}

@@ -5,8 +5,8 @@
   "titulo": "O computador do bot e o celular",
   "titulo_curto": "Computador e celular",
   "minutos": 15,
-  "lead": "Na rua, entre duas entregas, você aperta o microfone e pede: veja no site da transportadora se os pacotes de ontem saíram. Dez minutos depois, a resposta chega. O bot entrou num site sem app, pelo navegador do computador dele. Nesta aula você aprende a olhar esse computador, quando assumir o controle e como levar a equipe no bolso.",
-  "objetivo": "instalar o app no celular, ditar um pedido ao principal fora do escritório e abrir o computador dele para vê-lo trabalhar.",
+  "lead": "A Lia está no ponto de ônibus e quer saber como foi a manhã no marketplace onde a loja também vende. O marketplace não tem app conectado. Ela fala com o bot pelo celular, e ele entra no painel pelo navegador do computador dele. Nesta aula você aprende a olhar esse computador, quando assumir o controle e como levar a equipe no bolso.",
+  "objetivo": "entrar no app do celular com a mesma conta, ditar um pedido ao principal fora do escritório e abrir o computador dele para vê-lo trabalhar.",
   "competencias": [
     "acompanhar-computador-do-bot",
     "delegar-pelo-celular"
@@ -52,7 +52,7 @@
           "icone": "nuvem",
           "col": 2,
           "lin": 1,
-          "detalhe": "O bot abre o site da transportadora no navegador do computador dele. A primeira vez usa o login do cofre; depois, a sessão já está aberta."
+          "detalhe": "O bot abre o painel do marketplace no navegador do computador dele. A primeira vez usa o login do cofre; depois, a sessão já está aberta."
         },
         {
           "id": "trava",
@@ -79,7 +79,7 @@
           "icone": "chat",
           "col": 2,
           "lin": 2,
-          "detalhe": "\"Os pacotes saíram hoje; não precisa reclamar.\" Se o site pedir para verificar de novo, ele para e avisa, em vez de tentar contornar."
+          "detalhe": "\"Entraram 7 vendas; duas clientes perguntaram sobre o tamanho M, sem resposta.\" Se o site pedir para verificar de novo, ele para e avisa, em vez de tentar contornar."
         }
       ],
       "ligacoes": [
@@ -167,7 +167,7 @@
           "titulo": "Compras",
           "sub": "cartão de pedido",
           "icone": "check",
-          "detalhe": "\"Ache um suporte de notebook até 150 reais que chegue esta semana.\" Vêm cartões com fotos e por que serve; escolhendo, um cartão de pedido mostra loja, itens, endereço, pagamento e total. Cancelar não cobra nada."
+          "detalhe": "\"Procure fita adesiva para embalagem, caixa com 12 rolos, com entrega até sexta.\" Vêm cartões com fotos e por que serve; escolhendo, um cartão de pedido mostra loja, itens, endereço, pagamento e total. Cancelar não cobra nada."
         },
         {
           "titulo": "O SEU computador",
@@ -186,7 +186,7 @@
         {
           "rot": "Arquivo · 10-pedidos-voz.txt (tag aula10)",
           "icone": "megafone",
-          "conteudo": "Onde estou: na rua, entre uma entrega e outra, só com o celular.\nPedido: entre no site da transportadora e veja se os pacotes de ontem já saíram; se algum estiver parado, prepare a reclamação.\nLimite: não envie a reclamação; me mostre antes.\nMe avise quando: terminar, ou se o site pedir para confirmar o acesso."
+          "conteudo": "Onde estou: no ponto de ônibus, só com o celular.\nPedido: entre no painel do marketplace onde a loja vende e me diga quantas vendas entraram hoje e se alguma cliente fez pergunta que ainda está sem resposta.\nLimite: não responda nenhuma pergunta; só me traga o texto delas.\nMe avise quando: terminar, ou se o site pedir para confirmar o acesso."
         }
       ]
     },
@@ -262,7 +262,7 @@
           "id": "e1",
           "titulo": "E1 · Instale",
           "min": "5 min",
-          "texto": "Instale o Grok Bot pela loja do celular e entre com a mesma conta.",
+          "texto": "Instale o Grok Bot pela loja do celular, se ainda não instalou, e entre com a mesma conta.",
           "pronto": "os mesmos bots e conversas aparecem no celular."
         },
         {
@@ -323,7 +323,7 @@
           "ref": "s2"
         },
         {
-          "p": "Na compra, o que garante que nada é cobrado sem você?",
+          "p": "Na compra guiada (busca de produtos), o que vem antes de qualquer cobrança?",
           "opcoes": [
             "O revisor automático do bot, que confere o valor antes de pagar.",
             "O uso semanal do plano.",
@@ -331,7 +331,7 @@
             "O cartão de pedido, que espera você pagar ou cancelar."
           ],
           "certa": 3,
-          "explica": "O cartão mostra loja, itens, endereço e total. Cancelar não cobra nada.",
+          "explica": "O cartão de pedido mostra loja, itens, endereço e total, e espera você pagar ou cancelar. Lembre a exceção da aula 4: cartão salvo no cofre o bot pode usar sem perguntar a cada vez.",
           "ref": "s2"
         }
       ]

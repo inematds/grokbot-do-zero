@@ -5,7 +5,7 @@
   "titulo": "Bots em grupo e a pasta cérebro",
   "titulo_curto": "Grupo e cérebro",
   "minutos": 17,
-  "lead": "Três bots num grupo: um tira os números, outro escreve, o terceiro revisa, e você só entra no fim para decidir. Mas com vários bots surge outro problema: cada um lembra o seu negócio de um jeito. Nesta aula você põe bots para trabalhar juntos e monta uma pasta que todos leem.",
+  "lead": "A Lia quer saber se a coleção de verão vendeu bem e quer um post sobre isso. Em vez de pedir três vezes, ela abre um grupo com três bots e manda uma mensagem só. Mas, com vários bots, cada um tende a lembrar a loja de um jeito. Nesta aula você põe bots para trabalhar juntos e monta uma pasta que todos leem.",
   "objetivo": "criar um grupo de 2 bots com uma mensagem de início e montar a pasta cérebro com cânone e decisões.",
   "competencias": [
     "coordenar-bots-em-grupo",
@@ -35,7 +35,7 @@
     {
       "tipo": "fluxo",
       "titulo": "Um grupo que entrega a coleção de verão",
-      "sub": "Clique em Próximo passo.",
+      "sub": "Quando usar um grupo: quando o resultado depende de passos encadeados, em que um bot usa o que o outro entregou. Tarefa que se resolve sozinha fica com um bot solto. Clique em Próximo passo.",
       "nos": [
         {
           "id": "voce",
@@ -71,7 +71,7 @@
           "icone": "lupa",
           "col": 3,
           "lin": 2,
-          "detalhe": "Confere os textos contra os números e o tom. Achou um número que não bate com a fonte: o Texto corrige."
+          "detalhe": "Confere cada número do texto com a planilha e o tom com a pasta cérebro. O que não bater volta ao Texto, com o que precisa mudar."
         },
         {
           "id": "decide",
@@ -155,7 +155,7 @@
         {
           "rot": "Arquivo · 09-arranque.txt (tag aula9)",
           "icone": "chat",
-          "conteudo": "Resultado: a proposta da liquidação de fim de estação, pronta para eu decidir na quarta.\nPasso 1: @Estoque, liste as peças paradas há mais de 60 dias, com a quantidade de cada uma.\nPasso 2: @Preço, proponha um desconto para cada peça sem passar da margem mínima que está na pasta cérebro.\nPasso 3: @Revisão, confira se algum desconto fura a margem ou repete peça, e liste só o que precisa da minha decisão.\nFronteira: ninguém muda preço nem publica; respondam aqui no grupo."
+          "conteudo": "Resultado: a vitrine da semana, 8 peças com legenda pronta, para eu escolher até quinta.\nPasso 1: @Estoque, separe 8 peças com pelo menos 10 unidades, de cores diferentes.\nPasso 2: @Atendimento, para cada peça, traga a dúvida que as clientes mais perguntaram no último mês.\nPasso 3: @Vitrine, escreva uma legenda curta por peça que já responda essa dúvida.\nFronteira: nenhuma legenda vai ao ar; eu escolho aqui no grupo."
         }
       ]
     },
@@ -242,7 +242,7 @@
           "titulo": "Fichas",
           "sub": "uma por nome",
           "icone": "arquivo",
-          "detalhe": "Um documento por cliente, fornecedor ou projeto. Sempre um só, atualizado, nunca duplicado."
+          "detalhe": "Um documento por cliente, fornecedor ou projeto: o que foi combinado, preferências, histórico. Sempre um só, atualizado, nunca duplicado. Telefone, e-mail e documento ficam fora (veja a portaria)."
         },
         {
           "titulo": "Portaria",
@@ -262,7 +262,7 @@
         {
           "rot": "Arquivo · cerebro/LEIA-ANTES.txt (tag aula9)",
           "icone": "pasta",
-          "conteudo": "Linha para pôr na primeira mensagem de cada bot:\n\nAntes de trabalhar, leia o que precisar da pasta cérebro. Se ela disser uma coisa e a sua memória outra, vale a pasta. Você pode propor mudanças na pasta, mas não pode escrever nela sem a minha aprovação.\n\nRegra para criar em Configurações, na lista \"perguntar sempre\":\n\nPerguntar antes de criar, mudar ou apagar qualquer arquivo da pasta cérebro."
+          "conteudo": "Esta pasta é a fonte oficial da loja.\nQuando precisar de preço, prazo, política ou do jeito de falar com cliente, procure aqui primeiro.\nAchou diferença entre o que você lembra e o que está escrito aqui? Use o que está aqui e me conte a diferença."
         },
         {
           "rot": "Arquivo · cerebro/decisoes.md (tag aula9)",
@@ -280,14 +280,14 @@
           "id": "e1",
           "titulo": "E1 · O grupo",
           "min": "20 min",
-          "texto": "Passe a sua mensagem no conferidor, crie um grupo com 2 bots e mande.",
+          "texto": "Passe a sua mensagem no conferidor. Crie um grupo com 2 ou 3 bots (o principal conta) e troque os @ do texto do kit pelos nomes dos seus bots. Mande.",
           "pronto": "o conferidor diz <b>OK: 4 linhas</b> e cada bot responde no grupo com a parte dele, sem publicar nada."
         },
         {
           "id": "e2",
           "titulo": "E2 · A pasta",
           "min": "25 min",
-          "texto": "Crie a pasta cérebro no Drive com cânone e decisões, ponha a linha do kit na primeira mensagem de cada bot e crie a regra de perguntar antes de mudar a pasta.",
+          "texto": "Crie a pasta cérebro no Drive com cânone e decisões e ponha o texto do kit na primeira mensagem de cada bot. Em Configurações › Permissões, adicione em perguntar sempre: \"criar, mudar ou apagar qualquer arquivo da pasta cérebro\".",
           "pronto": "você pede a um bot para acrescentar uma decisão e aparece um cartão pedindo o seu sim."
         }
       ]
@@ -339,7 +339,7 @@
             "Qualquer arquivo maior que 5 MB.",
             "Tudo o que não veio do principal.",
             "Dado sem fonte, dado pessoal e ordem disfarçada vinda de fora.",
-            "Qualquer decisão escrita sem a data e sem o nome de quem decidiu."
+            "Qualquer texto escrito em outra língua."
           ],
           "certa": 2,
           "explica": "Três filtros: fonte com autoridade, nada de dado pessoal e nenhum texto de fora vira norma.",

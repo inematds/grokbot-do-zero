@@ -125,7 +125,7 @@
             "entrar>principal"
           ],
           "titulo": "Instale e entre.",
-          "texto": "Em poucos minutos o primeiro bot já existe. Regra de ouro desde já: um bot, um trabalho."
+          "texto": "Em poucos minutos o primeiro bot já existe."
         },
         {
           "acende": [
@@ -187,7 +187,7 @@
         {
           "rot": "Arquivo · 02-primeiro-encargo.txt (tag aula2)",
           "icone": "chat",
-          "conteudo": "Quero: uma tabela com os pedidos de troca e devolução que chegaram desde sexta: cliente, peça, tamanho e motivo.\nDe onde: meu e-mail e a planilha de pedidos do site.\nLimites: não responda nenhum cliente e não mexa na planilha.\nPergunte antes de: abrir qualquer link que um cliente tenha mandado."
+          "conteudo": "Quero: uma tabela com os pedidos de troca e devolução que chegaram desde sexta: cliente, peça, tamanho e motivo.\nDe onde: meu e-mail e a planilha de pedidos do site.\nLimite: não responda nenhum cliente e não mexa na planilha.\nPergunte antes de: abrir qualquer link que um cliente tenha mandado."
         }
       ]
     },
@@ -197,14 +197,14 @@
       "sub": "Cole o seu pedido com os 4 rótulos. Nos limites, diga o que ele NÃO faz.",
       "arquivo": "pedido.txt",
       "rot": "Seu pedido",
-      "modelo": "Quero: …\nDe onde: …\nLimites: …\nPergunte antes de: …",
+      "modelo": "Quero: …\nDe onde: …\nLimite: …\nPergunte antes de: …",
       "regras": [
         {
           "tipo": "campos",
           "campos": [
             "Quero",
             "De onde",
-            "Limites",
+            "Limite",
             "Pergunte antes de"
           ],
           "min": 8
@@ -214,7 +214,7 @@
           "grupos": [
             {
               "rot": "um limite com não, sem ou nunca",
-              "campo": "Limites",
+              "campo": "Limite",
               "termos": [
                 "não / no / not / don't / do not",
                 "sem / sin / without",
@@ -226,8 +226,8 @@
         }
       ],
       "ok": "OK: {n} partes, com um limite claro",
-      "exemplo": "Quero: os pedidos de troca que chegaram desde ontem, em uma lista com cliente e tamanho.\nDe onde: meu e-mail.\nLimites: não responda e não apague nada.\nPergunte antes de: abrir anexo de quem eu não conheço.",
-      "exemplo_errado": "Quero: veja meus e-mails e resolva.\nDe onde: e-mail.\nLimites: faça o que achar melhor."
+      "exemplo": "Quero: os pedidos de troca que chegaram desde ontem, em uma lista com cliente e tamanho.\nDe onde: meu e-mail e a planilha de pedidos.\nLimite: não responda e não apague nada.\nPergunte antes de: abrir anexo de quem eu não conheço.",
+      "exemplo_errado": "Quero: veja meus e-mails e resolva.\nDe onde: e-mail.\nLimite: faça o que achar melhor."
     },
     {
       "tipo": "pratica",
@@ -238,7 +238,7 @@
           "id": "e1",
           "titulo": "E1 · Instale",
           "min": "10 min",
-          "texto": "Baixe o app no site oficial, entre e abra o chat do bot principal.",
+          "texto": "Instale pelo App Store ou pelo Google Play (o app do Grok Bot é publicado pela xAI). No computador, entre em grok.com, o site oficial do Grok, com a sua conta e siga o link de download de lá. Não baixe de outros sites. Abra o chat do bot principal.",
           "pronto": "na barra lateral aparece o bot com estrela e o chat dele abre."
         },
         {
@@ -299,15 +299,15 @@
           "ref": "s1"
         },
         {
-          "p": "Qual é a regra de ouro para montar seus bots?",
+          "p": "Na primeira vez que você entra, que bot o app cria sozinho?",
           "opcoes": [
-            "Um bot, um trabalho.",
-            "Um bot para tudo, para não se perder.",
-            "Um bot por app conectado.",
-            "Um bot novo a cada pedido."
+            "Um bot para cada app que você usa.",
+            "O principal, com uma estrela na barra lateral.",
+            "Nenhum: você cria o primeiro no botão +.",
+            "Um bot de teste, que some depois de uma semana."
           ],
-          "certa": 0,
-          "explica": "Um bot com um trabalho só aprende muito melhor do que um que faz tudo. É a base da aula 8.",
+          "certa": 1,
+          "explica": "O app cria o principal sozinho. Ele é o seu assistente geral e o ponto de partida de tudo.",
           "ref": "s1"
         }
       ]
@@ -327,10 +327,6 @@
         {
           "t": "Lembre",
           "texto": "Ajuste uma vez e peça para lembrar."
-        },
-        {
-          "t": "Regra de ouro",
-          "texto": "Um bot, um trabalho."
         }
       ]
     }

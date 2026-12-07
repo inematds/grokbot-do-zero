@@ -1,0 +1,362 @@
+{
+  "slug": "computador-celular",
+  "num": 10,
+  "menu": "Celular",
+  "titulo": "La computadora del bot y el celular",
+  "titulo_curto": "Computadora y celular",
+  "minutos": 15,
+  "lead": "Lia está en la parada del autobús y quiere saber cómo fue la mañana en el marketplace donde la tienda también vende. El marketplace no tiene una app conectada. Ella habla con el bot desde el celular, y él entra al panel con el navegador de su propia computadora. En esta clase aprendes a mirar esa computadora, cuándo tomar el control y cómo llevar al equipo en el bolsillo.",
+  "objetivo": "entrar a la app del celular con la misma cuenta, dictarle un encargo al principal fuera de la oficina y abrir su computadora para verlo trabajar.",
+  "competencias": [
+    "acompanhar-computador-do-bot",
+    "delegar-pelo-celular"
+  ],
+  "pecas": [
+    "computador",
+    "voce"
+  ],
+  "aprende": [
+    {
+      "t": "Ver la computadora del bot en vivo"
+    },
+    {
+      "t": "Cuándo tomar el control"
+    },
+    {
+      "t": "Compras con tarjeta de encargo"
+    },
+    {
+      "t": "El celular: voz, atajos y apps del teléfono"
+    }
+  ],
+  "hero_alt": "Hombre camina por la calle hablando con el bot desde el celular, en modo de voz.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Un encargo por voz, desde la calle",
+      "sub": "Haz clic en Siguiente paso.",
+      "nos": [
+        {
+          "id": "voz",
+          "titulo": "Voz",
+          "sub": "desde el celular",
+          "icone": "megafone",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Micrófono para dictar, o el botón de onda para conversar por voz. En el iPhone, puedes llamarlo con un atajo de Siri o con el botón de acción."
+        },
+        {
+          "id": "site",
+          "titulo": "Sitio",
+          "sub": "sin app",
+          "icone": "nuvem",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "El bot abre el panel del marketplace en el navegador de su computadora. La primera vez usa el login de la bóveda; después, la sesión ya está abierta."
+        },
+        {
+          "id": "trava",
+          "titulo": "¿Se traba?",
+          "sub": "captcha, banco",
+          "icone": "cadeado",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Login de la empresa, clave de acceso, captcha que no resuelve, código QR, confirmación del banco: te avisa en el chat y te pasa la computadora."
+        },
+        {
+          "id": "controle",
+          "titulo": "Tú",
+          "sub": "toma el control",
+          "icone": "usuario",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Abre su computadora y toma el control. El mouse y el teclado son tuyos, dentro de la pantalla del bot. Haz solo ese paso, suelta y dile en el chat que siga. Puedes hacerlo desde el celular."
+        },
+        {
+          "id": "resposta",
+          "titulo": "Respuesta",
+          "sub": "en el chat",
+          "icone": "chat",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "\"Entraron 7 ventas; dos clientas preguntaron por la talla M, sin respuesta.\" Si el sitio pide verificar de nuevo, se detiene y avisa, en vez de intentar saltárselo."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "voz",
+          "para": "site"
+        },
+        {
+          "de": "site",
+          "para": "trava",
+          "rot": "a veces"
+        },
+        {
+          "de": "trava",
+          "para": "controle"
+        },
+        {
+          "de": "controle",
+          "para": "resposta",
+          "rot": "sigue"
+        },
+        {
+          "de": "site",
+          "para": "resposta",
+          "rot": "ok"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "voz",
+            "site"
+          ],
+          "ligar": [
+            "voz>site"
+          ],
+          "titulo": "Pides desde cualquier lugar.",
+          "texto": "El trabajo ocurre en la nube, no en tu celular."
+        },
+        {
+          "acende": [
+            "site",
+            "trava",
+            "controle"
+          ],
+          "ligar": [
+            "site>trava",
+            "trava>controle"
+          ],
+          "titulo": "Solo el paso que él no puede.",
+          "texto": "Tomas el control, lo haces y sueltas."
+        },
+        {
+          "acende": [
+            "controle",
+            "resposta"
+          ],
+          "ligar": [
+            "controle>resposta",
+            "site>resposta"
+          ],
+          "titulo": "Llega la respuesta.",
+          "texto": "El código de acceso por correo lo lee él mismo, del correo conectado o de su propio correo."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "La computadora en la nube y la tuya",
+      "sub": "Haz clic en cada bloque.",
+      "nos": [
+        {
+          "titulo": "Ver en vivo",
+          "sub": "en el panel",
+          "icone": "play",
+          "detalhe": "En el panel del bot, en actividad, está su computadora, con el estado (durmiendo, trabajando, conectando). Abierta, muestra el escritorio y el navegador: clics, escritura, páginas. Puedes cerrar todo, incluso tu computadora: el trabajo sigue en la nube."
+        },
+        {
+          "titulo": "Una máquina",
+          "sub": "pantallas separadas",
+          "icone": "camadas",
+          "detalhe": "Todos los bots usan la misma computadora, cada uno en su pantalla, al mismo tiempo. Sesiones, archivos y contraseñas se comparten: son pantallas para trabajar, no bóvedas separadas."
+        },
+        {
+          "titulo": "Compras",
+          "sub": "tarjeta de pedido",
+          "icone": "check",
+          "detalhe": "\"Busca cinta adhesiva para embalaje, caja de 12 rollos, con entrega antes del viernes.\" Llegan tarjetas con fotos y por qué sirve; al elegir, una tarjeta de encargo muestra tienda, artículos, dirección, pago y total. Cancelar no cobra nada."
+        },
+        {
+          "titulo": "TU computadora",
+          "sub": "nunca permitir",
+          "icone": "escudo",
+          "forte": true,
+          "detalhe": "Un bot puede pedir ejecutar algo en la computadora que tienes enfrente. En Configuración, sección de la computadora: preguntar siempre (la opción por defecto), permitir siempre o nunca permitir. Recomendación: nunca, salvo que haya un motivo concreto."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Un encargo para hacer desde la calle",
+      "sub": "Léelo en voz alta al micrófono, con tus propias palabras.",
+      "blocos": [
+        {
+          "rot": "Archivo · 10-pedidos-voz.txt (tag aula10)",
+          "icone": "megafone",
+          "conteudo": "Dónde estoy: en la parada del autobús, solo con el celular.\nEncargo: entra al panel del marketplace donde vende la tienda y dime cuántas ventas entraron hoy y si alguna clienta hizo una pregunta que sigue sin respuesta.\nLímite: no respondas ninguna pregunta; solo tráeme su texto.\nAvísame cuando: termines, o si el sitio pide confirmar el acceso."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Revisa tu encargo por voz",
+      "sub": "Antes de salir, escribe el encargo con las 4 líneas. En la calle, solo tienes que hablar.",
+      "arquivo": "pedido-voz.txt",
+      "rot": "Tu encargo",
+      "modelo": "Dónde estoy: …\nEncargo: …\nLímite: …\nAvísame cuando: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Dónde estoy",
+            "Encargo",
+            "Límite",
+            "Avísame cuando"
+          ],
+          "min": 6
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "un límite con no, sin o nunca",
+              "campo": "Límite",
+              "termos": [
+                "não / no / not / don't / do not",
+                "sem / sin / without",
+                "nunca / never",
+                "nada / nothing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} líneas, con un límite claro",
+      "exemplo": "Dónde estoy: en el carro, solo con el celular.\nEncargo: revisa si el taller de confección respondió sobre el retraso y resúmelo.\nLímite: no le respondas al taller.\nAvísame cuando: termines o si me necesitas.",
+      "exemplo_errado": "Encargo: resuelve el retraso.\nLímite: lo que haga falta."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "El equipo en el bolsillo",
+      "sub": "Haz clic en cada bloque. Dic/2026.",
+      "nos": [
+        {
+          "titulo": "La app",
+          "sub": "misma cuenta",
+          "icone": "usuario",
+          "detalhe": "iPhone con iOS 18 o más reciente, o Android 9 o más reciente. Los mismos bots, conversaciones, rutinas y computadora, en el mismo plan, sin pagar de nuevo. Puedes aprobar tarjetas, ver la computadora y pausar rutinas."
+        },
+        {
+          "titulo": "Apps del dispositivo",
+          "sub": "con la app abierta",
+          "icone": "calendario",
+          "detalhe": "Solo desde el celular: leer y modificar la agenda del dispositivo (nunca invita a nadie), buscar un contacto, poner una alarma o un temporizador y, en el iPhone, recordatorios. Autoriza cada app del dispositivo en la sección de conectar apps. En la Mac hay algo parecido: mensajes, notas, recordatorios, agenda y contactos."
+        },
+        {
+          "titulo": "En X",
+          "sub": "fuera de la UE",
+          "icone": "chat",
+          "detalhe": "Puedes hablar con los bots por el chat de X o etiquetar al bot en un post (\"resume esta conversación\"). Requiere la cuenta de X vinculada a la de Grok y no funciona con cuentas de la Unión Europea. Cada encargo consume uso."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Práctica: desde la calle",
+      "sub": "Hazlo en orden.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Instala",
+          "min": "5 min",
+          "texto": "Instala Grok Bot desde la tienda de tu celular, si todavía no lo hiciste, y entra con la misma cuenta.",
+          "pronto": "los mismos bots y conversaciones aparecen en el celular."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · Dicta y observa",
+          "min": "15 min",
+          "texto": "Pasa el encargo por el verificador. Fuera de la oficina, díctaselo al principal y abre su computadora.",
+          "pronto": "el verificador dice <b>OK: 4 linhas</b> y viste el navegador del bot trabajando, en vivo, desde el celular."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · Tu computadora",
+          "min": "2 min",
+          "texto": "En Configuración, sección de la computadora, mira la opción de ejecución en esta computadora.",
+          "pronto": "la opción está en nunca permitir (o tienes un motivo concreto por escrito para otra)."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Pon a prueba lo que aprendiste",
+      "sub": "La explicación aparece después de tu respuesta.",
+      "perguntas": [
+        {
+          "p": "El sitio pide un captcha que el bot no resuelve. ¿Qué haces?",
+          "opcoes": [
+            "Manda la contraseña por el chat.",
+            "Toma el control, resuelve solo el captcha y dile que siga.",
+            "Apaga la computadora del bot.",
+            "Pídele que intente saltarse la verificación de otra forma."
+          ],
+          "certa": 1,
+          "explica": "Tú haces solo el paso que él no puede y se lo devuelves. Saltarse la verificación, nunca.",
+          "ref": "s1"
+        },
+        {
+          "p": "Cerraste la laptop. ¿Qué pasa con el trabajo del bot?",
+          "opcoes": [
+            "Se detiene y vuelve a empezar cuando la abras.",
+            "Pasa al celular.",
+            "Sigue en la computadora de la nube.",
+            "Se cancela después de 30 minutos."
+          ],
+          "certa": 2,
+          "explica": "La computadora del bot está en la nube. Cerrar la tuya no cambia nada para él.",
+          "ref": "s2"
+        },
+        {
+          "p": "¿Cuál es la recomendación para que el bot ejecute cosas en TU computadora?",
+          "opcoes": [
+            "Nunca permitirlo, salvo por un motivo concreto.",
+            "Permitir siempre, para ganar tiempo.",
+            "Preguntar siempre, que es lo predeterminado.",
+            "Permitirlo solo de noche."
+          ],
+          "certa": 0,
+          "explica": "Su trabajo es en la nube. Abre tu computadora solo con un motivo claro.",
+          "ref": "s2"
+        },
+        {
+          "p": "En la compra guiada (búsqueda de productos), ¿qué aparece antes de cualquier cobro?",
+          "opcoes": [
+            "El Auto Review del bot, que revisa el monto antes de pagar.",
+            "El uso semanal del plan.",
+            "La sesión abierta en el sitio.",
+            "La tarjeta de encargo, que espera a que pagues o canceles."
+          ],
+          "certa": 3,
+          "explica": "La tarjeta de encargo muestra tienda, artículos, dirección y total, y espera a que pagues o canceles. Recuerda la excepción de la clase 4: una tarjeta guardada en la bóveda el bot la puede usar sin preguntar cada vez.",
+          "ref": "s2"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumen de la clase",
+      "itens": [
+        {
+          "t": "Computadora",
+          "texto": "Mira cuando quieras; toma solo el paso que él no puede."
+        },
+        {
+          "t": "Sitios",
+          "texto": "Bóveda y sesión abierta."
+        },
+        {
+          "t": "Tu PC",
+          "texto": "Cerrada para los bots."
+        },
+        {
+          "t": "Celular",
+          "texto": "Pide desde cualquier lugar."
+        }
+      ]
+    }
+  ]
+}

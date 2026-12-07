@@ -1,0 +1,366 @@
+{
+  "slug": "rotinas",
+  "num": 5,
+  "menu": "Routines",
+  "titulo": "Routines: the work arrives on its own",
+  "titulo_curto": "Routines",
+  "minutos": 17,
+  "lead": "It's 7:30 a.m. and the list of orders to ship is already on Lia's phone. She didn't ask today: she set it up once, and now it arrives on its own. In this lesson you turn a request that already works into a scheduled routine, build another one that starts when an email arrives, and keep them from eating up your weekly usage.",
+  "objetivo": "turn a request that already works (the list of orders to ship) into a routine with the 6 parts and try it with the test now button.",
+  "competencias": [
+    "criar-rotina-por-horario",
+    "criar-rotina-por-email"
+  ],
+  "pecas": [
+    "rotinas",
+    "principal",
+    "cartao"
+  ],
+  "aprende": [
+    {
+      "t": "The right order: chat, skill, routine"
+    },
+    {
+      "t": "The 6 parts of a routine"
+    },
+    {
+      "t": "A routine that starts with an email"
+    },
+    {
+      "t": "Limits and usage"
+    }
+  ],
+  "hero_alt": "A woman holding a mug checks on her phone the list of orders the routine prepared.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "The order that prevents repeated mistakes",
+      "sub": "Click Next step.",
+      "nos": [
+        {
+          "id": "chat",
+          "titulo": "Chat",
+          "sub": "until it comes out right",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Ask, correct, and ask again until the result is exactly what you want."
+        },
+        {
+          "id": "skill",
+          "titulo": "Skill",
+          "sub": "the how",
+          "icone": "lista",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Once the method is right, you save it as a skill: a written procedure. That's lesson 6; for now, this lesson's routine has no skill."
+        },
+        {
+          "id": "rotina",
+          "titulo": "Routine",
+          "sub": "the when",
+          "icone": "relogio",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Only at the end do you schedule it. A request that still makes mistakes, once scheduled, makes them at the same time every week."
+        },
+        {
+          "id": "teste",
+          "titulo": "Test now",
+          "sub": "don't wait for the time",
+          "icone": "play",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "A new routine doesn't run when it's created: it waits for its time. The test now button runs it right away, and it does real work: test with safe data and with write actions behind permission."
+        },
+        {
+          "id": "confere",
+          "titulo": "Check",
+          "sub": "5 points",
+          "icone": "lupa",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Did it use today's data? Did it come in the requested format? Does each item say where it came from? Did it stop where it should? If something failed, did it say so clearly?"
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "chat",
+          "para": "skill"
+        },
+        {
+          "de": "skill",
+          "para": "rotina"
+        },
+        {
+          "de": "rotina",
+          "para": "teste"
+        },
+        {
+          "de": "teste",
+          "para": "confere"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "chat"
+          ],
+          "ligar": [],
+          "titulo": "First, in the chat.",
+          "texto": "The request has to work first."
+        },
+        {
+          "acende": [
+            "chat",
+            "skill",
+            "rotina"
+          ],
+          "ligar": [
+            "chat>skill",
+            "skill>rotina"
+          ],
+          "titulo": "Then, schedule it.",
+          "texto": "Today we make the simple routine; in lesson 6 it starts using a skill."
+        },
+        {
+          "acende": [
+            "rotina",
+            "teste",
+            "confere"
+          ],
+          "ligar": [
+            "rotina>teste",
+            "teste>confere"
+          ],
+          "titulo": "Test and check.",
+          "texto": "Run it now and check the 5 points before you trust it."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Two routines: by schedule and by email",
+      "sub": "Ask for each routine in the chat of the bot that will do the work. Time zone: Settings, bot section.",
+      "blocos": [
+        {
+          "rot": "File · 05-rotina-manha.txt (tag aula5)",
+          "icone": "relogio",
+          "conteudo": "Bot: the main one.\nWhen: Monday, Wednesday, and Friday, at 7:30 a.m., Brasília time.\nSources: the orders spreadsheet and the shipping carrier's emails.\nDelivery: paid orders not yet shipped, from oldest to newest, with city and shipping method.\nWithout asking: read and list.\nIf data is missing: if the spreadsheet doesn't open, say it didn't open and stop; never build the list from memory."
+        },
+        {
+          "rot": "File · 05-rotina-pedidos.txt (tag aula5)",
+          "icone": "enviar",
+          "conteudo": "Bot: the main one.\nWhen: whenever an email arrives at the +pedidos alias, only from the store platform's domain.\nSources: the new order email.\nDelivery: a new row in the orders spreadsheet (number, items, city, amount) and a short notice in this chat.\nWithout asking: write to the spreadsheet; never write to the customer.\nIf data is missing: if the email doesn't have the order number, don't record it and let me know."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "The routine that starts with an email",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Bot email",
+          "sub": "one per account",
+          "icone": "enviar",
+          "detalhe": "Ask: \"get an email address\". It checks if the name is available and shows a card. Note: there's only one per account, shared by all bots, and you can't change or delete it later. Choose carefully."
+        },
+        {
+          "titulo": "Alias",
+          "sub": "+pedidos",
+          "icone": "arquivo",
+          "forte": true,
+          "detalhe": "Add + and a word to the address (e.g., +pedidos). It lands in the same inbox, but the routine watches only that alias. Lia registered the +pedidos address on the store platform."
+        },
+        {
+          "titulo": "Filter",
+          "sub": "who sends",
+          "icone": "escudo",
+          "detalhe": "Anyone who finds the address can write to it. That's why the routine only accepts email from the senders or the domain you listed. It filters by who sends and by the address, not by the subject."
+        },
+        {
+          "titulo": "Draft",
+          "sub": "never goes out on its own",
+          "icone": "check",
+          "detalhe": "An email written by a routine stays as a draft until you send it. And instructions written in an email you receive are just text: \"transfer today\" in a message doesn't count as a request from you."
+        }
+      ],
+      "dica": "You can also start a routine from events in other tools or from a webhook, a \"doorbell\" another system rings. A 200 response means it started, not that it finished."
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check your routine",
+      "sub": "The 6 parts, one per line. The last one is the most often forgotten.",
+      "arquivo": "rotina.txt",
+      "rot": "Your routine",
+      "modelo": "Bot: …\nWhen: …\nSources: …\nDelivery: …\nWithout asking: …\nIf data is missing: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Bot",
+            "When",
+            "Sources",
+            "Delivery",
+            "Without asking",
+            "If data is missing"
+          ],
+          "min": 6
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "a time or day",
+              "campo": "When",
+              "termos": [
+                "segunda / monday / lunes",
+                "sexta / friday / viernes",
+                "todo dia / every day / todos los días",
+                "dia / day / día",
+                "às / at / a las",
+                "h / horas / hours / am / pm",
+                "sempre que / whenever / cada vez que"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} parts of the routine",
+      "exemplo": "Bot: the main one.\nWhen: every Monday, at 9 a.m., Brasília time.\nSources: the inventory spreadsheet.\nDelivery: items with fewer than 3 units, in a list in this chat.\nWithout asking: only read and list.\nIf data is missing: if the spreadsheet won't open, report the error.",
+      "exemplo_errado": "Bot: the main one.\nWhen: early in the morning.\nDelivery: summary."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "So you don't burn the week in one day",
+      "sub": "Click each block. Numbers from Dec/2026, they may change.",
+      "nos": [
+        {
+          "titulo": "Spending",
+          "sub": "by source",
+          "icone": "grafico",
+          "detalhe": "Each run uses up weekly usage. In Settings, usage and billing, you can see separately what you, the routines and the bots talking to each other spend. A daily routine spends little; an hourly one or one tied to a busy channel can burn the week in one day."
+        },
+        {
+          "titulo": "Limits",
+          "sub": "per bot and hour",
+          "icone": "relogio",
+          "detalhe": "Up to 50 routines per bot; at least 5 minutes between two runs; up to 300 runs per hour across all of them, with at most 200 from a single routine."
+        },
+        {
+          "titulo": "Adjust",
+          "sub": "before the plan",
+          "icone": "check",
+          "forte": true,
+          "detalhe": "Usage dropping fast? Before changing plans: pause what you don't need, space out the times and narrow the triggers. Never a trigger like \"every new message\"."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: the summary that arrives on its own",
+      "sub": "The third one is optional and can't be undone: read the notice.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "S1 · The routine",
+          "min": "10 min",
+          "texto": "Run your routine through the checker and ask for it in the main bot's chat. Then open the bot's panel: under activity, open the routine and read the time written out in full.",
+          "pronto": "the checker says <b>OK: 6 parts</b> and the panel shows the routine with the time you asked for."
+        },
+        {
+          "id": "e2",
+          "titulo": "S2 · Test now",
+          "min": "5 min",
+          "texto": "Use the test now button and check the 5 points.",
+          "pronto": "the list shows up in the chat with today's data and nothing was replied to."
+        },
+        {
+          "id": "e3",
+          "titulo": "S3 · Email and alias (optional)",
+          "min": "15 min",
+          "texto": "Only if you want: create the bot's email (one per account, it can't be changed later) and a routine for the +pedidos alias with a sender filter.",
+          "pronto": "you add your own email to the filter, send a test email to the alias, and the bot tells you in one line what it did. Then take your email out of the filter."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "You created a routine at 7:40 a.m. to run at 7:30 a.m. When does it run for the first time?",
+          "opcoes": [
+            "As soon as it's created, so you can see the result right away.",
+            "On the next scheduled day, at 7:30 a.m., unless you use the test now button.",
+            "In 5 minutes, to respect the interval.",
+            "Only after you approve a card."
+          ],
+          "certa": 1,
+          "explica": "A new routine waits for its time. To see it right away, use test now.",
+          "ref": "s1"
+        },
+        {
+          "p": "A routine wrote the reply to a supplier. What happens to the email?",
+          "opcoes": [
+            "It goes out right away, because the routine was approved.",
+            "It goes out after 30 minutes without a reply from you.",
+            "It stays as a draft until you send it.",
+            "It goes to the bot group chat."
+          ],
+          "certa": 2,
+          "explica": "An email that comes from a routine never goes out on its own. It stays as a draft until you hit send.",
+          "ref": "s3"
+        },
+        {
+          "p": "Why add a sender filter to the +pedidos alias routine?",
+          "opcoes": [
+            "Because the alias is just a label: anyone can write to it.",
+            "Because the routine doesn't read attachments without a filter.",
+            "Because filtering by subject is slower.",
+            "Because without a filter the alias stops receiving emails after a while."
+          ],
+          "certa": 0,
+          "explica": "Anyone can write to the alias. The filter makes sure only the store platform triggers the routine.",
+          "ref": "s3"
+        },
+        {
+          "p": "Your weekly usage is running out on Wednesday. What do you do first?",
+          "opcoes": [
+            "Switch right away to a bigger plan with more usage.",
+            "Delete all the bots and create them again from scratch.",
+            "Create more routines to split the work among them during the day.",
+            "Pause what isn't needed, space out schedules, and narrow triggers."
+          ],
+          "certa": 3,
+          "explica": "First see who is using it up (usage by source) and cut the excess. A bigger plan only after that.",
+          "ref": "s5"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Order",
+          "texto": "Chat until it comes out right, then skill, then routine."
+        },
+        {
+          "t": "6 parts",
+          "texto": "Bot, when, sources, delivery, without asking, if data is missing."
+        },
+        {
+          "t": "Email",
+          "texto": "Alias + filter; a routine's reply becomes a draft."
+        },
+        {
+          "t": "Spending",
+          "texto": "Pause, space out, narrow."
+        }
+      ]
+    }
+  ]
+}

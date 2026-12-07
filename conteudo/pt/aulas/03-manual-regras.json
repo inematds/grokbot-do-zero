@@ -5,7 +5,7 @@
   "titulo": "O manual do negócio e as regras do jogo",
   "titulo_curto": "Manual e regras",
   "minutos": 18,
-  "lead": "O mesmo bot pode responder um cliente como qualquer loja da internet ou como a sua. A diferença é o manual: o que você vende, como fala, o que nunca faz. E você só confia nele quando decide o que ele faz sozinho e o que pergunta antes.",
+  "lead": "Pergunte a um bot novo qual é o prazo de troca da sua loja e ele vai chutar. Ele não conhece o seu negócio até alguém contar. Nesta aula você monta esse manual sem escrever do zero e decide o que o bot faz sozinho e o que pergunta antes.",
   "objetivo": "dar ao bot o manual do seu negócio e criar 3 regras: perguntar antes de enviar, perguntar antes de apagar e permitir o que é seguro.",
   "competencias": [
     "montar-manual-do-negocio",
@@ -155,13 +155,13 @@
         {
           "titulo": "Anexe 2 ou 3 documentos",
           "texto": [
-            "A Lia, que tem uma loja de roupas online, anexou a política de trocas, a tabela de medidas e três respostas a clientes que ela acha perfeitas."
+            "A Lia anexou a política de trocas, a tabela de medidas e a lista das perguntas que as clientes mais fazem."
           ]
         },
         {
           "titulo": "Revise e guarde",
           "texto": [
-            "No fim ele mostra um resumo. Corrija e só então diga: pode guardar."
+            "Ele escreve em poucas linhas o que entendeu. Risque o que está errado, complete o que falta e aprove; só então isso passa a valer."
           ]
         }
       ]
@@ -175,7 +175,7 @@
           "titulo": "Memória",
           "sub": "do bot",
           "icone": "memoria",
-          "detalhe": "Cada bot guarda sozinho o que acha útil: como você gosta, suas regras, um registro do que fez. Para garantir, diga \"lembre que…\". Cada bot tem a sua; só alguns dados, como nome e fuso horário, valem para todos. Não há tela de memória: pergunte \"o que você lembra de mim?\", corrija no chat ou peça para esquecer. Reiniciar a conversa não apaga; só apagar o bot."
+          "detalhe": "Cada bot guarda sozinho o que acha útil: como você gosta, suas regras, um registro do que fez. Para garantir, diga \"lembre que…\". Cada bot tem a sua; só alguns dados, como nome e fuso horário, valem para todos. Não há tela de memória: pergunte \"o que você lembra de mim?\", corrija no chat ou peça para esquecer. Reiniciar a conversa não apaga a memória; só apagar o bot apaga."
         },
         {
           "titulo": "Documento",
@@ -200,7 +200,7 @@
         {
           "rot": "Arquivo · 03-entrevista.txt (tag aula3)",
           "icone": "chat",
-          "conteudo": "Você vai trabalhar na minha loja. Quero que você me conheça como um vendedor novo me conheceria no primeiro dia.\nMe pergunte, uma coisa de cada vez: como é a minha cliente, quais peças mais saem, como eu respondo quem reclama de atraso e que promessas eu não faço.\nAnexei a política de trocas e a tabela de medidas.\nQuando achar que já sabe o bastante, escreva em 10 linhas o que entendeu. Eu corrijo, e só depois você guarda."
+          "conteudo": "Faça de conta que hoje é o seu primeiro dia na minha loja e eu sou a dona.\nComece me pedindo para contar como foi a última semana. A partir do que eu disser, pergunte o que faltar para você atender uma cliente sem me chamar.\nQuando houver duas formas de responder alguma coisa, me mostre as duas e eu escolho.\nAnexei a política de trocas e a tabela de medidas.\nNo fim, me mostre o que entendeu em tópicos. Depois que eu aprovar, isso passa a valer."
         },
         {
           "rot": "Arquivo · 03-regras.txt (tag aula3)",
@@ -224,7 +224,7 @@
           "titulo": "Dinheiro",
           "sub": "comprar, mover",
           "icone": "grafico",
-          "detalhe": "Comprar ou mover dinheiro."
+          "detalhe": "Comprar ou mover dinheiro. Uma exceção que você controla: cartão salvo no cofre o bot pode usar sem perguntar a cada vez (aula 4). Quer aprovar cada compra? Não salve o cartão."
         },
         {
           "titulo": "Apagar",
@@ -280,7 +280,7 @@
           "id": "e2",
           "titulo": "E2 · As 3 regras",
           "min": "10 min",
-          "texto": "Escreva as 3 regras no conferidor até dar OK. Depois crie cada uma em Configurações, na parte de permissões, e deixe as aprovações no revisor automático.",
+          "texto": "Escreva as 3 regras no conferidor até dar OK. Depois abra Configurações › Permissões. Deixe as aprovações em revisor automático (é o padrão). Em cada lista, perguntar sempre ou permitir sem perguntar, clique em adicionar regra e cole a frase.",
           "pronto": "o conferidor diz <b>OK: 3 regras</b> e as permissões mostram 2 regras em perguntar sempre e 1 em permitir."
         }
       ]

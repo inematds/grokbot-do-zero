@@ -6,7 +6,7 @@
   "titulo_curto": "Equipe saudável",
   "minutos": 16,
   "lead": "Uma equipe de bots acumula apps que ninguém usa, rotinas que falham caladas e sessões abertas em sites esquecidos. Nesta última aula você aprende a trazer e compartilhar modelos sem vazar nada, a ver o que gasta e a fazer uma revisão de 10 minutos por mês. E fecha com o seu projeto final.",
-  "objetivo": "deixar a revisão do mês como rotina do primeiro dia útil e montar a sua equipe mínima: principal, 2 especialistas, 2 rotinas, 1 skill e a pasta cérebro.",
+  "objetivo": "deixar a revisão do mês como rotina e montar a sua equipe mínima: principal, 2 especialistas, 2 rotinas, 1 skill e a pasta cérebro.",
   "competencias": [
     "revisar-equipe-de-bots",
     "controlar-gasto",
@@ -38,7 +38,7 @@
     {
       "tipo": "fluxo",
       "titulo": "A revisão do mês, em 6 pontos",
-      "sub": "10 minutos no primeiro dia útil. Clique em Próximo passo.",
+      "sub": "10 minutos na primeira segunda-feira do mês. Clique em Próximo passo.",
       "nos": [
         {
           "id": "rotinas",
@@ -65,7 +65,7 @@
           "icone": "nuvem",
           "col": 3,
           "lin": 1,
-          "detalhe": "Se um bot entrou num site de que não precisa mais, peça para fechar a sessão."
+          "detalhe": "Se um bot entrou num site de que não precisa mais, peça para fechar a sessão. Ao encerrar um projeto, a ordem é: rotinas, sessões, apps, arquivos e, por último, o bot. Apagar o bot não apaga os arquivos nem as sessões dele."
         },
         {
           "id": "arquivos",
@@ -144,7 +144,7 @@
             "cofre>regras"
           ],
           "titulo": "O que ficou guardado.",
-          "texto": "Arquivos, cofre e, por último, as suas regras. Transforme a revisão em rotina: o principal prepara a lista e não mexe em nada."
+          "texto": "Arquivos, cofre e, por último, as suas regras. Transforme a revisão em rotina: o principal pergunta item por item e só mexe com o seu ok."
         }
       ]
     },
@@ -156,12 +156,12 @@
         {
           "rot": "Arquivo · 11-revisao-mensal.txt (tag aula11)",
           "icone": "calendario",
-          "conteudo": "No primeiro dia útil de cada mês, às 10h, me mande uma lista curta para eu decidir o que limpar:\n1. Rotinas que falharam no mês, com o motivo.\n2. Apps conectados que nenhum bot usou.\n3. Sites em que você ainda está logado.\n4. Arquivos no seu computador com dado de cliente.\n5. Logins guardados no cofre de sites que eu talvez não use mais.\n6. As minhas regras de perguntar e de permitir, para eu reler.\nNão desconecte, não apague e não feche nada. Eu decido."
+          "conteudo": "Na primeira segunda-feira de cada mês, às 8h, me traga 6 itens, um de cada vez. Em cada um, diga o que encontrou e me faça uma pergunta:\n1. Rotinas que falharam no mês, com o motivo. Pauso alguma?\n2. Apps conectados que nenhum bot usou. Desconecto algum?\n3. Sites em que eu (o bot) ainda estou logado sem precisar. Fecho a sessão?\n4. Arquivos com dado de cliente no meu computador. Apago algum?\n5. Logins no cofre de sites que você parece não usar mais. Apago algum?\n6. As suas regras de perguntar e de permitir. Quer reler?\nNão mude nada sem o seu ok em cada item."
         },
         {
           "rot": "Arquivo · 11-limpar-copia.txt (tag aula11)",
           "icone": "escudo",
-          "conteudo": "Vou compartilhar uma cópia sua como modelo.\nRevise suas skills e rotinas e me diga quais dados da minha loja ficariam à vista: nomes de clientes e fornecedores, endereços de pastas, chaves, e-mails.\nNa cópia, troque cada um por um exemplo genérico. Não mude nada em você."
+          "conteudo": "Quero transformar você num modelo que outras lojas possam usar.\nFaça uma tabela de duas colunas: à esquerda, cada trecho seu que só faz sentido para a minha loja; à direita, o que você poria no lugar.\nEu aprovo a tabela. Só então você monta a cópia. Você mesmo não muda."
         }
       ]
     },
@@ -259,8 +259,8 @@
           "id": "e1",
           "titulo": "E1 · A revisão como rotina",
           "min": "10 min",
-          "texto": "Crie a rotina do primeiro dia útil com o texto do kit e teste agora.",
-          "pronto": "a lista sai com os 6 itens e nada foi desconectado, apagado ou fechado."
+          "texto": "Crie a rotina da primeira segunda-feira do mês com o texto do kit e teste agora.",
+          "pronto": "as 6 perguntas chegam uma por vez e nada muda sem o seu ok."
         },
         {
           "id": "e2",
@@ -316,12 +316,12 @@
           "p": "Na rotina da revisão do mês, o que o bot faz?",
           "opcoes": [
             "Desconecta os apps parados e apaga o que sobrou no computador.",
-            "Prepara a lista e não mexe em nada; quem decide é você.",
+            "Pergunta item por item e só muda algo com o seu ok.",
             "Fecha todas as sessões abertas.",
             "Publica a equipe como modelo."
           ],
           "certa": 1,
-          "explica": "Ele prepara e você decide o que desconectar e apagar. É a mesma fronteira do curso inteiro.",
+          "explica": "Ele pergunta e você decide o que desconectar e apagar. É a mesma fronteira do curso inteiro.",
           "ref": "s2"
         }
       ]
@@ -340,7 +340,7 @@
         },
         {
           "t": "Mês",
-          "texto": "Revisão de 6 pontos no primeiro dia útil."
+          "texto": "Revisão de 6 pontos na primeira segunda-feira do mês."
         },
         {
           "t": "Equipe",

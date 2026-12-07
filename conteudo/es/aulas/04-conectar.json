@@ -1,0 +1,381 @@
+{
+  "slug": "conectar",
+  "num": 4,
+  "menu": "Apps",
+  "titulo": "Conectar apps sin entregar la contraseña",
+  "titulo_curto": "Conectar sin contraseña",
+  "minutos": 16,
+  "lead": "Para organizar tu correo, el bot necesita entrar en él. ¿Le doy mi contraseña a una IA? No. En esta clase conectas correo, agenda y Drive, y das acceso a los sitios donde trabajas, sin que el bot vea ninguna contraseña.",
+  "objetivo": "conectar el correo, la agenda y Drive, y pedir lo que hay que resolver antes del viernes, con @ para cada app, sin que el bot responda nada.",
+  "competencias": [
+    "conectar-apps-sem-senha",
+    "usar-cofre-e-assumir-controle"
+  ],
+  "pecas": [
+    "apps",
+    "computador",
+    "regras"
+  ],
+  "aprende": [
+    {
+      "t": "App conectada o sitio por el navegador"
+    },
+    {
+      "t": "Conectar correo, agenda y Drive"
+    },
+    {
+      "t": "La bóveda y los pasos que solo tú haces"
+    },
+    {
+      "t": "Conectar solo lo que la tarea necesita"
+    }
+  ],
+  "hero_alt": "Mujer autoriza en el celular el acceso del bot al correo, sin escribir la contraseña en el chat.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Dos caminos, ninguna contraseña en el chat",
+      "sub": "Haz clic en Siguiente paso.",
+      "nos": [
+        {
+          "id": "pedido",
+          "titulo": "Tarea",
+          "sub": "necesita un servicio",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Leer el correo, mirar la agenda, entrar al sitio del proveedor."
+        },
+        {
+          "id": "app",
+          "titulo": "App",
+          "sub": "conectada",
+          "icone": "chip",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "El mejor camino cuando existe: el bot trabaja directo con los datos, más rápido y con menos errores que haciendo clic en pantallas. Herramienta fuera del catálogo con conector para IA (servidor MCP): pídele al bot que la conecte por la dirección, o agrega un conector personalizado al final del catálogo."
+        },
+        {
+          "id": "permissao",
+          "titulo": "Permiso",
+          "sub": "no la contraseña",
+          "icone": "check",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Entras en la pantalla del propio Google y aceptas. Lo que queda guardado es un permiso; el bot usa el correo sin tener nunca la contraseña."
+        },
+        {
+          "id": "site",
+          "titulo": "Sitio",
+          "sub": "sin app",
+          "icone": "nuvem",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Portal de proveedor, banco, plataforma de cliente: el bot entra por el navegador de su computadora, en la nube."
+        },
+        {
+          "id": "cofre",
+          "titulo": "Bóveda",
+          "sub": "o gestor",
+          "icone": "cadeado",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "En la pantalla de inicio de sesión busca, en este orden: la bóveda de Grok Bot, tu gestor de contraseñas conectado y, por último, un formulario seguro para que tú escribas. La contraseña va directo a la página; el bot no la ve y no queda en el chat."
+        },
+        {
+          "id": "sessao",
+          "titulo": "Sesión",
+          "sub": "queda abierta",
+          "icone": "relogio",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Después de entrar, la sesión queda abierta en su computadora. La próxima vez, entra directo. Todos tus bots usan la misma computadora: si uno entró, todos están dentro."
+        },
+        {
+          "id": "controle",
+          "titulo": "Tú",
+          "sub": "toma el control",
+          "icone": "usuario",
+          "col": 2,
+          "lin": 3,
+          "detalhe": "Inicio de sesión de la empresa, llave de acceso, captcha, confirmación del banco en el celular: el bot te pasa la computadora. Tú haces solo ese paso y le dices que siga."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "pedido",
+          "para": "app",
+          "rot": "hay"
+        },
+        {
+          "de": "app",
+          "para": "permissao"
+        },
+        {
+          "de": "pedido",
+          "para": "site",
+          "rot": "no"
+        },
+        {
+          "de": "site",
+          "para": "cofre"
+        },
+        {
+          "de": "cofre",
+          "para": "sessao"
+        },
+        {
+          "de": "cofre",
+          "para": "controle",
+          "rot": "frena"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "pedido",
+            "app",
+            "permissao"
+          ],
+          "ligar": [
+            "pedido>app",
+            "app>permissao"
+          ],
+          "titulo": "¿Hay app? Conéctala.",
+          "texto": "Inicio de sesión en el propio servicio, y queda solo el permiso."
+        },
+        {
+          "acende": [
+            "pedido",
+            "site",
+            "cofre",
+            "sessao"
+          ],
+          "ligar": [
+            "pedido>site",
+            "site>cofre",
+            "cofre>sessao"
+          ],
+          "titulo": "¿No tiene? Navegador y bóveda.",
+          "texto": "La contraseña va directo a la página y la sesión queda abierta."
+        },
+        {
+          "acende": [
+            "cofre",
+            "controle"
+          ],
+          "ligar": [
+            "cofre>controle"
+          ],
+          "titulo": "Paso que solo tú haces.",
+          "texto": "Captcha o banco: tú tomas el control solo en ese paso."
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Conectar y usar",
+      "sub": "Con la lupa, llega a la parte de conectar apps. El catálogo tiene pestañas por tipo, búsqueda y cuántas ya conectaste.",
+      "passos": [
+        {
+          "titulo": "Conecta",
+          "texto": [
+            "Busca Gmail y agrégalo. En la pantalla de Google, inicia sesión y acepta. Si se traba, usa reconectar en la ficha de la app."
+          ]
+        },
+        {
+          "titulo": "Revisa la ficha",
+          "texto": [
+            "La cuenta tiene que aparecer como conectada. En los permisos de lectura y escritura, deja Auto Review. Repite con el calendario y Drive."
+          ]
+        },
+        {
+          "titulo": "Úsala con @",
+          "texto": [
+            "En el chat, escribe @ y elige la app. O pide: \"agrega la app de Notion\". Una app conectada sirve para todos los bots y nunca hace más de lo que tu cuenta puede."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Qué guardar y qué nunca pegar",
+      "sub": "Haz clic en cada bloque.",
+      "nos": [
+        {
+          "titulo": "Bóveda",
+          "sub": "inicios de sesión y contactos",
+          "icone": "cadeado",
+          "detalhe": "Está en Configuración: inicios de sesión, tarjetas y contactos. Dale una pista (\"para compras de la tienda\") y elige bien. Puedes importar una hoja CSV del navegador o del gestor (menos de 5 MB, se lee en tu computadora); después borra el archivo, que tiene las contraseñas a la vista. Sirve para todos los bots; una contraseña guardada no vuelve a mostrarse, ni siquiera a ti."
+        },
+        {
+          "titulo": "Secretos",
+          "sub": "tarjeta propia",
+          "icone": "escudo",
+          "forte": true,
+          "detalhe": "Clave de API y otros secretos: el bot los pide en una tarjeta con el campo oculto, fuera de la conversación. Nunca pegues contraseña, código ni clave en el chat normal."
+        },
+        {
+          "titulo": "Pago",
+          "sub": "guardar o no",
+          "icone": "grafico",
+          "detalhe": "Atención, es la excepción a la regla del sí: con la tarjeta guardada en la bóveda, el bot ve el número y puede usarla sin preguntar cada vez. Si quieres aprobar cada compra, no la guardes: usa el formulario seguro sin marcar la opción de guardar."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "El resumen de la semana, con @",
+      "sub": "Copia, ajusta y pega en el chat del principal. Escribe el @ de verdad y elige la app en la lista.",
+      "blocos": [
+        {
+          "rot": "Archivo · 04-semana.txt (tag aula4)",
+          "icone": "calendario",
+          "conteudo": "Apps: @Gmail @Google Calendar @Google Drive\nQuiero: lo que tengo que resolver antes del viernes: entregas del taller de confección marcadas en el calendario, correos de la transportadora con problemas y las prendas con menos de 3 unidades en la hoja de inventario.\nLímite: solo lee; no cambies nada."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Revisa tu encargo de la semana",
+      "sub": "Tres líneas: qué apps, qué quieres y el límite.",
+      "arquivo": "semana.txt",
+      "rot": "Tu encargo",
+      "modelo": "Apps: @…\nQuiero: …\nLímite: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Apps",
+            "Quiero",
+            "Límite"
+          ],
+          "min": 5
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "un límite con no, sin o nunca",
+              "campo": "Límite",
+              "termos": [
+                "não / no / not / don't / do not",
+                "sem / sin / without",
+                "nunca / never",
+                "nada / nothing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} líneas, con un límite claro",
+      "exemplo": "Apps: @Gmail @Google Drive\nQuiero: los correos de clientes que reclaman por retrasos esta semana, con el pedido de cada uno en la hoja.\nLímite: no le respondas a nadie.",
+      "exemplo_errado": "Apps: @Gmail\nQuiero: organiza todo."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Práctica: conectado y sin contraseña",
+      "sub": "El tercero es opcional.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Conecta",
+          "min": "10 min",
+          "texto": "Conecta el correo, la agenda y Drive desde el catálogo.",
+          "pronto": "la ficha de cada uno muestra la cuenta como conectada."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · La semana",
+          "min": "10 min",
+          "texto": "Pasa tu encargo por el verificador y pégalo en el chat del principal.",
+          "pronto": "el comprobador dice <b>OK: 3 linhas</b> y la respuesta lista lo que hay que resolver antes del viernes, sin ninguna respuesta enviada. ¿No tienes hoja de inventario? Quita esa parte del encargo."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · Un sitio sin app",
+          "min": "15 min",
+          "texto": "Guarda en la bóveda el acceso de un sitio que uses y pide al bot que revise algo ahí.",
+          "pronto": "trae la información y la contraseña no aparece en ningún momento en el chat."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Pon a prueba lo que aprendiste",
+      "sub": "La explicación aparece después de tu respuesta.",
+      "perguntas": [
+        {
+          "p": "Al conectar Gmail, ¿qué queda guardado?",
+          "opcoes": [
+            "Tu contraseña de Google, cifrada.",
+            "Una copia de todos tus correos, guardada en la computadora del bot.",
+            "Un permiso que diste en la pantalla de Google.",
+            "Nada: vuelves a iniciar sesión cada vez."
+          ],
+          "certa": 2,
+          "explica": "Inicias sesión en Google, no en Grok Bot. Lo que queda es el permiso; la contraseña nunca pasa por el bot.",
+          "ref": "s1"
+        },
+        {
+          "p": "El bot necesita una clave de API. ¿Dónde la pones?",
+          "opcoes": [
+            "En la tarjeta de secreto que te muestra, con el campo oculto.",
+            "En el chat, que es privado.",
+            "En un archivo en Drive.",
+            "En la memoria, con \"recuerda que\"."
+          ],
+          "certa": 0,
+          "explica": "Un secreto va en su propia tarjeta, que saca el valor de la conversación. Nunca en el chat normal.",
+          "ref": "s3"
+        },
+        {
+          "p": "¿Separar el trabajo en bots distintos protege un sitio del otro?",
+          "opcoes": [
+            "Sí, cada bot tiene su propia bóveda.",
+            "Sí, si cada uno tiene un nombre y una foto distintos en el panel.",
+            "Solo en el celular.",
+            "No: todos comparten la computadora, las sesiones y la bóveda."
+          ],
+          "certa": 3,
+          "explica": "Separar ordena, pero no es una barrera de seguridad. Lo que protege son las reglas y conectar solo lo necesario.",
+          "ref": "s1"
+        },
+        {
+          "p": "El sitio del banco pide una confirmación en tu celular. ¿Qué pasa?",
+          "opcoes": [
+            "El bot se salta la confirmación.",
+            "El bot te pasa la computadora y tú tomas el control solo en ese paso.",
+            "El bot abandona la tarea.",
+            "El bot te pide que escribas el código recibido en el chat normal."
+          ],
+          "certa": 1,
+          "explica": "Captcha, acceso de la empresa o banco: tú haces el paso y le dices que siga.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumen de la clase",
+      "itens": [
+        {
+          "t": "App primero",
+          "texto": "Más rápido; guarda un permiso, no una contraseña."
+        },
+        {
+          "t": "Bóveda",
+          "texto": "Para sitios sin app; la contraseña va directo en la página."
+        },
+        {
+          "t": "Nunca en el chat",
+          "texto": "Contraseña, código o clave: solo en la tarjeta."
+        },
+        {
+          "t": "Mínimo",
+          "texto": "Conecta solo lo que la tarea necesita; empieza leyendo."
+        }
+      ]
+    }
+  ]
+}

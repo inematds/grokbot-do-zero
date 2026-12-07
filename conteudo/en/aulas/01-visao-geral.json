@@ -1,0 +1,331 @@
+{
+  "slug": "visao-geral",
+  "num": 1,
+  "menu": "Overview",
+  "titulo": "Grok Bot: what it is and when it's worth it",
+  "titulo_curto": "Overview",
+  "minutos": 12,
+  "lead": "An AI chat answers. Grok Bot works: the bots work on a computer in the cloud, go into your apps and keep working with your computer turned off. In this lesson you see the whole system, the 4 pieces that make it work, and whether it is worth it for you.",
+  "objetivo": "list 3 of your tasks that show the 3 signs of a good job for a bot: several apps, repetition and prep without you.",
+  "competencias": [
+    "reconhecer-tarefa-para-bot",
+    "entender-as-4-pecas"
+  ],
+  "pecas": [
+    "voce",
+    "principal",
+    "rotinas",
+    "memoria",
+    "especialistas",
+    "cerebro",
+    "apps",
+    "regras",
+    "computador",
+    "cartao"
+  ],
+  "aprende": [
+    {
+      "t": "The difference between the chat and the bot"
+    },
+    {
+      "t": "The 4 pieces: memory, apps, computer and permission"
+    },
+    {
+      "t": "The 3 signs it's worth it"
+    },
+    {
+      "t": "How you pay: weekly usage, not per task"
+    }
+  ],
+  "hero_alt": "A woman smiles at a notification on her phone, with a laptop under her arm.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "A request going through the 4 pieces",
+      "sub": "Lia has an online clothing store. The manufacturer sent new measurements, and she asks: \"update the size chart on the site with the spreadsheet the manufacturer sent\". Click Next step.",
+      "nos": [
+        {
+          "id": "pedido",
+          "titulo": "Request",
+          "sub": "one sentence",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "She types in the bot's chat on her phone and goes back to packing orders."
+        },
+        {
+          "id": "memoria",
+          "titulo": "Memory",
+          "sub": "what it remembers",
+          "icone": "memoria",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "The bot remembers which manufacturer it is and that the official chart is in the store's folder on Drive."
+        },
+        {
+          "id": "apps",
+          "titulo": "Apps",
+          "sub": "email",
+          "icone": "chip",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "In the connected email, it finds the spreadsheet the manufacturer sent yesterday and compares it with the current chart."
+        },
+        {
+          "id": "computador",
+          "titulo": "Computer",
+          "sub": "site",
+          "icone": "nuvem",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "In the browser on its computer in the cloud, it goes into the store's dashboard and prepares the new chart. The password is kept in a vault; it never sees it."
+        },
+        {
+          "id": "cartao",
+          "titulo": "Card",
+          "sub": "permission",
+          "icone": "check",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Changing what is live is delicate: it shows a card with the before and after for each size. And it waits."
+        },
+        {
+          "id": "feito",
+          "titulo": "Done",
+          "sub": "logged",
+          "icone": "alvo",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "With Lia's yes, it publishes the chart, notes the change in the folder, and lets her know in the chat."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "pedido",
+          "para": "memoria"
+        },
+        {
+          "de": "memoria",
+          "para": "apps"
+        },
+        {
+          "de": "apps",
+          "para": "computador"
+        },
+        {
+          "de": "computador",
+          "para": "cartao"
+        },
+        {
+          "de": "cartao",
+          "para": "feito",
+          "rot": "yes"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "pedido",
+            "memoria"
+          ],
+          "ligar": [
+            "pedido>memoria"
+          ],
+          "titulo": "Memory.",
+          "texto": "It remembers what she already taught it: which manufacturer, where the chart is."
+        },
+        {
+          "acende": [
+            "memoria",
+            "apps"
+          ],
+          "ligar": [
+            "memoria>apps"
+          ],
+          "titulo": "Connected apps.",
+          "texto": "It finds the spreadsheet in the email, without asking for a password."
+        },
+        {
+          "acende": [
+            "apps",
+            "computador"
+          ],
+          "ligar": [
+            "apps>computador"
+          ],
+          "titulo": "Computer in the cloud.",
+          "texto": "It goes into the store's dashboard with its own browser, in the cloud."
+        },
+        {
+          "acende": [
+            "computador",
+            "cartao",
+            "feito"
+          ],
+          "ligar": [
+            "computador>cartao",
+            "cartao>feito"
+          ],
+          "titulo": "Permission before anything sensitive.",
+          "texto": "Changing the site is delicate: it asks first. These 4 ideas come back in every lesson; the map splits them into 10 pieces."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "The 3 signs it's worth it",
+      "sub": "Click each block. A good task for a bot has all three.",
+      "nos": [
+        {
+          "titulo": "Several apps",
+          "sub": "email, calendar, website",
+          "icone": "camadas",
+          "detalhe": "Read an email, check the calendar, find a document, reply. A chat can't do that on its own; the bot can."
+        },
+        {
+          "titulo": "Repeats",
+          "sub": "every week",
+          "icone": "relogio",
+          "detalhe": "Sorting orders every morning, checking stock on Monday, remembering who hasn't paid. If it's always the same, you can hand it off."
+        },
+        {
+          "titulo": "Without you",
+          "sub": "you just approve",
+          "icone": "check",
+          "forte": true,
+          "detalhe": "The bot doesn't decide for you. It gets everything ready and you approve. If the task is thinking together or discussing an idea, a regular chat is enough."
+        }
+      ],
+      "dica": "How you pay (Dec/2026): Grok Bot comes inside the paid X and Grok plans. There is no charge per task: each action uses a little of a weekly usage, which resets every week. In Settings, usage and billing, you see how much you've used. The price varies by country: check the official site."
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Your list of 3 tasks",
+      "sub": "Copy it, fill it in with 3 of your tasks and check below.",
+      "blocos": [
+        {
+          "rot": "File · 01-compensa.md (tag aula1)",
+          "icone": "arquivo",
+          "conteudo": "# Is it worth it for me? (lesson 1)\n\nA bot pays off when the task has all 3 signs:\n1. it goes through more than one app (email, calendar, spreadsheet, website);\n2. it repeats the same way every week;\n3. it can be prepared without you: you just check and approve.\n\nList 3 of your tasks. For each one, fill in the 4 lines:\n\nTask: [what you do]\nApps: [where it goes through]\nRepeats: [when: every day, every Monday, every end of month]\nWithout me: [what the bot can get ready so you only approve]\n\nExample (online clothing store):\nTask: reply to exchange requests that come in by email\nApps: email, inventory spreadsheet, post office website\nRepeats: every morning\nWithout me: draft reply with the available size and the exchange step"
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check a task",
+      "sub": "Paste one of your tasks with the 4 lines. The page checks the format; the judgment is yours.",
+      "arquivo": "tarefa.txt",
+      "rot": "Your task",
+      "modelo": "Task: …\nApps: …\nRepeats: …\nWithout me: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Task",
+            "Apps",
+            "Repeats",
+            "Without me"
+          ],
+          "min": 8
+        }
+      ],
+      "ok": "OK: {n} lines, the task has the 3 signs written out",
+      "exemplo": "Task: sort out the paid orders that haven't shipped yet\nApps: platform email, orders spreadsheet and carrier website\nRepeats: every morning\nWithout me: the day's list, from oldest to newest",
+      "exemplo_errado": "Task: write posts\nApps: none"
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: is it worth it for you?",
+      "sub": "No installing anything yet.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Three tasks",
+          "min": "15 min",
+          "texto": "Fill in the template with 3 of your tasks and run each one through the checker.",
+          "pronto": "all 3 tasks get <b>OK: 4 lines</b> in the checker."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · The plan",
+          "min": "10 min",
+          "texto": "Grok Bot comes inside some paid X and Grok plans. The price varies by country: check the official Grok site (grok.com).",
+          "pronto": "you wrote down which plan includes Grok Bot, the price in your country and the date you checked."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "What does Grok Bot do that a regular AI chat doesn't?",
+          "opcoes": [
+            "Writes better texts with fewer spelling mistakes.",
+            "Answers faster.",
+            "Works on its own computer, even with yours turned off.",
+            "Works without internet."
+          ],
+          "certa": 2,
+          "explica": "The chat answers; the bot works. It uses a computer in the cloud, with a browser and files.",
+          "ref": "s1"
+        },
+        {
+          "p": "Which task is NOT a good fit for a bot?",
+          "opcoes": [
+            "Writing a text while thinking it through, sitting at the computer.",
+            "Sorting out the paid orders to ship every morning, cross-checking with the spreadsheet.",
+            "Preparing the email summary every morning.",
+            "Sorting out the exchanges that came in by email."
+          ],
+          "certa": 0,
+          "explica": "If you're right there, writing and thinking, a regular chat is enough. The bot shines when the work happens while you do something else.",
+          "ref": "s2"
+        },
+        {
+          "p": "How is Grok Bot billed (Dec/2026)?",
+          "opcoes": [
+            "Per task done.",
+            "Per bot created.",
+            "Per minute of cloud computer time, charged to your credit card.",
+            "Included in the plan, with a weekly usage limit."
+          ],
+          "certa": 3,
+          "explica": "You don't pay per task: each action uses a bit of the plan's weekly usage, which resets every week.",
+          "ref": "s2"
+        },
+        {
+          "p": "In Lia's example, why does the bot show a card before publishing the new chart?",
+          "opcoes": [
+            "Because changing what is live is delicate and needs her yes.",
+            "Because the manufacturer asked to check first.",
+            "Because it doesn't know which sizes changed.",
+            "Because the email was disconnected."
+          ],
+          "certa": 0,
+          "explica": "Publishing and changing what is live require permission, like sending and deleting. That's the 4th piece: permission before anything delicate.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Bot",
+          "texto": "A coworker who works on a computer in the cloud."
+        },
+        {
+          "t": "4 pieces",
+          "texto": "Memory, apps, computer, permission."
+        },
+        {
+          "t": "Worth it",
+          "texto": "Several apps, repeats, can be prepared without you."
+        }
+      ]
+    }
+  ]
+}

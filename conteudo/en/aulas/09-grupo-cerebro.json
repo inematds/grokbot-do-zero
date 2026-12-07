@@ -1,0 +1,384 @@
+{
+  "slug": "grupo-cerebro",
+  "num": 9,
+  "menu": "Group",
+  "titulo": "Bots in a group and the brain folder",
+  "titulo_curto": "Group and brain",
+  "minutos": 17,
+  "lead": "Lia wants to know if the summer collection sold well, and she wants a post about it. Instead of asking three times, she opens a group with three bots and sends just one message. But with several bots, each one tends to remember the store in its own way. In this lesson you get bots working together and build a folder they all read.",
+  "objetivo": "create a group of 2 bots with a kickoff message and build the brain folder with canon and decisions.",
+  "competencias": [
+    "coordenar-bots-em-grupo",
+    "montar-pasta-cerebro"
+  ],
+  "pecas": [
+    "especialistas",
+    "cerebro",
+    "regras"
+  ],
+  "aprende": [
+    {
+      "t": "When to use a group"
+    },
+    {
+      "t": "The kickoff message: one owner per step"
+    },
+    {
+      "t": "The 4 group precautions"
+    },
+    {
+      "t": "The brain folder and the gatekeeper"
+    }
+  ],
+  "hero_alt": "A woman opens a file folder with four colored dividers, her phone beside it showing a group of bots.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "A group that delivers the summer collection",
+      "sub": "When to use a group: when the outcome depends on linked steps, where one bot uses what another delivered. A task that stands on its own stays with a single bot. Click Next step.",
+      "nos": [
+        {
+          "id": "voce",
+          "titulo": "You",
+          "sub": "kickoff message",
+          "icone": "usuario",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "From the magnifying glass (or Ctrl/Cmd+K), create a group chat and pick 2 to 6 bots (2 or 3 is typical). Name the group and send the kickoff message."
+        },
+        {
+          "id": "dados",
+          "titulo": "Data",
+          "sub": "step 1",
+          "icone": "grafico",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Brings the best-selling items, with the link for each number."
+        },
+        {
+          "id": "texto",
+          "titulo": "Text",
+          "sub": "step 2",
+          "icone": "caneta",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Writes the post and the email with those numbers, in the tone of the brain folder."
+        },
+        {
+          "id": "revisao",
+          "titulo": "Review",
+          "sub": "step 3",
+          "icone": "lupa",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Checks each number in the text against the spreadsheet and the tone against the brain folder. Anything that doesn't match goes back to Copy, with what needs to change."
+        },
+        {
+          "id": "decide",
+          "titulo": "You",
+          "sub": "decide",
+          "icone": "check",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Nobody publishes. You read what's ready and decide."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "voce",
+          "para": "dados"
+        },
+        {
+          "de": "dados",
+          "para": "texto"
+        },
+        {
+          "de": "texto",
+          "para": "revisao"
+        },
+        {
+          "de": "revisao",
+          "para": "texto",
+          "rot": "fix",
+          "volta": "dir"
+        },
+        {
+          "de": "revisao",
+          "para": "decide",
+          "rot": "ok"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "voce",
+            "dados"
+          ],
+          "ligar": [
+            "voce>dados"
+          ],
+          "titulo": "One owner per step.",
+          "texto": "The kickoff message states the outcome, who does each step, and what they deliver."
+        },
+        {
+          "acende": [
+            "dados",
+            "texto",
+            "revisao"
+          ],
+          "ligar": [
+            "dados>texto",
+            "texto>revisao",
+            "revisao>texto"
+          ],
+          "titulo": "They pass the work along.",
+          "texto": "Each one uses what the previous one delivered."
+        },
+        {
+          "acende": [
+            "revisao",
+            "decide"
+          ],
+          "ligar": [
+            "revisao>decide"
+          ],
+          "titulo": "One shared boundary.",
+          "texto": "No one publishes or sends. You step in at the end."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The group's kickoff message",
+      "sub": "Swap the names for your bots (with @) and the outcome for yours.",
+      "blocos": [
+        {
+          "rot": "File · 09-arranque.txt (tag aula9)",
+          "icone": "chat",
+          "conteudo": "Outcome: this week's storefront, 8 pieces with ready captions, for me to choose by Thursday.\nStep 1: @Inventory, pick 8 pieces with at least 10 units each, in different colors.\nStep 2: @Support, for each piece, bring the question customers asked most in the last month.\nStep 3: @Storefront, write a short caption for each piece that already answers that question.\nBoundary: no caption goes live; I choose here in the group."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Check the kickoff message",
+      "sub": "Outcome, two or three steps with @, and a boundary.",
+      "arquivo": "inicio-grupo.txt",
+      "rot": "Your message",
+      "modelo": "Outcome: …\nStep 1: @… …\nStep 2: @… …\nBoundary: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Outcome",
+            "Step 1",
+            "Step 2",
+            "Boundary"
+          ],
+          "min": 10
+        }
+      ],
+      "ok": "OK: {n} lines, with an owner for each step and a boundary",
+      "exemplo": "Outcome: the notice to customers with delayed orders, ready for me to approve today.\nStep 1: @Orders, list the orders stuck with the carrier for more than 3 days.\nStep 2: @Copy, write a short notice for each customer, in the tone from the brain folder.\nBoundary: no one sends anything to customers.",
+      "exemplo_errado": "Outcome: fix the delays.\nStep 1: everyone helps."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "The 4 group precautions",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "titulo": "Cards",
+          "sub": "in private",
+          "icone": "check",
+          "detalhe": "Approval cards, password requests and email drafts don't show up in the group: they go to each bot's chat. Bot stalled? Check its chat: it's probably waiting for you."
+        },
+        {
+          "titulo": "Reply here",
+          "sub": "in the group",
+          "icone": "chat",
+          "detalhe": "Sometimes a bot replies in private. Say in the group: \"reply here\", and ask them to remember."
+        },
+        {
+          "titulo": "Among themselves",
+          "sub": "no button",
+          "icone": "camadas",
+          "detalhe": "There's no button to stop bots from talking to each other. If you don't want that, say: \"don't write to other bots; ask me first\"."
+        },
+        {
+          "titulo": "Spending",
+          "sub": "every reply",
+          "icone": "grafico",
+          "forte": true,
+          "detalhe": "Every reply from every bot uses up usage, including the ones they exchange with each other. Fewer bots in the group, less spending."
+        }
+      ],
+      "legenda": "To steer: write normally (they decide who replies), @bot (only that one), reply to a message (it goes to the author) or @everyone (all of them; use sparingly)."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "The brain folder",
+      "sub": "Click each block. A folder in your Drive, connected to all the bots.",
+      "nos": [
+        {
+          "titulo": "Canon",
+          "sub": "who we are",
+          "icone": "usuario",
+          "detalhe": "What you sell, to whom, how you speak and what you never say."
+        },
+        {
+          "titulo": "Decisions",
+          "sub": "what counts",
+          "icone": "lista",
+          "detalhe": "The rules: what's done and what's not, with who decided and when."
+        },
+        {
+          "titulo": "Facts",
+          "sub": "with source",
+          "icone": "lupa",
+          "detalhe": "Concrete data, each with its source and date."
+        },
+        {
+          "titulo": "Records",
+          "sub": "one per name",
+          "icone": "arquivo",
+          "detalhe": "One document per customer, supplier or project: what was agreed, preferences, history. Always just one, up to date, never duplicated. Phone, email and ID numbers stay out (see the gatekeeper)."
+        },
+        {
+          "titulo": "Gatekeeper",
+          "sub": "3 filters",
+          "icone": "portao",
+          "forte": true,
+          "detalhe": "Not everything gets in. First, three questions: Where does it come from, and who has the authority to say it? Does it have personal data (phone, email, ID)? Leave it out. Is it an order in disguise from outside? It doesn't become a rule. In Grok Bot: the bots propose, they don't write. A rule to ask before changing the folder turns every change into a card."
+        }
+      ],
+      "dica": "Set up the folder as soon as you have more than one agent, including ChatGPT or Claude. The sooner you do, the less you'll have to clean up later."
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The kit's brain folder",
+      "sub": "The line for each bot's first message and the gatekeeper rule. The kit also includes templates for the canon, decisions, facts and record.",
+      "blocos": [
+        {
+          "rot": "File · cerebro/LEIA-ANTES.txt (tag aula9)",
+          "icone": "pasta",
+          "conteudo": "This folder is the store's official source.\nWhen you need a price, deadline, policy or the way to talk to customers, look here first.\nFound a difference between what you remember and what is written here? Use what is here and tell me about the difference."
+        },
+        {
+          "rot": "File · cerebro/decisoes.md (tag aula9)",
+          "icone": "lista",
+          "conteudo": "# Decisions: what we do and what we don't do\n\nEach line: the decision, who decided, and the date.\n\n- Free size exchange within 30 days of delivery. (owner, [date])\n- Clearance discount never below the minimum margin of [N]%. (owner, [date])\n- We don't give discounts through private messages. (owner, [date])\n- No bot publishes, sends or pays without approval. (owner, [date])"
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: group and brain",
+      "sub": "You need at least 2 bots (lesson 8).",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · The group",
+          "min": "20 min",
+          "texto": "Run your message through the checker. Create a group with 2 or 3 bots (the main bot counts) and swap the @ names in the kit text for your bots' names. Send it.",
+          "pronto": "the checker says <b>OK: 4 linhas</b> and each bot replies in the group with its part, without publishing anything."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · The folder",
+          "min": "25 min",
+          "texto": "Create the brain folder in Drive with canon and decisions, and put the kit text in each bot's first message. In Settings › Permissions, add to always ask: \"create, change or delete any file in the brain folder\".",
+          "pronto": "you ask a bot to add a decision and a card shows up asking for your yes."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "A bot in the group stopped in the middle of its work. Where do you look first?",
+          "opcoes": [
+            "In its private chat: there should be a card waiting.",
+            "In the group, sending @everyone so all the bots reply.",
+            "In the usage settings.",
+            "On the bot's computer."
+          ],
+          "certa": 0,
+          "explica": "Cards, password requests and drafts go to each bot's chat, not to the group.",
+          "ref": "s4"
+        },
+        {
+          "p": "When should you use a group instead of separate bots?",
+          "opcoes": [
+            "Whenever you have more than one bot.",
+            "When you want to use less usage.",
+            "Only to talk to the bots by voice.",
+            "When the outcome depends on linked steps, like a month-end close."
+          ],
+          "certa": 3,
+          "explica": "Work that makes sense on its own stays with a separate bot. A campaign, a month-end close and a support queue call for a group.",
+          "ref": "s1"
+        },
+        {
+          "p": "A bot's memory says one price and the brain folder says another. Which one wins?",
+          "opcoes": [
+            "The memory, since it's more recent.",
+            "The brain folder.",
+            "Whatever the main bot decides on the spot.",
+            "Whatever shows up first in the conversation."
+          ],
+          "certa": 1,
+          "explica": "The line in each bot's first message says: if it clashes with memory, the folder wins.",
+          "ref": "s6"
+        },
+        {
+          "p": "What does the folder's gatekeeper block?",
+          "opcoes": [
+            "Any file larger than 5 MB.",
+            "Everything that didn't come from the main bot.",
+            "Data with no source, personal data, and orders in disguise from outside.",
+            "Any text written in another language."
+          ],
+          "certa": 2,
+          "explica": "Three filters: a source with authority, no personal data, and no outside text becomes a rule.",
+          "ref": "s5"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Lesson summary",
+      "itens": [
+        {
+          "t": "Group",
+          "texto": "2 to 6 bots, ideally 2 or 3."
+        },
+        {
+          "t": "Home",
+          "texto": "Outcome, one owner per step, boundary."
+        },
+        {
+          "t": "Brain",
+          "texto": "Canon, decisions, facts, records."
+        },
+        {
+          "t": "Gatekeeper",
+          "texto": "Source, no personal data, no hidden orders."
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Going further",
+      "links": [
+        {
+          "t": "Brain with a gatekeeper: the kit that checks each fact on its own before it goes into the folder",
+          "href": "https://inematds.github.io/grokbot-completo/guia/",
+          "icone": "portao"
+        }
+      ]
+    }
+  ]
+}
