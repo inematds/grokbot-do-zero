@@ -1,0 +1,381 @@
+{
+  "slug": "conectar",
+  "num": 4,
+  "menu": "Apps",
+  "titulo": "Conectar apps sem entregar senha",
+  "titulo_curto": "Conectar sem senha",
+  "minutos": 16,
+  "lead": "Para organizar o seu e-mail, o bot precisa entrar nele. Dou a minha senha para uma IA? Não. Nesta aula você conecta e-mail, agenda e Drive e dá acesso aos sites onde trabalha, sem o bot ver senha nenhuma.",
+  "objetivo": "conectar e-mail e agenda e pedir o resumo da semana com @ para cada app, sem o bot responder nada.",
+  "competencias": [
+    "conectar-apps-sem-senha",
+    "usar-cofre-e-assumir-controle"
+  ],
+  "pecas": [
+    "apps",
+    "computador",
+    "regras"
+  ],
+  "aprende": [
+    {
+      "t": "App conectado ou site pelo navegador"
+    },
+    {
+      "t": "Conectar e-mail, agenda e Drive"
+    },
+    {
+      "t": "O cofre e os passos que só você faz"
+    },
+    {
+      "t": "Conectar só o que a tarefa precisa"
+    }
+  ],
+  "hero_alt": "Mulher autoriza no celular o acesso do bot ao e-mail, sem digitar senha no chat.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Dois caminhos, nenhuma senha no chat",
+      "sub": "Clique em Próximo passo.",
+      "nos": [
+        {
+          "id": "pedido",
+          "titulo": "Tarefa",
+          "sub": "precisa de um serviço",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Ler o e-mail, olhar a agenda, entrar no site do fornecedor."
+        },
+        {
+          "id": "app",
+          "titulo": "App",
+          "sub": "conectado",
+          "icone": "chip",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "O melhor caminho quando existe: o bot trabalha direto com os dados, mais rápido e com menos erro do que clicando em telas. Ferramenta fora do catálogo com conector para IA (servidor MCP): peça ao bot para conectar pelo endereço, ou adicione um conector personalizado no fim do catálogo."
+        },
+        {
+          "id": "permissao",
+          "titulo": "Permissão",
+          "sub": "não a senha",
+          "icone": "check",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Você entra na tela do próprio Google e aceita. O que fica guardado é uma permissão; o bot usa o e-mail sem nunca ter a senha."
+        },
+        {
+          "id": "site",
+          "titulo": "Site",
+          "sub": "sem app",
+          "icone": "nuvem",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Portal de fornecedor, banco, plataforma de cliente: o bot entra pelo navegador do computador dele, na nuvem."
+        },
+        {
+          "id": "cofre",
+          "titulo": "Cofre",
+          "sub": "ou gerenciador",
+          "icone": "cadeado",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Na tela de login ele procura, nesta ordem: o cofre do Grok Bot, o seu gerenciador de senhas conectado e, por último, um formulário seguro para você digitar. A senha vai direto para a página; o bot não vê e ela não fica no chat."
+        },
+        {
+          "id": "sessao",
+          "titulo": "Sessão",
+          "sub": "fica aberta",
+          "icone": "relogio",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Depois de entrar, a sessão fica aberta no computador dele. Na próxima vez, entra direto. Todos os seus bots usam o mesmo computador: se um entrou, todos estão dentro."
+        },
+        {
+          "id": "controle",
+          "titulo": "Você",
+          "sub": "assume o controle",
+          "icone": "usuario",
+          "col": 2,
+          "lin": 3,
+          "detalhe": "Login da empresa, chave de acesso, captcha, confirmação do banco no celular: o bot passa o computador para você. Você faz só esse passo e manda ele seguir."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "pedido",
+          "para": "app",
+          "rot": "tem"
+        },
+        {
+          "de": "app",
+          "para": "permissao"
+        },
+        {
+          "de": "pedido",
+          "para": "site",
+          "rot": "não"
+        },
+        {
+          "de": "site",
+          "para": "cofre"
+        },
+        {
+          "de": "cofre",
+          "para": "sessao"
+        },
+        {
+          "de": "cofre",
+          "para": "controle",
+          "rot": "trava"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "pedido",
+            "app",
+            "permissao"
+          ],
+          "ligar": [
+            "pedido>app",
+            "app>permissao"
+          ],
+          "titulo": "Tem app? Conecte.",
+          "texto": "Login no próprio serviço, e fica só a permissão."
+        },
+        {
+          "acende": [
+            "pedido",
+            "site",
+            "cofre",
+            "sessao"
+          ],
+          "ligar": [
+            "pedido>site",
+            "site>cofre",
+            "cofre>sessao"
+          ],
+          "titulo": "Não tem? Navegador e cofre.",
+          "texto": "A senha vai direto para a página e a sessão fica aberta."
+        },
+        {
+          "acende": [
+            "cofre",
+            "controle"
+          ],
+          "ligar": [
+            "cofre>controle"
+          ],
+          "titulo": "Passo que só você faz.",
+          "texto": "Captcha ou banco: você assume o controle só naquele passo."
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Conectar e usar",
+      "sub": "Pela lupa, chegue à parte de conectar apps. O catálogo tem abas por tipo, busca e quantos você já conectou.",
+      "passos": [
+        {
+          "titulo": "Conecte",
+          "texto": [
+            "Busque o Gmail e adicione. Na tela do Google, entre e aceite. Se travar, use reconectar na ficha do app."
+          ]
+        },
+        {
+          "titulo": "Confira a ficha",
+          "texto": [
+            "A conta tem de aparecer como conectada. Nas permissões de leitura e escrita, deixe o revisor automático. Repita com a agenda e o Drive."
+          ]
+        },
+        {
+          "titulo": "Use com @",
+          "texto": [
+            "No chat, digite @ e escolha o app. Ou peça: \"adicione o app do Notion\". Um app conectado vale para todos os bots e nunca faz mais do que a sua conta pode."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "O que guardar e o que nunca colar",
+      "sub": "Clique em cada bloco.",
+      "nos": [
+        {
+          "titulo": "Cofre",
+          "sub": "logins e contatos",
+          "icone": "cadeado",
+          "detalhe": "Fica em Configurações: logins, cartões e contatos. Dê uma dica (\"para compras da loja\") e ele escolhe certo. Dá para importar uma planilha CSV do navegador ou do gerenciador (menos de 5 MB, lida no seu computador); depois apague o arquivo, que tem as senhas abertas. Vale para todos os bots; senha salva não aparece de novo, nem para você."
+        },
+        {
+          "titulo": "Segredos",
+          "sub": "cartão próprio",
+          "icone": "escudo",
+          "forte": true,
+          "detalhe": "Chave de API e outros segredos: o bot pede por um cartão com o campo escondido, fora da conversa. Nunca cole senha, código ou chave no chat normal."
+        },
+        {
+          "titulo": "Pagamento",
+          "sub": "salvar ou não",
+          "icone": "grafico",
+          "detalhe": "Cartão salvo no cofre: o bot vê o número e pode usar sem perguntar a cada vez. Se você quer aprovar cada compra, não salve: use o formulário seguro sem marcar a opção de guardar."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "O resumo da semana, com @",
+      "sub": "Copie, ajuste e cole no chat do principal. Digite o @ de verdade e escolha o app na lista.",
+      "blocos": [
+        {
+          "rot": "Arquivo · 04-semana.txt (tag aula4)",
+          "icone": "calendario",
+          "conteudo": "Apps: @Gmail @Google Agenda @Google Drive\nQuero: o que eu preciso resolver até sexta: entregas da confecção marcadas na agenda, e-mails da transportadora com problema e as peças com menos de 3 unidades na planilha de estoque.\nLimite: só leia; não mexa em nada."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Confira o seu pedido da semana",
+      "sub": "Três linhas: quais apps, o que quer e o limite.",
+      "arquivo": "semana.txt",
+      "rot": "Seu pedido",
+      "modelo": "Apps: @…\nQuero: …\nLimite: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Apps",
+            "Quero",
+            "Limite"
+          ],
+          "min": 5
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "um limite com não, sem ou nunca",
+              "campo": "Limite",
+              "termos": [
+                "não / no / not / don't / do not",
+                "sem / sin / without",
+                "nunca / never",
+                "nada / nothing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} linhas, com um limite claro",
+      "exemplo": "Apps: @Gmail @Google Drive\nQuero: os e-mails de clientes reclamando de atraso nesta semana, com o pedido de cada um na planilha.\nLimite: não responda ninguém.",
+      "exemplo_errado": "Apps: @Gmail\nQuero: organize tudo."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Prática: conectado e sem senha",
+      "sub": "O terceiro é opcional.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Conecte",
+          "min": "10 min",
+          "texto": "Conecte o e-mail e a agenda pelo catálogo.",
+          "pronto": "a ficha de cada um mostra a conta como conectada."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · A semana",
+          "min": "10 min",
+          "texto": "Passe o seu pedido no conferidor e cole no chat do principal.",
+          "pronto": "o conferidor diz <b>OK: 3 linhas</b> e a resposta lista as reuniões e os e-mails parados, sem nenhuma resposta enviada."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · Um site sem app",
+          "min": "15 min",
+          "texto": "Guarde no cofre o login de um site que você usa e peça ao bot para olhar uma coisa lá.",
+          "pronto": "ele traz a informação e a senha não aparece em nenhum momento no chat."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Teste o que aprendeu",
+      "sub": "A explicação aparece depois da sua resposta.",
+      "perguntas": [
+        {
+          "p": "Ao conectar o Gmail, o que fica guardado?",
+          "opcoes": [
+            "A sua senha do Google, criptografada.",
+            "Uma cópia de todos os seus e-mails, guardada no computador do bot.",
+            "Uma permissão que você deu na tela do Google.",
+            "Nada: você entra de novo toda vez."
+          ],
+          "certa": 2,
+          "explica": "Você entra no Google, não no Grok Bot. O que fica é a permissão; a senha nunca passa pelo bot.",
+          "ref": "s1"
+        },
+        {
+          "p": "O bot precisa de uma chave de API. Onde você coloca?",
+          "opcoes": [
+            "No cartão de segredo que ele mostra, com o campo escondido.",
+            "No chat, que é privado.",
+            "Num arquivo no Drive.",
+            "Na memória, com \"lembre que\"."
+          ],
+          "certa": 0,
+          "explica": "Segredo vai no cartão próprio, que tira o valor da conversa. Nunca no chat normal.",
+          "ref": "s3"
+        },
+        {
+          "p": "Separar o trabalho em bots diferentes protege um site do outro?",
+          "opcoes": [
+            "Sim, cada bot tem o seu cofre.",
+            "Sim, se cada um tiver um nome e uma foto diferentes no painel.",
+            "Só no celular.",
+            "Não: todos dividem o computador, as sessões e o cofre."
+          ],
+          "certa": 3,
+          "explica": "Separar organiza, mas não é barreira de segurança. O que protege são as regras e conectar só o necessário.",
+          "ref": "s1"
+        },
+        {
+          "p": "O site do banco pede uma confirmação no seu celular. O que acontece?",
+          "opcoes": [
+            "O bot pula a confirmação.",
+            "O bot passa o computador e você assume o controle só nesse passo.",
+            "O bot desiste da tarefa.",
+            "O bot pede que você digite o código recebido no chat normal."
+          ],
+          "certa": 1,
+          "explica": "Captcha, login da empresa ou banco: você faz o passo e manda ele seguir.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "itens": [
+        {
+          "t": "App primeiro",
+          "texto": "Mais rápido; guarda permissão, não senha."
+        },
+        {
+          "t": "Cofre",
+          "texto": "Para sites sem app; a senha vai direto na página."
+        },
+        {
+          "t": "Nunca no chat",
+          "texto": "Senha, código ou chave: só no cartão."
+        },
+        {
+          "t": "Mínimo",
+          "texto": "Conecte só o que a tarefa precisa; comece lendo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "grokbot-do-zero",
+  "lang": "pt-BR",
+  "url": "https://inematds.github.io/grokbot-do-zero/",
+  "nome": "Grok Bot do zero",
+  "sub": "Uma equipe de bots que prepara e só age com o seu sim",
+  "volta": {
+    "t": "INEMA.CLUB · todos os cursos",
+    "href": "https://inema.club/"
+  },
+  "lado_card": {
+    "rot": "Kit do curso",
+    "t": "Os textos para colar no bot",
+    "texto": "Um arquivo por aula: o primeiro pedido, as regras, as rotinas, a skill e a pasta cérebro. Copie, troque o que está entre colchetes e cole no chat.",
+    "link": "Abrir o kit no GitHub",
+    "href": "https://github.com/inematds/grokbot-do-zero-kit"
+  },
+  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.3 · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/grokbot-do-zero-kit\">kit do curso</a> · <a href=\"https://inematds.github.io/grokbot-completo/guia/\">Cérebro com portaria (kit irmão)</a> · Curso independente: não é oficial do Grok Bot nem da xAI.",
+  "videos": {},
+  "inicio": {
+    "kicker": "Curso · 11 aulas · uma peça do sistema por aula",
+    "titulo": "Você para de fazer o trabalho repetido: seus bots preparam tudo e só agem com o seu sim",
+    "lead": "E-mail para responder, nota de fornecedor para anotar, reunião para resumir: tudo isso come o seu dia. Neste curso você monta, peça por peça, uma equipe de bots no Grok Bot que trabalha num computador na nuvem, prepara o trabalho enquanto você faz outra coisa e pede a sua aprovação antes de enviar, pagar ou apagar.",
+    "cta": "Começar pela aula 1",
+    "cta2": {
+      "t": "Ver o kit no GitHub",
+      "href": "https://github.com/inematds/grokbot-do-zero-kit"
+    },
+    "capa_alt": "Dona de loja online confere no celular o trabalho que os bots deixaram pronto.",
+    "numeros": [
+      {
+        "v": "10",
+        "t": "peças no mapa do sistema"
+      },
+      {
+        "v": "4",
+        "t": "partes de todo pedido bem feito"
+      },
+      {
+        "v": "6",
+        "t": "pontos da revisão de cada mês"
+      },
+      {
+        "v": "0",
+        "t": "senhas entregues ao bot"
+      }
+    ],
+    "aulas_titulo": "As aulas",
+    "aulas_sub": "Cada aula acende uma parte do mapa. O texto que você cola no bot está no kit, uma tag por aula.",
+    "blocos": [
+      {
+        "t": "Para quem é",
+        "itens": [
+          "Quem tem um negócio pequeno e perde horas com e-mail, notas, agenda e mensagens.",
+          "Quem já usa o ChatGPT ou o Claude no chat e quer que a IA faça o trabalho, não só responda.",
+          "Quem tem (ou pensa em assinar) um plano pago do X ou do Grok que inclui o Grok Bot. Não precisa programar."
+        ]
+      },
+      {
+        "t": "O que você sai fazendo",
+        "itens": [
+          "Um bot principal que conhece o seu negócio e segue as suas regras.",
+          "Rotinas que chegam sozinhas toda manhã e quando um e-mail chega.",
+          "Uma equipe mínima: dois especialistas, uma skill e uma pasta cérebro que todos leem."
+        ]
+      }
+    ]
+  },
+  "ui": {
+    "pular": "Pular para o conteúdo",
+    "aulas": "Aulas",
+    "concluido": "concluído",
+    "aula": "Aula",
+    "nesta_aula": "Nesta aula, você vai aprender:",
+    "objetivo": "Objetivo:",
+    "proxima_aula": "Próxima aula",
+    "aula_anterior": "Aula anterior",
+    "voltar_inicio": "Voltar ao início do curso",
+    "marcar_concluida": "Marcar aula como concluída",
+    "dg_dica": "Clique em cada bloco do diagrama para ver o que ele faz.",
+    "copiar": "Copiar",
+    "copiado": "Copiado",
+    "selo_simulacao": "Simulação: exemplo ilustrativo",
+    "selo_real": "Exemplo do repositório",
+    "pronto_quando": "Pronto quando:",
+    "fiz": "Fiz este exercício",
+    "video_pagina": "Página do vídeo com roteiro",
+    "pergunta": "Pergunta",
+    "de": "de",
+    "cert_tag": "competência",
+    "correto": "Correto",
+    "errado": "Não é essa",
+    "quiz_aguarda": "Escolha uma alternativa. A explicação aparece depois da sua tentativa.",
+    "proxima_pergunta": "Próxima pergunta",
+    "quiz_ver": "Ver resultado",
+    "quiz_fim": "Teste concluído",
+    "quiz_total": "Você acertou {a} de {n}. Acertando todas, a aula é marcada como concluída.",
+    "aparencia": "Aparência",
+    "tamanho_texto": "Tamanho do texto",
+    "tema": "Tema",
+    "tema_escuro": "Escuro",
+    "tema_papel": "Papel claro",
+    "role_dica": "Role a página: cada etapa abaixo acende a sua parte do diagrama.",
+    "pre_requisito": "requer",
+    "ver_aula": "Ver a aula",
+    "mapa_dica": "Clique num exercício para ver o que fazer e o \"pronto quando\".",
+    "etapas": "Etapas",
+    "exercicios": "exercícios",
+    "rever": "Rever:",
+    "revisar_erradas": "Revisar as erradas",
+    "refazer": "Refazer o teste",
+    "h_semana": "h por semana",
+    "data_inicio": "Data de início",
+    "ritmo": "Tempo disponível",
+    "gerar_plano": "Gerar meu plano",
+    "baixar_md": "Baixar plano.md",
+    "baixar_ics": "Baixar para o calendário (.ics)",
+    "ind_estudo": "Estudo (aulas)",
+    "ind_pratica": "Prática declarada",
+    "ind_nota": "Prática = exercícios que você marcou como feitos. A comprovação vem na prova da certificação.",
+    "estudo": {
+      "titulo": "Seu estudo",
+      "continuar": "Continuar de onde parei",
+      "comecar": "Começar pela aula 1",
+      "cta_continuar": "Continuar a aula {n}",
+      "hoje": "hoje",
+      "ontem": "ontem",
+      "ha_dias": "há {n} dias",
+      "desempenho": "Desempenho nos testes",
+      "notas": "Minhas anotações",
+      "dados": "Copiar meus dados",
+      "sem_testes": "Nenhum teste feito ainda. O teste fica no fim de cada aula.",
+      "nao_fez": "teste ainda não feito",
+      "ultimo": "Último",
+      "melhor": "Melhor",
+      "tentativas": "tentativas",
+      "tentativa": "tentativa",
+      "tudo_certo": "Acertou tudo no último teste.",
+      "rever": "Para rever",
+      "resposta": "Resposta certa:",
+      "ir_teste": "Refazer o teste",
+      "sem_notas": "Nenhuma anotação ainda. Na aula, selecione um trecho do texto e toque em Marcar ou Anotar.",
+      "so_marcado": "(só marcado)",
+      "marcar": "Marcar",
+      "anotar": "Anotar",
+      "salvar": "Salvar",
+      "apagar": "Apagar marca",
+      "fechar": "Fechar",
+      "nota_ph": "Escreva sua anotação sobre este trecho…",
+      "um_bloco": "Marque dentro de um parágrafo só.",
+      "nao_marca": "Este trecho não pode ser marcado.",
+      "dados_exp": "Seu progresso, suas anotações e as notas dos testes ficam só neste navegador. Baixe uma cópia (.json) para guardar ou para continuar em outro computador ou navegador; lá, carregue a cópia. Carregar soma com o que já existe e não apaga nada.",
+      "exportar": "Baixar cópia",
+      "importar": "Carregar cópia",
+      "import_ok": "Cópia carregada ({n} itens). Atualizando a página…",
+      "import_erro": "Arquivo não reconhecido. Nada foi alterado.",
+      "import_outro": "Esta cópia é de outro curso. Nada foi alterado.",
+      "export_ok": "Cópia baixada."
+    },
+    "conv_dica": "Escolha a sua resposta. O comentário aparece logo depois e a conversa segue conforme a escolha.",
+    "conv_voce": "Você",
+    "conv_escolha": "Sua resposta",
+    "conv_boa": "Boa escolha",
+    "conv_meio": "Dá para melhorar",
+    "conv_ruim": "Escolha fraca",
+    "conv_fim": "Fim da conversa",
+    "conv_placar": "Você fez {p} de {m} pontos possíveis.",
+    "conv_licao": "Lição:",
+    "conv_recomecar": "Recomeçar a conversa",
+    "conv_feita": "Seu melhor placar: {p} de {m} pontos."
+  },
+  "icone": "robo",
+  "mapa": {
+    "titulo": "O mapa das peças",
+    "sub": "Este é o sistema inteiro. Clique numa peça para ver o que ela faz e em que aula ela entra.",
+    "aqui": "Você está aqui",
+    "aqui_sub": "as peças acesas são as desta aula",
+    "nos": [
+      {
+        "id": "voce",
+        "titulo": "Você",
+        "sub": "chat, voz, celular",
+        "icone": "usuario",
+        "col": 1,
+        "lin": 1,
+        "detalhe": "Você pede por escrito, por voz ou pelo celular, e aprova o que for delicado. Não precisa ficar olhando: o bot avisa quando termina."
+      },
+      {
+        "id": "principal",
+        "titulo": "Principal",
+        "sub": "recebe e reparte",
+        "icone": "robo",
+        "col": 2,
+        "lin": 1,
+        "detalhe": "O primeiro bot, criado na instalação. É o seu ponto de contato: recebe o pedido, faz ou passa para um especialista."
+      },
+      {
+        "id": "rotinas",
+        "titulo": "Rotinas",
+        "sub": "hora ou e-mail",
+        "icone": "relogio",
+        "col": 3,
+        "lin": 1,
+        "detalhe": "Põem o bot para trabalhar sem você pedir: num horário (toda manhã às 8h) ou quando algo acontece (chegou um e-mail). Uma skill diz como fazer; a rotina diz quando."
+      },
+      {
+        "id": "memoria",
+        "titulo": "Memória",
+        "sub": "o que lembra",
+        "icone": "memoria",
+        "col": 1,
+        "lin": 2,
+        "detalhe": "Cada bot guarda o que aprende com você: como você gosta, suas regras, dados do negócio. Cada bot tem a sua. O que muda (preço, estoque) fica num documento, não na memória."
+      },
+      {
+        "id": "especialistas",
+        "titulo": "Especialistas",
+        "sub": "um trabalho cada",
+        "icone": "camadas",
+        "col": 2,
+        "lin": 2,
+        "detalhe": "Bots com um trabalho só: notas, vendas, conteúdo. Trabalham sozinhos ou juntos num grupo, cada um com um passo."
+      },
+      {
+        "id": "cerebro",
+        "titulo": "Cérebro",
+        "sub": "a pasta comum",
+        "icone": "pasta",
+        "col": 3,
+        "lin": 2,
+        "detalhe": "Uma pasta que todos os bots leem: quem você é, o que já foi decidido, os fatos com fonte e uma ficha por cliente. Se a memória disser outra coisa, vale a pasta."
+      },
+      {
+        "id": "apps",
+        "titulo": "Apps",
+        "sub": "sem senha",
+        "icone": "chip",
+        "col": 1,
+        "lin": 3,
+        "detalhe": "E-mail, agenda, Drive e outros apps conectados. Você entra no próprio serviço e ele dá uma permissão; o bot nunca vê a sua senha."
+      },
+      {
+        "id": "regras",
+        "titulo": "Regras",
+        "sub": "o que passa",
+        "icone": "cadeado",
+        "col": 2,
+        "lin": 3,
+        "detalhe": "Toda ação passa por um revisor automático e pelas suas regras: o que pode sem perguntar e o que sempre pergunta. Se as duas brigam, perguntar vence."
+      },
+      {
+        "id": "computador",
+        "titulo": "Computador",
+        "sub": "na nuvem",
+        "icone": "nuvem",
+        "col": 3,
+        "lin": 3,
+        "detalhe": "Cada bot trabalha num computador na nuvem, com navegador e arquivos. Entra em sites que não têm app e segue trabalhando com o seu computador desligado."
+      },
+      {
+        "id": "cartao",
+        "titulo": "Cartão",
+        "sub": "você aprova",
+        "icone": "check",
+        "col": 2,
+        "lin": 4,
+        "detalhe": "Quando a ação é delicada (enviar, publicar, pagar, apagar), o bot mostra um cartão com o que vai fazer e espera o seu sim."
+      }
+    ],
+    "ligacoes": [
+      {
+        "de": "voce",
+        "para": "principal",
+        "rot": "pede"
+      },
+      {
+        "de": "rotinas",
+        "para": "principal",
+        "rot": "dispara"
+      },
+      {
+        "de": "memoria",
+        "para": "principal",
+        "rot": "lembra"
+      },
+      {
+        "de": "principal",
+        "para": "especialistas",
+        "rot": "passa"
+      },
+      {
+        "de": "cerebro",
+        "para": "especialistas",
+        "rot": "lê"
+      },
+      {
+        "de": "especialistas",
+        "para": "regras",
+        "rot": "age"
+      },
+      {
+        "de": "regras",
+        "para": "apps",
+        "rot": "passa"
+      },
+      {
+        "de": "regras",
+        "para": "computador",
+        "rot": "passa"
+      },
+      {
+        "de": "regras",
+        "para": "cartao",
+        "rot": "trava"
+      },
+      {
+        "de": "cartao",
+        "para": "voce",
+        "volta": "esq"
+      }
+    ]
+  },
+  "kit": {
+    "repo": "https://github.com/inematds/grokbot-do-zero-kit",
+    "local": "~/projetos/grokbot-do-zero-kit"
+  }
+}

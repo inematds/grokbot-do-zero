@@ -1,0 +1,338 @@
+{
+  "slug": "primeiro-encargo",
+  "num": 2,
+  "menu": "Pedido",
+  "titulo": "Instalar e fazer o primeiro pedido",
+  "titulo_curto": "O primeiro pedido",
+  "minutos": 15,
+  "lead": "Um bot bem pedido economiza horas; um mal pedido faz você perder tempo corrigindo. A diferença está em 4 partes que todo pedido precisa ter. Nesta aula você instala o Grok Bot, conhece a tela e faz o primeiro pedido para o seu bot principal.",
+  "objetivo": "instalar o Grok Bot e fazer ao bot principal um pedido com as 4 partes: o que quer, de onde, limites e quando perguntar.",
+  "competencias": [
+    "instalar-grok-bot",
+    "escrever-pedido-em-4-partes"
+  ],
+  "pecas": [
+    "voce",
+    "principal"
+  ],
+  "aprende": [
+    {
+      "t": "Instalar e entrar"
+    },
+    {
+      "t": "A tela: barra lateral, chat e painel do bot"
+    },
+    {
+      "t": "As 4 partes de um pedido"
+    },
+    {
+      "t": "Ajustar o resultado e pedir para ele lembrar"
+    }
+  ],
+  "hero_alt": "Homem dita no microfone do celular o primeiro pedido para o bot.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Do download ao primeiro resultado",
+      "sub": "Clique em Próximo passo.",
+      "nos": [
+        {
+          "id": "baixar",
+          "titulo": "Baixar",
+          "sub": "computador ou celular",
+          "icone": "baixar",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Há app para macOS, Windows, Linux, iPhone e Android, no site oficial do Grok Bot."
+        },
+        {
+          "id": "entrar",
+          "titulo": "Entrar",
+          "sub": "pelo navegador",
+          "icone": "usuario",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "O login termina no navegador. Com plano do X, entra com a conta do X; com assinatura do Grok, você liga as duas nesse passo."
+        },
+        {
+          "id": "principal",
+          "titulo": "Principal",
+          "sub": "com estrela",
+          "icone": "robo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "O app cria o primeiro bot sozinho, com uma estrela na barra lateral. Ele é o seu assistente principal: avisa, reparte o trabalho e se oferece para ajudar."
+        },
+        {
+          "id": "pedido",
+          "titulo": "Pedido",
+          "sub": "4 partes",
+          "icone": "chat",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "O que você quer de volta, de onde ele tira, quais limites e quando ele deve perguntar."
+        },
+        {
+          "id": "trabalha",
+          "titulo": "Trabalha",
+          "sub": "você sai",
+          "icone": "nuvem",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "O chat mostra o que ele está olhando. Você não precisa esperar: ele avisa quando terminar."
+        },
+        {
+          "id": "ajuste",
+          "titulo": "Ajuste",
+          "sub": "e lembra",
+          "icone": "memoria",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Não gostou? Diga como diria a uma pessoa: \"mais curto, com a hora antes\". Quer sempre assim? \"Lembre que meus resumos são assim.\""
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "baixar",
+          "para": "entrar"
+        },
+        {
+          "de": "entrar",
+          "para": "principal"
+        },
+        {
+          "de": "principal",
+          "para": "pedido"
+        },
+        {
+          "de": "pedido",
+          "para": "trabalha"
+        },
+        {
+          "de": "trabalha",
+          "para": "ajuste"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "baixar",
+            "entrar",
+            "principal"
+          ],
+          "ligar": [
+            "baixar>entrar",
+            "entrar>principal"
+          ],
+          "titulo": "Instale e entre.",
+          "texto": "Em poucos minutos o primeiro bot já existe. Regra de ouro desde já: um bot, um trabalho."
+        },
+        {
+          "acende": [
+            "principal",
+            "pedido",
+            "trabalha"
+          ],
+          "ligar": [
+            "principal>pedido",
+            "pedido>trabalha"
+          ],
+          "titulo": "Peça com as 4 partes.",
+          "texto": "Ele trabalha e avisa quando termina."
+        },
+        {
+          "acende": [
+            "trabalha",
+            "ajuste"
+          ],
+          "ligar": [
+            "trabalha>ajuste"
+          ],
+          "titulo": "Ajuste uma vez.",
+          "texto": "Peça para ele lembrar o formato. Na próxima vez sai certo."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "A tela que você vai ver em todas as aulas",
+      "sub": "Clique em cada bloco.",
+      "nos": [
+        {
+          "titulo": "Barra lateral",
+          "sub": "à esquerda",
+          "icone": "menu",
+          "detalhe": "O botão + cria um bot. A lupa (ou Ctrl/Cmd+K) busca bots, conversas e configurações; por ela você chega à parte de conectar apps. Abaixo, os seus bots e grupos; o da estrela é o principal."
+        },
+        {
+          "titulo": "Chat",
+          "sub": "no centro",
+          "icone": "chat",
+          "forte": true,
+          "detalhe": "Você escreve embaixo, como num aplicativo de mensagens, e anexa arquivos, imagens, áudio e vídeo. O microfone dita; o botão de onda abre uma conversa por voz."
+        },
+        {
+          "titulo": "Painel",
+          "sub": "no nome do bot",
+          "icone": "camadas",
+          "detalhe": "Clique no nome do bot, em cima do chat. Na atividade ficam as rotinas, as sugestões, o computador dele e a voz (escolha voz e idioma). Na biblioteca, tudo o que ele criou."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "O primeiro pedido, em 4 partes",
+      "sub": "Copie, ajuste e cole no chat do principal. Ele só funciona depois de ligar o e-mail e a agenda (aula 4); antes disso, ele vai pedir para conectar.",
+      "blocos": [
+        {
+          "rot": "Arquivo · 02-primeiro-encargo.txt (tag aula2)",
+          "icone": "chat",
+          "conteudo": "Quero: uma tabela com os pedidos de troca e devolução que chegaram desde sexta: cliente, peça, tamanho e motivo.\nDe onde: meu e-mail e a planilha de pedidos do site.\nLimites: não responda nenhum cliente e não mexa na planilha.\nPergunte antes de: abrir qualquer link que um cliente tenha mandado."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Confira o seu pedido",
+      "sub": "Cole o seu pedido com os 4 rótulos. Nos limites, diga o que ele NÃO faz.",
+      "arquivo": "pedido.txt",
+      "rot": "Seu pedido",
+      "modelo": "Quero: …\nDe onde: …\nLimites: …\nPergunte antes de: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Quero",
+            "De onde",
+            "Limites",
+            "Pergunte antes de"
+          ],
+          "min": 8
+        },
+        {
+          "tipo": "termos",
+          "grupos": [
+            {
+              "rot": "um limite com não, sem ou nunca",
+              "campo": "Limites",
+              "termos": [
+                "não / no / not / don't / do not",
+                "sem / sin / without",
+                "nunca / never",
+                "nada / nothing"
+              ]
+            }
+          ]
+        }
+      ],
+      "ok": "OK: {n} partes, com um limite claro",
+      "exemplo": "Quero: os pedidos de troca que chegaram desde ontem, em uma lista com cliente e tamanho.\nDe onde: meu e-mail.\nLimites: não responda e não apague nada.\nPergunte antes de: abrir anexo de quem eu não conheço.",
+      "exemplo_errado": "Quero: veja meus e-mails e resolva.\nDe onde: e-mail.\nLimites: faça o que achar melhor."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Prática: o seu primeiro pedido",
+      "sub": "Faça na ordem.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Instale",
+          "min": "10 min",
+          "texto": "Baixe o app no site oficial, entre e abra o chat do bot principal.",
+          "pronto": "na barra lateral aparece o bot com estrela e o chat dele abre."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · O pedido",
+          "min": "15 min",
+          "texto": "Escreva o seu pedido no conferidor até dar OK. Cole no chat do principal (se ele pedir para conectar o e-mail, siga a aula 4 e volte).",
+          "pronto": "o conferidor diz <b>OK: 4 partes</b> e o bot devolve o resultado sem ter enviado nada."
+        },
+        {
+          "id": "e3",
+          "titulo": "E3 · Faça ele lembrar",
+          "min": "5 min",
+          "texto": "Peça um ajuste no formato e diga: \"lembre que quero assim\".",
+          "pronto": "no dia seguinte, o mesmo pedido volta no formato novo sem você repetir o ajuste."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Teste o que aprendeu",
+      "sub": "A explicação aparece depois da sua resposta.",
+      "perguntas": [
+        {
+          "p": "Quais são as 4 partes de um bom pedido?",
+          "opcoes": [
+            "Nome, data, cliente e valor.",
+            "O que quer, de onde, limites e quando perguntar.",
+            "Bot, hora, fonte e formato.",
+            "Contexto, exemplo, tom e tamanho do texto que você espera."
+          ],
+          "certa": 1,
+          "explica": "Como a um colega novo: o que entregar, onde buscar, o que não fazer e quando consultar você.",
+          "ref": "s4"
+        },
+        {
+          "p": "\"Não responda nada\" no fim do pedido é o quê?",
+          "opcoes": [
+            "Uma fonte.",
+            "Um formato.",
+            "Uma regra permanente.",
+            "Um limite."
+          ],
+          "certa": 3,
+          "explica": "É um limite daquele pedido. Regras permanentes ficam nas configurações (aula 3).",
+          "ref": "s4"
+        },
+        {
+          "p": "O resultado veio longo demais. Como fazer para sair sempre curto?",
+          "opcoes": [
+            "Apagar o bot e criar outro.",
+            "Pedir o ajuste e dizer \"lembre que quero assim\".",
+            "Copiar o pedido inteiro, com o ajuste, toda vez que pedir.",
+            "Trocar a voz do bot no painel."
+          ],
+          "certa": 1,
+          "explica": "Ele guarda na memória e a próxima vez já sai no formato certo.",
+          "ref": "s1"
+        },
+        {
+          "p": "Qual é a regra de ouro para montar seus bots?",
+          "opcoes": [
+            "Um bot, um trabalho.",
+            "Um bot para tudo, para não se perder.",
+            "Um bot por app conectado.",
+            "Um bot novo a cada pedido."
+          ],
+          "certa": 0,
+          "explica": "Um bot com um trabalho só aprende muito melhor do que um que faz tudo. É a base da aula 8.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "itens": [
+        {
+          "t": "Principal",
+          "texto": "Criado sozinho, com estrela."
+        },
+        {
+          "t": "4 partes",
+          "texto": "O que, de onde, limites, quando perguntar."
+        },
+        {
+          "t": "Lembre",
+          "texto": "Ajuste uma vez e peça para lembrar."
+        },
+        {
+          "t": "Regra de ouro",
+          "texto": "Um bot, um trabalho."
+        }
+      ]
+    }
+  ]
+}

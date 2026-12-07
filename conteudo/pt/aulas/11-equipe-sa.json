@@ -1,0 +1,352 @@
+{
+  "slug": "equipe-sa",
+  "num": 11,
+  "menu": "Revisão",
+  "titulo": "Modelos, gasto e a revisão do mês",
+  "titulo_curto": "Equipe saudável",
+  "minutos": 16,
+  "lead": "Uma equipe de bots acumula apps que ninguém usa, rotinas que falham caladas e sessões abertas em sites esquecidos. Nesta última aula você aprende a trazer e compartilhar modelos sem vazar nada, a ver o que gasta e a fazer uma revisão de 10 minutos por mês. E fecha com o seu projeto final.",
+  "objetivo": "deixar a revisão do mês como rotina do primeiro dia útil e montar a sua equipe mínima: principal, 2 especialistas, 2 rotinas, 1 skill e a pasta cérebro.",
+  "competencias": [
+    "revisar-equipe-de-bots",
+    "controlar-gasto",
+    "compartilhar-sem-vazar"
+  ],
+  "pecas": [
+    "apps",
+    "regras",
+    "rotinas",
+    "computador",
+    "especialistas"
+  ],
+  "aprende": [
+    {
+      "t": "Trazer e publicar modelos sem vazar nada"
+    },
+    {
+      "t": "Ver o que gasta o uso da semana"
+    },
+    {
+      "t": "A revisão do mês em 6 pontos"
+    },
+    {
+      "t": "O projeto final"
+    }
+  ],
+  "hero_alt": "Dona de loja confere uma lista com seis itens marcados, o celular ao lado.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "A revisão do mês, em 6 pontos",
+      "sub": "10 minutos no primeiro dia útil. Clique em Próximo passo.",
+      "nos": [
+        {
+          "id": "rotinas",
+          "titulo": "Rotinas",
+          "sub": "pause",
+          "icone": "relogio",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Veja as de cada bot. Pause as que não ajudam mais; as que falham precisam ter um motivo claro."
+        },
+        {
+          "id": "apps",
+          "titulo": "Apps",
+          "sub": "desconecte",
+          "icone": "chip",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Na parte de gerenciar plugins e habilidades, veja os apps instalados. Algum que ninguém usa? Desconecte."
+        },
+        {
+          "id": "sessoes",
+          "titulo": "Sessões",
+          "sub": "feche",
+          "icone": "nuvem",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Se um bot entrou num site de que não precisa mais, peça para fechar a sessão."
+        },
+        {
+          "id": "arquivos",
+          "titulo": "Arquivos",
+          "sub": "sensíveis",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Peça ao bot a lista de arquivos com dado sensível no computador dele e apague os que não precisa."
+        },
+        {
+          "id": "cofre",
+          "titulo": "Cofre",
+          "sub": "limpe",
+          "icone": "escudo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Apague logins de sites que não usa mais. E decida se ainda quer um cartão de pagamento salvo."
+        },
+        {
+          "id": "regras",
+          "titulo": "Regras",
+          "sub": "curtas",
+          "icone": "cadeado",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Em Configurações, permissões: as regras seguem curtas e concretas, e o delicado continua em perguntar sempre?"
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "rotinas",
+          "para": "apps"
+        },
+        {
+          "de": "apps",
+          "para": "sessoes"
+        },
+        {
+          "de": "sessoes",
+          "para": "arquivos"
+        },
+        {
+          "de": "arquivos",
+          "para": "cofre"
+        },
+        {
+          "de": "cofre",
+          "para": "regras"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "rotinas",
+            "apps",
+            "sessoes"
+          ],
+          "ligar": [
+            "rotinas>apps",
+            "apps>sessoes"
+          ],
+          "titulo": "O que está ligado.",
+          "texto": "Rotinas que falharam, apps parados e sites ainda logados."
+        },
+        {
+          "acende": [
+            "sessoes",
+            "arquivos",
+            "cofre",
+            "regras"
+          ],
+          "ligar": [
+            "sessoes>arquivos",
+            "arquivos>cofre",
+            "cofre>regras"
+          ],
+          "titulo": "O que ficou guardado.",
+          "texto": "Arquivos, cofre e, por último, as suas regras. Transforme a revisão em rotina: o principal prepara a lista e não mexe em nada."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "A revisão como rotina e a limpeza antes de compartilhar",
+      "sub": "A primeira vira rotina no chat do principal. A segunda você usa antes de publicar um bot como modelo.",
+      "blocos": [
+        {
+          "rot": "Arquivo · 11-revisao-mensal.txt (tag aula11)",
+          "icone": "calendario",
+          "conteudo": "No primeiro dia útil de cada mês, às 10h, me mande uma lista curta para eu decidir o que limpar:\n1. Rotinas que falharam no mês, com o motivo.\n2. Apps conectados que nenhum bot usou.\n3. Sites em que você ainda está logado.\n4. Arquivos no seu computador com dado de cliente.\n5. Logins guardados no cofre de sites que eu talvez não use mais.\n6. As minhas regras de perguntar e de permitir, para eu reler.\nNão desconecte, não apague e não feche nada. Eu decido."
+        },
+        {
+          "rot": "Arquivo · 11-limpar-copia.txt (tag aula11)",
+          "icone": "escudo",
+          "conteudo": "Vou compartilhar uma cópia sua como modelo.\nRevise suas skills e rotinas e me diga quais dados da minha loja ficariam à vista: nomes de clientes e fornecedores, endereços de pastas, chaves, e-mails.\nNa cópia, troque cada um por um exemplo genérico. Não mude nada em você."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Modelos e páginas",
+      "sub": "Clique em cada bloco.",
+      "nos": [
+        {
+          "titulo": "Trazer",
+          "sub": "uma cópia sua",
+          "icone": "baixar",
+          "detalhe": "Na parte de conectar apps, os modelos de bots abrem um catálogo por categorias. Adicionar traz uma cópia sua: instruções, skills e rotinas, nunca o computador, as sessões ou o histórico de quem criou. Os modelos são feitos por outros usuários: revise rotinas e skills antes de conectar qualquer coisa."
+        },
+        {
+          "titulo": "Publicar",
+          "sub": "limpe antes",
+          "icone": "compartilhar",
+          "forte": true,
+          "detalhe": "O link mostra identidade, descrição, skills e rotinas do bot. Antes, peça a limpeza (texto do kit). Depois, pelo botão de compartilhar no alto do chat, crie uma cópia, publique e copie o link. Pelo mesmo menu dá para atualizar ou apagar o modelo (o link para de funcionar)."
+        },
+        {
+          "titulo": "Páginas",
+          "sub": "para ler",
+          "icone": "arquivo",
+          "detalhe": "O bot constrói uma página com texto, tabelas, gráficos e filtros: \"faça uma página que compare os três orçamentos deste e-mail\". Fica privada até você compartilhar; quem abre lê e filtra, só o bot muda. Uma rotina pode atualizá-la toda sexta."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "O que mais gasta o uso da semana",
+      "sub": "Em Configurações, uso e faturamento: o gráfico por origem ou por bot mostra quem está gastando. Ou pergunte ao bot: \"como estou de uso?\".",
+      "nos": [
+        {
+          "titulo": "Rotina frequente",
+          "sub": "24×",
+          "icone": "relogio",
+          "detalhe": "Uma rotina de hora em hora gasta 24 vezes mais que uma diária. Precisa mesmo?"
+        },
+        {
+          "titulo": "Gatilho amplo",
+          "sub": "canal agitado",
+          "icone": "enviar",
+          "detalhe": "Qualquer mensagem num canal movimentado dispara o bot sem necessidade."
+        },
+        {
+          "titulo": "Grupo grande",
+          "sub": "cada resposta",
+          "icone": "camadas",
+          "detalhe": "Cada resposta de cada bot conta, inclusive as que trocam entre si."
+        },
+        {
+          "titulo": "Contexto",
+          "sub": "o invisível",
+          "icone": "memoria",
+          "forte": true,
+          "detalhe": "Quanto mais informação o bot carrega em cada pedido, mais gasta toda vez. Dê a cada bot só o que o trabalho dele precisa."
+        }
+      ],
+      "dica": "Créditos extras pagam o uso além do limite e vencem em 2 anos (dez/2026). Só ative se faltar uso várias semanas seguidas, depois de cortar o excesso."
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Confira o seu projeto final",
+      "sub": "Sete linhas: a sua equipe mínima.",
+      "arquivo": "projeto-final.txt",
+      "rot": "Seu projeto",
+      "modelo": "Principal: …\nEspecialista 1: …\nEspecialista 2: …\nRotina 1: …\nRotina 2: …\nSkill: …\nPasta cérebro: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Principal",
+            "Especialista 1",
+            "Especialista 2",
+            "Rotina 1",
+            "Rotina 2",
+            "Skill",
+            "Pasta cérebro"
+          ],
+          "min": 8
+        }
+      ],
+      "ok": "OK: {n} peças da equipe mínima",
+      "exemplo": "Principal: com o manual da loja e as 3 regras.\nEspecialista 1: Bia / Estoque, prepara a reposição.\nEspecialista 2: Téo / Vendas, rascunha respostas a contatos.\nRotina 1: pedidos a postar, segunda, quarta e sexta às 7h30.\nRotina 2: alias +pedidos, só e-mails da plataforma da loja.\nSkill: responder pedido de troca.\nPasta cérebro: no Drive, com cânone e decisões.",
+      "exemplo_errado": "Principal: sim.\nEspecialista 1: vendas.\nSkill: trocas."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Prática: a equipe mínima",
+      "sub": "O projeto final junta o curso inteiro.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · A revisão como rotina",
+          "min": "10 min",
+          "texto": "Crie a rotina do primeiro dia útil com o texto do kit e teste agora.",
+          "pronto": "a lista sai com os 6 itens e nada foi desconectado, apagado ou fechado."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · O projeto final",
+          "min": "60 min",
+          "texto": "Monte a equipe mínima com as aulas anteriores e passe o resumo no conferidor.",
+          "pronto": "o conferidor diz <b>OK: 7 peças</b> e cada peça existe no app (bots na barra, rotinas no painel, skill na biblioteca, pasta no Drive)."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Teste o que aprendeu",
+      "sub": "A explicação aparece depois da sua resposta.",
+      "perguntas": [
+        {
+          "p": "Você adiciona um modelo de bot do catálogo. O que vem junto?",
+          "opcoes": [
+            "O computador e as sessões abertas de quem criou o modelo.",
+            "O histórico de conversas do criador.",
+            "Uma cópia sua com instruções, skills e rotinas.",
+            "As senhas do cofre do criador."
+          ],
+          "certa": 2,
+          "explica": "Vem uma cópia sua. Nunca o computador, as sessões ou o histórico de quem fez. Revise antes de conectar.",
+          "ref": "s3"
+        },
+        {
+          "p": "Você apagou um bot que não usa mais. Os arquivos e sessões dele…",
+          "opcoes": [
+            "continuam no computador: apague e feche à parte.",
+            "somem junto com o bot.",
+            "vão para o principal.",
+            "são apagados no fim do mês."
+          ],
+          "certa": 0,
+          "explica": "Apagar o bot não apaga arquivos nem sessões. Ao encerrar um projeto: rotinas, sessões, apps, arquivos e só então o bot.",
+          "ref": "s1"
+        },
+        {
+          "p": "Uma rotina roda de hora em hora. Comparada a uma diária, ela gasta…",
+          "opcoes": [
+            "o mesmo, porque o plano é fixo.",
+            "2 vezes mais.",
+            "menos, porque cada execução é curta.",
+            "24 vezes mais."
+          ],
+          "certa": 3,
+          "explica": "24 execuções por dia contra 1. Pergunte se precisa mesmo ser de hora em hora.",
+          "ref": "s4"
+        },
+        {
+          "p": "Na rotina da revisão do mês, o que o bot faz?",
+          "opcoes": [
+            "Desconecta os apps parados e apaga o que sobrou no computador.",
+            "Prepara a lista e não mexe em nada; quem decide é você.",
+            "Fecha todas as sessões abertas.",
+            "Publica a equipe como modelo."
+          ],
+          "certa": 1,
+          "explica": "Ele prepara e você decide o que desconectar e apagar. É a mesma fronteira do curso inteiro.",
+          "ref": "s2"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo do curso",
+      "itens": [
+        {
+          "t": "4 peças",
+          "texto": "Memória, apps, computador, permissão."
+        },
+        {
+          "t": "Fronteira",
+          "texto": "O bot prepara; o que tem consequência, você aprova."
+        },
+        {
+          "t": "Mês",
+          "texto": "Revisão de 6 pontos no primeiro dia útil."
+        },
+        {
+          "t": "Equipe",
+          "texto": "Principal, 2 especialistas, 2 rotinas, 1 skill, pasta cérebro."
+        }
+      ]
+    }
+  ]
+}

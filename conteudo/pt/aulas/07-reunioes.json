@@ -1,0 +1,319 @@
+{
+  "slug": "reunioes",
+  "num": 7,
+  "menu": "Reuniões",
+  "titulo": "O bot nas suas reuniões",
+  "titulo_curto": "Reuniões",
+  "minutos": 15,
+  "lead": "Você sai de uma chamada de 40 minutos e o resumo, as decisões e as tarefas com responsável já estão no chat. Uma hora antes, o mesmo bot preparou a reunião. Nesta aula você coloca o bot nas suas reuniões de vídeo, com aviso aos participantes e sem ele enviar nada sozinho.",
+  "objetivo": "pedir ao bot o preparo de uma reunião, levá-lo para anotar avisando os participantes e pedir o e-mail de seguimento em rascunho.",
+  "competencias": [
+    "preparar-reuniao-com-bot",
+    "usar-bot-anotador"
+  ],
+  "pecas": [
+    "principal",
+    "apps",
+    "rotinas",
+    "cartao"
+  ],
+  "aprende": [
+    {
+      "t": "Antes: o preparo em uma página"
+    },
+    {
+      "t": "Durante: entrar, anotar e responder no chat"
+    },
+    {
+      "t": "Depois: resumo, seguimento e prazos"
+    },
+    {
+      "t": "Quando não levar o bot"
+    }
+  ],
+  "hero_alt": "Mulher numa chamada de vídeo enquanto o assistente anota numa janela ao lado.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Uma reunião com o bot",
+      "sub": "Funciona com Google Meet, Zoom e Microsoft Teams, nos planos que incluem reuniões (dez/2026: Super, Ultra, Team e Enterprise). Clique em Próximo passo.",
+      "nos": [
+        {
+          "id": "antes",
+          "titulo": "Antes",
+          "sub": "o preparo",
+          "icone": "calendario",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "\"Prepare a reunião das 15h: quem vem, o que combinamos da última vez e o que eu devo para eles, numa página.\" Ele busca os participantes na agenda, os últimos e-mails e a última proposta no Drive."
+        },
+        {
+          "id": "entra",
+          "titulo": "Entra",
+          "sub": "com cartão",
+          "icone": "check",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Cole o link da reunião no chat e peça para ele entrar e anotar. Aparece um cartão: aprove. Quem organiza a reunião precisa deixar ele entrar, como qualquer convidado."
+        },
+        {
+          "id": "durante",
+          "titulo": "Durante",
+          "sub": "anota e responde",
+          "icone": "chat",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Ele entra com um nome que diz de quem é e que está transcrevendo. Chamado pelo nome no chat da reunião, responde ali. No Zoom, mensagem privada recebe resposta privada. Pedido de algo que não deve dar: ele não dá e avisa você."
+        },
+        {
+          "id": "depois",
+          "titulo": "Depois",
+          "sub": "resumo e tarefas",
+          "icone": "lista",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Resumo e tarefas no chat; relatório longo vai para uma página. Dá para pedir o resumo ou a transcrição de qualquer reunião passada."
+        },
+        {
+          "id": "seguimento",
+          "titulo": "Seguimento",
+          "sub": "rascunho",
+          "icone": "enviar",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "\"Com o que decidimos, prepare o e-mail de seguimento, com as tarefas de cada lado e a data da próxima reunião. Não envie.\""
+        },
+        {
+          "id": "prazos",
+          "titulo": "Prazos",
+          "sub": "com o seu sim",
+          "icone": "alvo",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "\"Coloque na minha agenda os prazos que prometemos.\" Com uma regra de perguntar antes de criar eventos, vem um cartão; você aprova."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "antes",
+          "para": "entra"
+        },
+        {
+          "de": "entra",
+          "para": "durante"
+        },
+        {
+          "de": "durante",
+          "para": "depois"
+        },
+        {
+          "de": "depois",
+          "para": "seguimento"
+        },
+        {
+          "de": "seguimento",
+          "para": "prazos"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "antes"
+          ],
+          "ligar": [],
+          "titulo": "Antes.",
+          "texto": "É o que mais economiza tempo e quase ninguém faz. Gostou? Vire skill e rotina: 30 minutos antes de cada reunião com cliente."
+        },
+        {
+          "acende": [
+            "antes",
+            "entra",
+            "durante"
+          ],
+          "ligar": [
+            "antes>entra",
+            "entra>durante"
+          ],
+          "titulo": "Durante.",
+          "texto": "Avise sempre no começo que o seu assistente está anotando. É respeito, e na Europa é obrigatório."
+        },
+        {
+          "acende": [
+            "durante",
+            "depois",
+            "seguimento",
+            "prazos"
+          ],
+          "ligar": [
+            "durante>depois",
+            "depois>seguimento",
+            "seguimento>prazos"
+          ],
+          "titulo": "Depois.",
+          "texto": "O que envia ou mexe na agenda espera o seu sim."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Antes, durante e depois",
+      "sub": "Copie para o chat do bot, ajuste a reunião. A linha de depois também serve para o manual (aula 3): todo resumo sai na mesma ordem.",
+      "blocos": [
+        {
+          "rot": "Arquivo · 07-reuniao.txt (tag aula7)",
+          "icone": "calendario",
+          "conteudo": "Antes: na véspera, me lembre o que pedi à confecção na última conversa e quais peças estão atrasadas.\nDurante: só anote; responda no chat da reunião apenas se eu chamar pelo seu nome.\nDepois: uma lista do que cada lado prometeu, com data; o e-mail de resumo para a confecção fica em rascunho.\nAviso aos participantes: abro a reunião dizendo que o meu assistente está anotando."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Confira o seu plano de reunião",
+      "sub": "Quatro linhas. O aviso aos participantes não é opcional.",
+      "arquivo": "reuniao.txt",
+      "rot": "Seu plano",
+      "modelo": "Antes: …\nDurante: …\nDepois: …\nAviso aos participantes: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Antes",
+            "Durante",
+            "Depois",
+            "Aviso aos participantes"
+          ],
+          "min": 10
+        }
+      ],
+      "ok": "OK: {n} partes, com o aviso aos participantes",
+      "exemplo": "Antes: na véspera, o que combinei com o fotógrafo da coleção e o que ainda falta.\nDurante: só anote; responda quando eu chamar.\nDepois: as datas de entrega das fotos e o e-mail de resumo em rascunho.\nAviso aos participantes: digo no começo que o assistente está anotando.",
+      "exemplo_errado": "Antes: prepare.\nDurante: anote tudo."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Painel, automático e os 3 tropeços",
+      "sub": "Clique em cada bloco.",
+      "nos": [
+        {
+          "titulo": "Painel",
+          "sub": "próximas reuniões",
+          "icone": "camadas",
+          "detalhe": "No painel do bot, em atividade, ficam as próximas reuniões com contagem regressiva. No menu de cada uma: desligar a interatividade (só ouve e anota, ótimo com cliente novo), cancelar ou tirar da reunião."
+        },
+        {
+          "titulo": "Automático",
+          "sub": "por rotina",
+          "icone": "relogio",
+          "detalhe": "Peça para entrar numa reunião ou numa série, ou crie uma rotina: \"entre em todas as reuniões com clientes e anote\". Atenção: entrando por rotina ele anota, mas não responde no chat da reunião."
+        },
+        {
+          "titulo": "Tropeços",
+          "sub": "3 comuns",
+          "icone": "x",
+          "forte": true,
+          "detalhe": "Ficou na sala de espera: quem organiza precisa admitir. Link errado: confira a hora nas próximas reuniões do painel. Pedido feito pelo equipamento de uma sala de reunião vale como pedido da sala, não de uma pessoa."
+        },
+        {
+          "titulo": "Cruzar",
+          "sub": "várias reuniões",
+          "icone": "lupa",
+          "detalhe": "Como ele guarda tudo, pergunte: \"o que prometemos a este fornecedor no último mês e o que falta?\". Ótimo antes de renovar um contrato."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Prática: a próxima reunião",
+      "sub": "Sem o plano com reuniões? Faça só o E1. Sem ninguém para reunir? Abra uma reunião sua e entre com o celular como segundo participante.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · O preparo",
+          "min": "10 min",
+          "texto": "Passe o seu plano no conferidor. Uma hora antes da próxima reunião, peça o preparo numa página.",
+          "pronto": "o conferidor diz <b>OK: 4 partes</b> e a página lista quem vem e o que está pendente."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · Anotar e seguir",
+          "min": "20 min",
+          "texto": "Leve o bot para anotar, avise os participantes e, no fim, peça o e-mail de seguimento.",
+          "pronto": "o resumo chega no chat com decisões e tarefas, e o e-mail está em rascunho, não enviado."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Teste o que aprendeu",
+      "sub": "A explicação aparece depois da sua resposta.",
+      "perguntas": [
+        {
+          "p": "O bot ficou parado na sala de espera. Por quê?",
+          "opcoes": [
+            "O link era de uma reunião da semana passada, com outro horário.",
+            "Quem organiza a reunião ainda não deixou ele entrar.",
+            "A interatividade estava desligada.",
+            "O cartão expirou em 30 minutos."
+          ],
+          "certa": 1,
+          "explica": "O bot entra como convidado: o organizador precisa admitir. Se a reunião não é sua, avise quem organiza.",
+          "ref": "s4"
+        },
+        {
+          "p": "O bot entrou na reunião por uma rotina. Você pergunta algo no chat da reunião. O que acontece?",
+          "opcoes": [
+            "Ele responde no chat da reunião.",
+            "Ele responde por mensagem privada.",
+            "Ele anota, mas não responde.",
+            "Ele sai da reunião."
+          ],
+          "certa": 2,
+          "explica": "Pela rotina ele só anota. Para poder perguntar durante a chamada, peça para ele entrar naquela reunião específica.",
+          "ref": "s4"
+        },
+        {
+          "p": "Em qual reunião é melhor não levar o bot?",
+          "opcoes": [
+            "Uma conversa delicada sobre um funcionário.",
+            "A reunião semanal da equipe.",
+            "Uma reunião com fornecedor para fechar prazos.",
+            "Uma reunião com cliente em que saem tarefas."
+          ],
+          "certa": 0,
+          "explica": "Assunto muito sensível (pessoal, jurídico) fica sem o bot. Desligar a interatividade só cala o bot: ele continua anotando.",
+          "ref": "s4"
+        },
+        {
+          "p": "O que é obrigatório fazer quando o bot anota uma reunião?",
+          "opcoes": [
+            "Desligar a interatividade.",
+            "Gravar o vídeo da reunião.",
+            "Usar sempre o Zoom.",
+            "Avisar os participantes no começo."
+          ],
+          "certa": 3,
+          "explica": "Todo mundo deve saber que há um assistente anotando. Na União Europeia é obrigação legal; aqui, é o mínimo de respeito.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "itens": [
+        {
+          "t": "Antes",
+          "texto": "Preparo numa página."
+        },
+        {
+          "t": "Durante",
+          "texto": "Link, aprovação, aviso aos participantes."
+        },
+        {
+          "t": "Depois",
+          "texto": "Resumo, e-mail em rascunho, prazos com o seu sim."
+        }
+      ]
+    }
+  ]
+}

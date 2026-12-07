@@ -1,0 +1,330 @@
+{
+  "slug": "visao-geral",
+  "num": 1,
+  "menu": "Visão",
+  "titulo": "Grok Bot: o que é e quando vale a pena",
+  "titulo_curto": "Visão geral",
+  "minutos": 12,
+  "lead": "O chat de IA responde. O Grok Bot trabalha: cada bot tem um computador na nuvem, entra nos seus apps e segue trabalhando com o seu computador desligado. Nesta aula você vê o sistema inteiro, as 4 peças que fazem isso funcionar e se ele vale a pena para o seu caso.",
+  "objetivo": "listar 3 tarefas suas que têm os 3 sinais de um bom trabalho para bot: vários apps, repetição e preparo sem você.",
+  "competencias": [
+    "reconhecer-tarefa-para-bot",
+    "entender-as-4-pecas"
+  ],
+  "pecas": [
+    "voce",
+    "principal",
+    "rotinas",
+    "memoria",
+    "especialistas",
+    "cerebro",
+    "apps",
+    "regras",
+    "computador",
+    "cartao"
+  ],
+  "aprende": [
+    {
+      "t": "A diferença entre o chat e o bot"
+    },
+    {
+      "t": "As 4 peças: memória, apps, computador e permissão"
+    },
+    {
+      "t": "Os 3 sinais de que vale a pena"
+    },
+    {
+      "t": "Como se paga: uso semanal, não por tarefa"
+    }
+  ],
+  "hero_alt": "Mulher sai da loja com o notebook fechado e confere no celular o trabalho que o bot fez.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Um pedido passando pelas 4 peças",
+      "sub": "A Lia tem uma loja de roupas online. Ela pede: \"repita com a confecção o pedido de camisetas do mês passado\". Clique em Próximo passo.",
+      "nos": [
+        {
+          "id": "pedido",
+          "titulo": "Pedido",
+          "sub": "uma frase",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Ela escreve no chat do bot, pelo celular, e vai cuidar de outra coisa."
+        },
+        {
+          "id": "memoria",
+          "titulo": "Memória",
+          "sub": "o que lembra",
+          "icone": "memoria",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "O bot lembra qual é a confecção e que toda compra vai para a planilha de compras."
+        },
+        {
+          "id": "apps",
+          "titulo": "Apps",
+          "sub": "e-mail",
+          "icone": "chip",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "No e-mail conectado, acha o pedido do mês passado: modelos, tamanhos, quantidades."
+        },
+        {
+          "id": "computador",
+          "titulo": "Computador",
+          "sub": "site",
+          "icone": "nuvem",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "No navegador do computador dele, na nuvem, entra no site da confecção e monta o mesmo pedido. A senha está guardada num cofre; ele não a vê."
+        },
+        {
+          "id": "cartao",
+          "titulo": "Cartão",
+          "sub": "permissão",
+          "icone": "check",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Antes de fechar a compra, mostra um cartão: itens, total, forma de pagamento. E espera."
+        },
+        {
+          "id": "feito",
+          "titulo": "Feito",
+          "sub": "anotado",
+          "icone": "alvo",
+          "col": 1,
+          "lin": 2,
+          "detalhe": "Com o sim da Lia, fecha o pedido, anota na planilha e avisa no chat."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "pedido",
+          "para": "memoria"
+        },
+        {
+          "de": "memoria",
+          "para": "apps"
+        },
+        {
+          "de": "apps",
+          "para": "computador"
+        },
+        {
+          "de": "computador",
+          "para": "cartao"
+        },
+        {
+          "de": "cartao",
+          "para": "feito",
+          "rot": "sim"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "pedido",
+            "memoria"
+          ],
+          "ligar": [
+            "pedido>memoria"
+          ],
+          "titulo": "Memória.",
+          "texto": "Ele lembra o que ela já ensinou: qual confecção, onde anotar."
+        },
+        {
+          "acende": [
+            "memoria",
+            "apps"
+          ],
+          "ligar": [
+            "memoria>apps"
+          ],
+          "titulo": "Apps conectados.",
+          "texto": "Busca o pedido antigo no e-mail, sem pedir senha."
+        },
+        {
+          "acende": [
+            "apps",
+            "computador"
+          ],
+          "ligar": [
+            "apps>computador"
+          ],
+          "titulo": "Computador próprio.",
+          "texto": "Entra no site da confecção com o navegador dele, na nuvem."
+        },
+        {
+          "acende": [
+            "computador",
+            "cartao",
+            "feito"
+          ],
+          "ligar": [
+            "computador>cartao",
+            "cartao>feito"
+          ],
+          "titulo": "Permissão antes do delicado.",
+          "texto": "Comprar é delicado: ele pergunta antes. Essas 4 peças são o curso inteiro."
+        }
+      ]
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Os 3 sinais de que vale a pena",
+      "sub": "Clique em cada bloco. A tarefa boa para bot tem os três.",
+      "nos": [
+        {
+          "titulo": "Vários apps",
+          "sub": "e-mail, agenda, site",
+          "icone": "camadas",
+          "detalhe": "Ler um e-mail, olhar a agenda, buscar um documento, responder. Um chat não faz isso sozinho; o bot faz."
+        },
+        {
+          "titulo": "Repete",
+          "sub": "toda semana",
+          "icone": "relogio",
+          "detalhe": "O relatório de segunda, conferir notas, preparar reuniões. Se é sempre igual, dá para passar adiante."
+        },
+        {
+          "titulo": "Sem você",
+          "sub": "você só aprova",
+          "icone": "check",
+          "forte": true,
+          "detalhe": "O bot não decide por você. Ele deixa o rascunho pronto e você aprova. Se o seu trabalho é escrever ou pensar sentado ao computador, um chat comum já basta."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "A sua lista de 3 tarefas",
+      "sub": "Copie, preencha com 3 tarefas suas e confira abaixo.",
+      "blocos": [
+        {
+          "rot": "Arquivo · 01-compensa.md (tag aula1)",
+          "icone": "arquivo",
+          "conteudo": "# Vale a pena para mim? (aula 1)\n\nUm bot compensa quando a tarefa tem os 3 sinais:\n1. passa por mais de um app (e-mail, agenda, planilha, site);\n2. se repete igual toda semana;\n3. dá para preparar sem você: você só confere e aprova.\n\nListe 3 tarefas suas. Para cada uma, preencha as 4 linhas:\n\nTarefa: [o que você faz]\nApps: [por onde ela passa]\nRepete: [quando: todo dia, toda segunda, todo fim de mês]\nSem mim: [o que o bot pode deixar pronto para você só aprovar]\n\nExemplo (loja de roupas online):\nTarefa: responder pedidos de troca que chegam por e-mail\nApps: e-mail, planilha de estoque, site dos Correios\nRepete: todo dia de manhã\nSem mim: rascunho da resposta com o tamanho disponível e o passo da troca"
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Confira uma tarefa",
+      "sub": "Cole uma das suas tarefas com as 4 linhas. A página confere a forma; o julgamento é seu.",
+      "arquivo": "tarefa.txt",
+      "rot": "Sua tarefa",
+      "modelo": "Tarefa: …\nApps: …\nRepete: …\nSem mim: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Tarefa",
+            "Apps",
+            "Repete",
+            "Sem mim"
+          ],
+          "min": 8
+        }
+      ],
+      "ok": "OK: {n} linhas, a tarefa tem os 3 sinais escritos",
+      "exemplo": "Tarefa: separar os pedidos pagos que ainda não foram postados\nApps: e-mail da plataforma, planilha de pedidos e site da transportadora\nRepete: toda manhã\nSem mim: a lista do dia, do mais antigo para o mais novo",
+      "exemplo_errado": "Tarefa: escrever posts\nApps: nenhum"
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Prática: vale a pena para você?",
+      "sub": "Sem instalar nada ainda.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · Três tarefas",
+          "min": "15 min",
+          "texto": "Preencha o modelo com 3 tarefas suas e passe cada uma pelo conferidor.",
+          "pronto": "as 3 tarefas dão <b>OK: 4 linhas</b> no conferidor."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · O plano",
+          "min": "10 min",
+          "texto": "O Grok Bot vem dentro de alguns planos pagos do X e do Grok. O preço muda por país: confira no site oficial.",
+          "pronto": "você anotou qual plano inclui o Grok Bot, o preço no seu país e a data em que conferiu."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Teste o que aprendeu",
+      "sub": "A explicação aparece depois da sua resposta.",
+      "perguntas": [
+        {
+          "p": "O que o Grok Bot faz que um chat de IA comum não faz?",
+          "opcoes": [
+            "Escreve textos melhores e com menos erros de português.",
+            "Responde mais rápido.",
+            "Trabalha no próprio computador, com o seu desligado.",
+            "Funciona sem internet."
+          ],
+          "certa": 2,
+          "explica": "O chat responde; o bot trabalha. Ele tem um computador na nuvem, com navegador e arquivos.",
+          "ref": "s1"
+        },
+        {
+          "p": "Qual tarefa NÃO é uma boa candidata para um bot?",
+          "opcoes": [
+            "Escrever um texto pensando junto, sentado ao computador.",
+            "Separar os pedidos pagos a postar toda manhã, cruzando com a planilha.",
+            "Preparar o resumo do e-mail toda manhã.",
+            "Separar as trocas que chegaram por e-mail."
+          ],
+          "certa": 0,
+          "explica": "Se você está ali, escrevendo e pensando, um chat comum basta. O bot brilha quando o trabalho acontece enquanto você faz outra coisa.",
+          "ref": "s2"
+        },
+        {
+          "p": "Como o Grok Bot é cobrado (dez/2026)?",
+          "opcoes": [
+            "Por tarefa feita.",
+            "Por bot criado.",
+            "Por minuto de computador ligado na nuvem, cobrado no cartão.",
+            "Dentro do plano, com um limite de uso por semana."
+          ],
+          "certa": 3,
+          "explica": "Não se paga por tarefa: cada ação gasta um pouco do uso semanal do plano, que reinicia toda semana.",
+          "ref": "s5"
+        },
+        {
+          "p": "No exemplo da Lia, por que o bot mostra um cartão antes de fechar o pedido?",
+          "opcoes": [
+            "Porque comprar é uma ação delicada e precisa do sim dela.",
+            "Porque o site da confecção pediu.",
+            "Porque ele não sabe o tamanho das camisetas.",
+            "Porque o e-mail estava desconectado."
+          ],
+          "certa": 0,
+          "explica": "Comprar, enviar, publicar e apagar pedem permissão. É a 4ª peça: permissão antes do delicado.",
+          "ref": "s1"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "itens": [
+        {
+          "t": "Bot",
+          "texto": "Um colega com computador próprio na nuvem."
+        },
+        {
+          "t": "4 peças",
+          "texto": "Memória, apps, computador, permissão."
+        },
+        {
+          "t": "Vale a pena",
+          "texto": "Vários apps, repete, dá para preparar sem você."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "slug": "grupo-cerebro",
+  "num": 9,
+  "menu": "Grupo",
+  "titulo": "Bots em grupo e a pasta cérebro",
+  "titulo_curto": "Grupo e cérebro",
+  "minutos": 17,
+  "lead": "Três bots num grupo: um tira os números, outro escreve, o terceiro revisa, e você só entra no fim para decidir. Mas com vários bots surge outro problema: cada um lembra o seu negócio de um jeito. Nesta aula você põe bots para trabalhar juntos e monta uma pasta que todos leem.",
+  "objetivo": "criar um grupo de 2 bots com uma mensagem de início e montar a pasta cérebro com cânone e decisões.",
+  "competencias": [
+    "coordenar-bots-em-grupo",
+    "montar-pasta-cerebro"
+  ],
+  "pecas": [
+    "especialistas",
+    "cerebro",
+    "regras"
+  ],
+  "aprende": [
+    {
+      "t": "Quando usar um grupo"
+    },
+    {
+      "t": "A mensagem de início: um responsável por passo"
+    },
+    {
+      "t": "Os 4 cuidados do grupo"
+    },
+    {
+      "t": "A pasta cérebro e a portaria"
+    }
+  ],
+  "hero_alt": "Mulher abre uma pasta de arquivo com quatro divisórias coloridas, o celular ao lado com um grupo de bots.",
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Um grupo que entrega a coleção de verão",
+      "sub": "Clique em Próximo passo.",
+      "nos": [
+        {
+          "id": "voce",
+          "titulo": "Você",
+          "sub": "mensagem de início",
+          "icone": "usuario",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Pela lupa (ou Ctrl/Cmd+K), crie um chat em grupo e escolha de 2 a 6 bots (o normal é 2 ou 3). Dê um nome ao grupo e mande a mensagem de início."
+        },
+        {
+          "id": "dados",
+          "titulo": "Dados",
+          "sub": "passo 1",
+          "icone": "grafico",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Traz as peças mais vendidas, com o link de cada número."
+        },
+        {
+          "id": "texto",
+          "titulo": "Texto",
+          "sub": "passo 2",
+          "icone": "caneta",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Escreve o post e o e-mail com esses números, no tom da pasta cérebro."
+        },
+        {
+          "id": "revisao",
+          "titulo": "Revisão",
+          "sub": "passo 3",
+          "icone": "lupa",
+          "col": 3,
+          "lin": 2,
+          "detalhe": "Confere os textos contra os números e o tom. Achou um número que não bate com a fonte: o Texto corrige."
+        },
+        {
+          "id": "decide",
+          "titulo": "Você",
+          "sub": "decide",
+          "icone": "check",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Ninguém publica. Você lê o que ficou pronto e decide."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "voce",
+          "para": "dados"
+        },
+        {
+          "de": "dados",
+          "para": "texto"
+        },
+        {
+          "de": "texto",
+          "para": "revisao"
+        },
+        {
+          "de": "revisao",
+          "para": "texto",
+          "rot": "corrige",
+          "volta": "dir"
+        },
+        {
+          "de": "revisao",
+          "para": "decide",
+          "rot": "ok"
+        }
+      ],
+      "passos": [
+        {
+          "acende": [
+            "voce",
+            "dados"
+          ],
+          "ligar": [
+            "voce>dados"
+          ],
+          "titulo": "Um responsável por passo.",
+          "texto": "A mensagem de início diz o resultado, quem faz cada passo e o que entrega."
+        },
+        {
+          "acende": [
+            "dados",
+            "texto",
+            "revisao"
+          ],
+          "ligar": [
+            "dados>texto",
+            "texto>revisao",
+            "revisao>texto"
+          ],
+          "titulo": "Eles passam o trabalho.",
+          "texto": "Cada um usa o que o anterior entregou."
+        },
+        {
+          "acende": [
+            "revisao",
+            "decide"
+          ],
+          "ligar": [
+            "revisao>decide"
+          ],
+          "titulo": "Uma fronteira comum.",
+          "texto": "Ninguém publica nem envia. Você entra no fim."
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "A mensagem de início do grupo",
+      "sub": "Troque os nomes pelos seus bots (com @) e o resultado pelo seu.",
+      "blocos": [
+        {
+          "rot": "Arquivo · 09-arranque.txt (tag aula9)",
+          "icone": "chat",
+          "conteudo": "Resultado: a proposta da liquidação de fim de estação, pronta para eu decidir na quarta.\nPasso 1: @Estoque, liste as peças paradas há mais de 60 dias, com a quantidade de cada uma.\nPasso 2: @Preço, proponha um desconto para cada peça sem passar da margem mínima que está na pasta cérebro.\nPasso 3: @Revisão, confira se algum desconto fura a margem ou repete peça, e liste só o que precisa da minha decisão.\nFronteira: ninguém muda preço nem publica; respondam aqui no grupo."
+        }
+      ]
+    },
+    {
+      "tipo": "conferidor",
+      "titulo": "Confira a mensagem de início",
+      "sub": "Resultado, dois ou três passos com @ e uma fronteira.",
+      "arquivo": "inicio-grupo.txt",
+      "rot": "Sua mensagem",
+      "modelo": "Resultado: …\nPasso 1: @… …\nPasso 2: @… …\nFronteira: …",
+      "regras": [
+        {
+          "tipo": "campos",
+          "campos": [
+            "Resultado",
+            "Passo 1",
+            "Passo 2",
+            "Fronteira"
+          ],
+          "min": 10
+        }
+      ],
+      "ok": "OK: {n} linhas, com responsável por passo e fronteira",
+      "exemplo": "Resultado: o aviso aos clientes dos pedidos atrasados, pronto para eu aprovar hoje.\nPasso 1: @Pedidos, liste os pedidos parados na transportadora há mais de 3 dias.\nPasso 2: @Texto, escreva um aviso curto para cada cliente, no tom da pasta cérebro.\nFronteira: ninguém envia nada aos clientes.",
+      "exemplo_errado": "Resultado: resolver os atrasos.\nPasso 1: todo mundo ajuda."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "Os 4 cuidados do grupo",
+      "sub": "Clique em cada bloco.",
+      "nos": [
+        {
+          "titulo": "Cartões",
+          "sub": "no privado",
+          "icone": "check",
+          "detalhe": "Cartões de aprovação, pedidos de senha e rascunhos de e-mail não aparecem no grupo: vão para o chat de cada bot. Bot parado? Olhe o chat dele: ele deve estar esperando você."
+        },
+        {
+          "titulo": "Responda aqui",
+          "sub": "no grupo",
+          "icone": "chat",
+          "detalhe": "Às vezes um bot responde no privado. Diga no grupo: \"respondam aqui\", e peça para lembrarem."
+        },
+        {
+          "titulo": "Entre eles",
+          "sub": "sem botão",
+          "icone": "camadas",
+          "detalhe": "Não há botão para os bots não conversarem entre si. Se não quiser, diga: \"não escrevam para outros bots; me perguntem antes\"."
+        },
+        {
+          "titulo": "Gasto",
+          "sub": "cada resposta",
+          "icone": "grafico",
+          "forte": true,
+          "detalhe": "Cada resposta de cada bot gasta uso, inclusive as que trocam entre si. Menos bots no grupo, menos gasto."
+        }
+      ],
+      "legenda": "Para dirigir: escreva normal (eles decidem quem responde), @bot (só ele), responda a uma mensagem (vai para o autor) ou @everyone (todos; use pouco)."
+    },
+    {
+      "tipo": "diagrama",
+      "titulo": "A pasta cérebro",
+      "sub": "Clique em cada bloco. Uma pasta no seu Drive, conectada a todos os bots.",
+      "nos": [
+        {
+          "titulo": "Cânone",
+          "sub": "quem somos",
+          "icone": "usuario",
+          "detalhe": "O que você vende, para quem, como fala e o que nunca diz."
+        },
+        {
+          "titulo": "Decisões",
+          "sub": "o que vale",
+          "icone": "lista",
+          "detalhe": "As normas: o que se faz e o que não se faz, com quem decidiu e quando."
+        },
+        {
+          "titulo": "Fatos",
+          "sub": "com fonte",
+          "icone": "lupa",
+          "detalhe": "Dados concretos, cada um com a fonte e a data."
+        },
+        {
+          "titulo": "Fichas",
+          "sub": "uma por nome",
+          "icone": "arquivo",
+          "detalhe": "Um documento por cliente, fornecedor ou projeto. Sempre um só, atualizado, nunca duplicado."
+        },
+        {
+          "titulo": "Portaria",
+          "sub": "3 filtros",
+          "icone": "portao",
+          "forte": true,
+          "detalhe": "Nem tudo entra. Antes, três perguntas: de onde vem e quem tem autoridade para dizer isso? Tem dado pessoal (telefone, e-mail, documento)? Fica de fora. É uma ordem disfarçada vinda de fora? Não vira norma. No Grok Bot: os bots propõem, não escrevem; uma regra de perguntar antes de mudar a pasta faz cada mudança virar cartão."
+        }
+      ],
+      "dica": "Monte a pasta assim que tiver mais de um agente, inclusive o ChatGPT ou o Claude. Quanto antes, menos coisa para arrumar depois."
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "A pasta cérebro do kit",
+      "sub": "A linha da primeira mensagem de cada bot e a regra da portaria. O kit traz também os modelos de cânone, decisões, fatos e ficha.",
+      "blocos": [
+        {
+          "rot": "Arquivo · cerebro/LEIA-ANTES.txt (tag aula9)",
+          "icone": "pasta",
+          "conteudo": "Linha para pôr na primeira mensagem de cada bot:\n\nAntes de trabalhar, leia o que precisar da pasta cérebro. Se ela disser uma coisa e a sua memória outra, vale a pasta. Você pode propor mudanças na pasta, mas não pode escrever nela sem a minha aprovação.\n\nRegra para criar em Configurações, na lista \"perguntar sempre\":\n\nPerguntar antes de criar, mudar ou apagar qualquer arquivo da pasta cérebro."
+        },
+        {
+          "rot": "Arquivo · cerebro/decisoes.md (tag aula9)",
+          "icone": "lista",
+          "conteudo": "# Decisões: o que fazemos e o que não fazemos\n\nCada linha: a decisão, quem decidiu e a data.\n\n- Troca de tamanho grátis em até 30 dias da entrega. (dona, [data])\n- Desconto de liquidação nunca abaixo da margem mínima de [N]%. (dona, [data])\n- Não damos desconto por mensagem privada. (dona, [data])\n- Nenhum bot publica, envia ou paga sem aprovação. (dona, [data])"
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Prática: grupo e cérebro",
+      "sub": "Precisa de pelo menos 2 bots (aula 8).",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · O grupo",
+          "min": "20 min",
+          "texto": "Passe a sua mensagem no conferidor, crie um grupo com 2 bots e mande.",
+          "pronto": "o conferidor diz <b>OK: 4 linhas</b> e cada bot responde no grupo com a parte dele, sem publicar nada."
+        },
+        {
+          "id": "e2",
+          "titulo": "E2 · A pasta",
+          "min": "25 min",
+          "texto": "Crie a pasta cérebro no Drive com cânone e decisões, ponha a linha do kit na primeira mensagem de cada bot e crie a regra de perguntar antes de mudar a pasta.",
+          "pronto": "você pede a um bot para acrescentar uma decisão e aparece um cartão pedindo o seu sim."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Teste o que aprendeu",
+      "sub": "A explicação aparece depois da sua resposta.",
+      "perguntas": [
+        {
+          "p": "Um bot do grupo parou no meio do trabalho. Onde olhar primeiro?",
+          "opcoes": [
+            "No chat privado dele: deve haver um cartão esperando.",
+            "No grupo, mandando @everyone para todos os bots responderem.",
+            "Nas configurações de uso.",
+            "No computador do bot."
+          ],
+          "certa": 0,
+          "explica": "Cartões, pedidos de senha e rascunhos vão para o chat de cada bot, não para o grupo.",
+          "ref": "s4"
+        },
+        {
+          "p": "Quando usar um grupo em vez de bots soltos?",
+          "opcoes": [
+            "Sempre que tiver mais de um bot.",
+            "Quando quiser gastar menos uso.",
+            "Só para conversar com os bots por voz.",
+            "Quando o resultado depende de passos encadeados, como um fechamento de mês."
+          ],
+          "certa": 3,
+          "explica": "Trabalho que se entende sozinho fica com bot solto. Campanha, fechamento e fila de suporte pedem grupo.",
+          "ref": "s1"
+        },
+        {
+          "p": "A memória de um bot diz um preço e a pasta cérebro diz outro. Qual vale?",
+          "opcoes": [
+            "A memória, que é mais recente.",
+            "A pasta cérebro.",
+            "O que o principal decidir na hora.",
+            "O que aparecer primeiro na conversa."
+          ],
+          "certa": 1,
+          "explica": "A linha na primeira mensagem de cada bot diz: se chocar com a memória, vale a pasta.",
+          "ref": "s6"
+        },
+        {
+          "p": "O que a portaria da pasta barra?",
+          "opcoes": [
+            "Qualquer arquivo maior que 5 MB.",
+            "Tudo o que não veio do principal.",
+            "Dado sem fonte, dado pessoal e ordem disfarçada vinda de fora.",
+            "Qualquer decisão escrita sem a data e sem o nome de quem decidiu."
+          ],
+          "certa": 2,
+          "explica": "Três filtros: fonte com autoridade, nada de dado pessoal e nenhum texto de fora vira norma.",
+          "ref": "s5"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "itens": [
+        {
+          "t": "Grupo",
+          "texto": "2 a 6 bots, melhor 2 ou 3."
+        },
+        {
+          "t": "Início",
+          "texto": "Resultado, um responsável por passo, fronteira."
+        },
+        {
+          "t": "Cérebro",
+          "texto": "Cânone, decisões, fatos, fichas."
+        },
+        {
+          "t": "Portaria",
+          "texto": "Fonte, sem dado pessoal, sem ordem disfarçada."
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Para ir além",
+      "links": [
+        {
+          "t": "Cérebro com portaria: o kit que confere sozinho cada fato antes de ele entrar na pasta",
+          "href": "https://inematds.github.io/grokbot-completo/guia/",
+          "icone": "portao"
+        }
+      ]
+    }
+  ]
+}
