@@ -5,7 +5,7 @@
   "nome": "Grok Bot from scratch",
   "sub": "A team of bots that prepares the work and only acts when you say yes",
   "volta": {
-    "t": "INEMA.CLUB · todos os cursos",
+    "t": "INEMA.CLUB · all courses",
     "href": "https://inema.club/"
   },
   "lado_card": {
@@ -15,8 +15,97 @@
     "link": "Open the kit on GitHub",
     "href": "https://github.com/inematds/grokbot-do-zero-kit"
   },
-  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.3 format · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/grokbot-do-zero-kit\">course kit</a> · <a href=\"https://inematds.github.io/cerebro-com-portaria/guia/\">Brain with gatekeeper (sister kit)</a> · Independent course: not official from Grok Bot or xAI.",
-  "videos": {},
+  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.3 format · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/grokbot-do-zero-kit\">course kit</a> · <a href=\"https://inematds.github.io/cerebro-com-portaria/guia/\">Brain with gatekeeper (sister kit)</a> · Independent course: not official from Grok Bot or xAI.<!-- inema-backlink:v1 --><p style=\"display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85\"><a href=\"https://www.inema.club/cursos/394-grok-bot-do-zero-seus-bots-preparam-o-trabalho-repetido-e-so-agem-com-o-seu-sim-11-aulas/\" style=\"color:inherit;text-decoration:underline\">Full record of this course on INEMA.CLUB</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\" style=\"color:inherit;text-decoration:underline\">Guide: how to learn artificial intelligence</a></p><!-- /inema-backlink:v1 -->",
+  "videos": {
+    "aula01": {
+      "titulo": "Grok Bot: the AI bot that works while your computer is off (is it worth it for you?)",
+      "duracao": "3 min 10 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula01.mp4",
+      "vtt": "assets/vtt/aula01.vtt",
+      "poster": "assets/img/videos/aula01.jpg",
+      "pagina": "https://www.youtube.com/watch?v=vhzJn2p_Gv0"
+    },
+    "aula02": {
+      "titulo": "Ask the right way and Grok Bot saves you hours: install it and make your first request in 4 parts",
+      "duracao": "3 min 08 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula02.mp4",
+      "vtt": "assets/vtt/aula02.vtt",
+      "poster": "assets/img/videos/aula02.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula02.mp4"
+    },
+    "aula03": {
+      "titulo": "Does Grok Bot guess your store's delivery time? Give it your business manual and the rules of the game",
+      "duracao": "3 min 21 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula03.mp4",
+      "vtt": "assets/vtt/aula03.vtt",
+      "poster": "assets/img/videos/aula03.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula03.mp4"
+    },
+    "aula04": {
+      "titulo": "Would you give Grok Bot your password? No need: connect without a password, plus email, calendar, and Drive",
+      "duracao": "3 min 15 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula04.mp4",
+      "vtt": "assets/vtt/aula04.vtt",
+      "poster": "assets/img/videos/aula04.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula04.mp4"
+    },
+    "aula05": {
+      "titulo": "Grok Bot works without you asking: the Grok Bot routine, by schedule or by email",
+      "duracao": "3 min 24 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula05.mp4",
+      "vtt": "assets/vtt/aula05.vtt",
+      "poster": "assets/img/videos/aula05.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula05.mp4"
+    },
+    "aula06": {
+      "titulo": "Grok Bot does it your way, every time: the Grok Bot skill, which any of your bots repeats the same way",
+      "duracao": "3 min 31 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula06.mp4",
+      "vtt": "assets/vtt/aula06.vtt",
+      "poster": "assets/img/videos/aula06.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula06.mp4"
+    },
+    "aula07": {
+      "titulo": "Grok Bot takes notes in your meeting and delivers the tasks: the meeting plan you hand to the bot",
+      "duracao": "3 min 15 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula07.mp4",
+      "vtt": "assets/vtt/aula07.vtt",
+      "poster": "assets/img/videos/aula07.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula07.mp4"
+    },
+    "aula08": {
+      "titulo": "Does your Grok Bot do everything just okay? Build a team of specialists and create the first one",
+      "duracao": "3 min 35 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula08.mp4",
+      "vtt": "assets/vtt/aula08.vtt",
+      "poster": "assets/img/videos/aula08.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula08.mp4"
+    },
+    "aula09": {
+      "titulo": "Your Grok Bot bots working together, and you just decide: the group and the brain folder",
+      "duracao": "3 min 50 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula09.mp4",
+      "vtt": "assets/vtt/aula09.vtt",
+      "poster": "assets/img/videos/aula09.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula09.mp4"
+    },
+    "aula10": {
+      "titulo": "Ask from your phone, out on the street, and Grok Bot does it on its own computer: you watch it all live",
+      "duracao": "3 min 51 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula10.mp4",
+      "vtt": "assets/vtt/aula10.vtt",
+      "poster": "assets/img/videos/aula10.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula10.mp4"
+    },
+    "aula11": {
+      "titulo": "Your Grok Bot wastes your usage: the monthly review cuts that in 10 minutes",
+      "duracao": "3 min 51 s",
+      "mp4": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula11.mp4",
+      "vtt": "assets/vtt/aula11.vtt",
+      "poster": "assets/img/videos/aula11.jpg",
+      "pagina": "https://github.com/inematds/grokbot-do-zero/releases/download/videos-v1/grokbot-aula11.mp4"
+    }
+  },
   "inicio": {
     "kicker": "Free, independent course · 11 lessons · screens from Dec/2026",
     "titulo": "You stop doing repetitive work: in Grok Bot, your bots prepare everything and only act with your yes",

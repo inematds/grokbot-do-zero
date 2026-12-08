@@ -1,0 +1,397 @@
+WEBVTT
+
+00:00.000 --> 00:01.140
+Para organizar o seu e-mail,
+
+00:01.140 --> 00:02.980
+o Grok Bot precisa entrar nele.
+
+00:02.980 --> 00:04.500
+Você daria a sua senha para uma
+
+00:04.500 --> 00:05.660
+IA?
+
+00:05.660 --> 00:06.600
+Não precisa.
+
+00:06.600 --> 00:08.580
+Nesta aula você aprende a conectar sem
+
+00:08.580 --> 00:09.920
+senha: o seu e-mail,
+
+00:09.920 --> 00:11.640
+a sua agenda e o seu Drive,
+
+00:11.640 --> 00:13.280
+e os sites onde você trabalha,
+
+00:13.280 --> 00:14.980
+sem o bot ver senha nenhuma.
+
+00:14.980 --> 00:16.260
+Esta é a aula quatro de onze
+
+00:16.260 --> 00:17.820
+do curso Grok Bot do zero,
+
+00:17.820 --> 00:18.940
+do inema ponto club.
+
+00:18.940 --> 00:20.960
+No fim, você conecta o e-mail,
+
+00:20.960 --> 00:22.680
+a agenda e o Drive e pede
+
+00:22.680 --> 00:24.340
+ao bot tudo o que você precisa
+
+00:24.340 --> 00:25.540
+resolver até sexta,
+
+00:25.540 --> 00:27.400
+sem ele responder nada a ninguém.
+
+00:27.400 --> 00:28.460
+São dois caminhos,
+
+00:28.460 --> 00:30.080
+e nenhum passa senha pelo chat.
+
+00:30.080 --> 00:31.840
+O primeiro é o app conectado,
+
+00:31.840 --> 00:33.160
+o melhor quando ele existe:
+
+00:33.160 --> 00:34.840
+o bot trabalha direto com os seus
+
+00:34.840 --> 00:37.000
+dados, mais rápido e com menos erro
+
+00:37.000 --> 00:38.313
+do que clicando em telas.
+
+00:38.313 --> 00:39.400
+Para o Gmail,
+
+00:39.400 --> 00:41.160
+você entra na tela do próprio Google,
+
+00:41.160 --> 00:42.120
+e não na do bot,
+
+00:42.120 --> 00:42.880
+e aceita.
+
+00:42.880 --> 00:44.940
+O que fica guardado é uma permissão.
+
+00:44.940 --> 00:47.000
+O bot usa o seu e-mail sem
+
+00:47.000 --> 00:48.040
+nunca ter a sua senha.
+
+00:48.040 --> 00:50.160
+O segundo caminho é o site que
+
+00:50.160 --> 00:50.860
+não tem app:
+
+00:50.860 --> 00:52.240
+o portal do fornecedor,
+
+00:52.240 --> 00:54.380
+o banco, a plataforma de um cliente.
+
+00:54.380 --> 00:56.120
+Aí o bot entra pelo navegador do
+
+00:56.120 --> 00:57.700
+computador dele, que fica na nuvem.
+
+00:57.700 --> 00:58.780
+Na tela de login,
+
+00:58.780 --> 01:00.933
+ele procura primeiro o cofre do Grok
+
+01:00.933 --> 01:03.140
+Bot, depois o seu gerenciador de senhas,
+
+01:03.140 --> 01:05.460
+e por último abre um formulário seguro
+
+01:05.460 --> 01:06.740
+para você digitar.
+
+01:06.740 --> 01:08.840
+A senha vai direto para a página.
+
+01:08.840 --> 01:09.720
+O bot não vê,
+
+01:09.720 --> 01:10.980
+e ela não fica no chat.
+
+01:10.980 --> 01:12.560
+E tem passo que só você faz:
+
+01:12.560 --> 01:13.740
+o login da empresa,
+
+01:13.740 --> 01:15.600
+a confirmação do banco no seu celular,
+
+01:15.600 --> 01:17.340
+aquele teste de não sou um robô.
+
+01:17.340 --> 01:19.280
+O bot passa o computador para você,
+
+01:19.280 --> 01:21.280
+você faz só esse passo e manda
+
+01:21.280 --> 01:21.780
+ele seguir.
+
+01:21.780 --> 01:22.740
+Depois de entrar,
+
+01:22.740 --> 01:23.680
+a sessão fica aberta,
+
+01:23.680 --> 01:25.480
+e na próxima vez ele entra direto.
+
+01:25.480 --> 01:26.980
+Na prática, é rápido.
+
+01:26.980 --> 01:29.000
+Abra a parte de conectar apps,
+
+01:29.000 --> 01:30.820
+busque o Gmail e adicione.
+
+01:30.820 --> 01:31.760
+Na tela do Google,
+
+01:31.760 --> 01:33.400
+entre e aceite.
+
+01:33.400 --> 01:35.060
+Depois confira a ficha do app:
+
+01:35.060 --> 01:37.500
+a conta tem de aparecer como conectada.
+
+01:37.500 --> 01:39.120
+Repita com a agenda e com o
+
+01:39.120 --> 01:39.680
+Drive.
+
+01:39.680 --> 01:41.980
+Para usar, digite arroba no chat e
+
+01:41.980 --> 01:42.880
+escolha o app.
+
+01:42.880 --> 01:44.840
+E o app conectado nunca faz mais
+
+01:44.840 --> 01:45.760
+do que a sua conta já pode
+
+01:45.760 --> 01:46.000
+fazer.
+
+01:46.000 --> 01:47.460
+Agora, o cofre.
+
+01:47.460 --> 01:50.080
+Ele fica nas configurações e guarda logins,
+
+01:50.080 --> 01:51.600
+cartões e contatos.
+
+01:51.600 --> 01:52.540
+Dê uma dica,
+
+01:52.540 --> 01:53.860
+como para as compras da loja,
+
+01:53.860 --> 01:56.340
+e o bot escolhe o login certo.
+
+01:56.340 --> 01:57.740
+Senha salva não aparece de novo,
+
+01:57.740 --> 01:58.660
+nem para você.
+
+01:58.660 --> 02:00.020
+E a chave de acesso de um
+
+02:00.020 --> 02:01.720
+serviço, ou qualquer outro segredo,
+
+02:01.720 --> 02:02.840
+vai num cartão próprio,
+
+02:02.840 --> 02:04.000
+com o campo escondido.
+
+02:04.000 --> 02:05.000
+Nunca cole senha,
+
+02:05.000 --> 02:07.080
+código ou chave no chat normal.
+
+02:07.080 --> 02:08.380
+Atenção a uma exceção.
+
+02:08.380 --> 02:10.340
+Um cartão de crédito salvo no cofre,
+
+02:10.340 --> 02:12.280
+o bot pode usar sem perguntar a
+
+02:12.280 --> 02:12.920
+cada compra.
+
+02:12.920 --> 02:14.500
+Se você quer aprovar cada compra,
+
+02:14.500 --> 02:15.400
+não salve o cartão:
+
+02:15.400 --> 02:17.720
+use o formulário seguro sem marcar a
+
+02:17.720 --> 02:18.480
+opção de guardar.
+
+02:18.480 --> 02:20.560
+E conecte só o que a tarefa
+
+02:20.560 --> 02:20.800
+precisa.
+
+02:20.800 --> 02:22.740
+Todos os seus bots usam o mesmo
+
+02:22.740 --> 02:24.940
+computador, as mesmas sessões e o mesmo
+
+02:24.940 --> 02:25.300
+cofre.
+
+02:25.300 --> 02:28.220
+Separar o trabalho em bots diferentes organiza,
+
+02:28.220 --> 02:29.740
+mas não protege um site do outro.
+
+02:29.740 --> 02:31.600
+O que protege são as suas regras
+
+02:31.600 --> 02:32.860
+e conectar só o necessário,
+
+02:32.860 --> 02:33.520
+começando por ler.
+
+02:33.520 --> 02:34.100
+Veja a Lia,
+
+02:34.100 --> 02:35.200
+o exemplo do curso,
+
+02:35.200 --> 02:36.780
+dona de uma loja de roupas online,
+
+02:36.780 --> 02:37.600
+que é fictícia.
+
+02:37.600 --> 02:39.560
+Ela cola três linhas no chat do
+
+02:39.560 --> 02:40.060
+bot principal.
+
+02:40.060 --> 02:42.040
+Os apps: arroba Gmail,
+
+02:42.040 --> 02:44.180
+arroba Google Agenda e arroba Google Drive.
+
+02:44.180 --> 02:45.180
+O que ela quer:
+
+02:45.180 --> 02:46.920
+o que precisa resolver até sexta,
+
+02:46.920 --> 02:48.880
+as entregas da confecção na agenda,
+
+02:48.880 --> 02:51.180
+os e-mails da transportadora com problema e
+
+02:51.180 --> 02:52.700
+as peças com menos de três unidades
+
+02:52.700 --> 02:53.340
+no estoque.
+
+02:53.340 --> 02:54.100
+E o limite:
+
+02:54.100 --> 02:55.480
+só leia, não mexa em nada.
+
+02:55.480 --> 02:57.160
+Antes, o conferidor da aula checa as
+
+02:57.160 --> 02:57.800
+três linhas.
+
+02:57.800 --> 02:59.100
+O bot prepara a lista,
+
+02:59.100 --> 03:00.660
+e não responde nada a ninguém.
+
+03:00.660 --> 03:02.880
+Então, conectar sem senha é isto:
+
+03:02.880 --> 03:04.880
+app primeiro, cofre para os sites e
+
+03:04.880 --> 03:05.900
+nada de senha no chat.
+
+03:05.900 --> 03:06.740
+A aula completa,
+
+03:06.740 --> 03:07.620
+com prática e kit,
+
+03:07.620 --> 03:09.520
+está grátis no inema ponto club,
+
+03:09.520 --> 03:10.420
+direto na internet.
+
+03:10.420 --> 03:12.760
+E você: deixaria um bot ler o
+
+03:12.760 --> 03:14.100
+seu e-mail, se ele nunca visse a
+
+03:14.100 --> 03:14.860
+sua senha?

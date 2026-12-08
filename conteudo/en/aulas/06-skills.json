@@ -140,6 +140,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula06"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "Skill, routine and memory",
       "sub": "Click each block.",

@@ -1,0 +1,385 @@
+WEBVTT
+
+00:00.000 --> 00:01.780
+O Grok Bot entra nas suas reuniões
+
+00:01.780 --> 00:03.580
+de vídeo e anota por você.
+
+00:03.580 --> 00:05.240
+Você sai de uma chamada de quarenta
+
+00:05.240 --> 00:06.860
+minutos, e o resumo,
+
+00:06.860 --> 00:08.420
+as decisões e as tarefas,
+
+00:08.420 --> 00:09.940
+cada uma com o seu responsável,
+
+00:09.940 --> 00:11.100
+já estão no chat.
+
+00:11.100 --> 00:12.260
+E uma hora antes,
+
+00:12.260 --> 00:14.140
+o mesmo bot preparou a reunião.
+
+00:14.140 --> 00:15.560
+Com um plano de reunião,
+
+00:15.560 --> 00:16.840
+ele faz isso toda vez,
+
+00:16.840 --> 00:19.080
+avisando quem está na chamada e sem
+
+00:19.080 --> 00:21.020
+enviar nada sem o seu sim.
+
+00:21.020 --> 00:22.960
+Vou te mostrar como.
+
+00:23.020 --> 00:24.940
+No fim, você vai saber pedir ao
+
+00:24.940 --> 00:26.320
+bot o preparo de uma reunião,
+
+00:26.320 --> 00:28.540
+levar ele para anotar avisando os participantes,
+
+00:28.540 --> 00:30.280
+e pedir o e-mail de seguimento em
+
+00:30.280 --> 00:30.780
+rascunho.
+
+00:30.780 --> 00:32.660
+Esta é a aula sete de onze
+
+00:32.660 --> 00:34.840
+do curso Grok Bot do zero,
+
+00:34.840 --> 00:35.780
+do INEMA.
+
+00:35.780 --> 00:36.980
+Funciona com Google Meet,
+
+00:36.980 --> 00:38.440
+Zoom e Microsoft Teams,
+
+00:38.440 --> 00:40.380
+nos planos do Grok Bot que incluem
+
+00:40.380 --> 00:41.200
+reuniões.
+
+00:41.200 --> 00:42.040
+Veja a Lia,
+
+00:42.040 --> 00:43.680
+dona de uma loja de roupas online.
+
+00:43.680 --> 00:45.540
+Amanhã ela conversa com a confecção que
+
+00:45.540 --> 00:47.040
+costura as peças dela.
+
+00:47.040 --> 00:48.840
+Na véspera, ela pede ao bot:
+
+00:48.840 --> 00:50.280
+para a conversa de amanhã,
+
+00:50.280 --> 00:51.640
+o que eu pedi da última vez,
+
+00:51.640 --> 00:52.760
+o que já chegou e o que
+
+00:52.760 --> 00:54.120
+falta, em tópicos.
+
+00:54.120 --> 00:55.780
+O bot junta a agenda,
+
+00:55.780 --> 00:57.800
+os últimos e-mails e a planilha de
+
+00:57.800 --> 01:00.420
+pedidos, e entrega o preparo numa página:
+
+01:00.420 --> 01:02.380
+quem vem, o que foi pedido e
+
+01:02.380 --> 01:03.700
+as peças atrasadas.
+
+01:03.700 --> 01:05.280
+Com dois minutos de preparo,
+
+01:05.280 --> 01:07.380
+ela entra na conversa sabendo de tudo.
+
+01:07.380 --> 01:08.420
+Para levar o bot,
+
+01:08.420 --> 01:09.820
+ela cola o link da reunião no
+
+01:09.820 --> 01:11.040
+chat e pede:
+
+01:11.040 --> 01:12.320
+entre e anote.
+
+01:12.320 --> 01:13.600
+Aparece um cartão com o que ele
+
+01:13.600 --> 01:15.040
+vai fazer, e ela aprova.
+
+01:15.040 --> 01:16.140
+Na hora da chamada,
+
+01:16.140 --> 01:18.040
+quem organiza a reunião precisa deixar ele
+
+01:18.040 --> 01:19.540
+entrar, como qualquer convidado.
+
+01:19.540 --> 01:20.940
+Ele entra com um nome que diz
+
+01:20.940 --> 01:21.560
+de quem ele é,
+
+01:21.560 --> 01:23.220
+e que está transcrevendo.
+
+01:23.220 --> 01:25.500
+Mesmo assim, a Lia abre a chamada
+
+01:25.500 --> 01:27.800
+dizendo: o meu assistente está anotando.
+
+01:27.800 --> 01:30.060
+Na aula, esse aviso não é opcional.
+
+01:30.060 --> 01:31.560
+É respeito com quem está do outro
+
+01:31.560 --> 01:31.980
+lado.
+
+01:31.980 --> 01:33.060
+Durante a conversa,
+
+01:33.060 --> 01:34.020
+ele só anota.
+
+01:34.020 --> 01:35.460
+Se a Lia chamar o bot pelo
+
+01:35.460 --> 01:37.100
+nome no chat da reunião,
+
+01:37.100 --> 01:38.820
+ele responde ali mesmo.
+
+01:38.820 --> 01:40.300
+E se alguém pedir uma coisa que
+
+01:40.300 --> 01:41.300
+ele não deve entregar,
+
+01:41.300 --> 01:42.300
+ele não entrega,
+
+01:42.300 --> 01:44.100
+e conta para a Lia quem pediu.
+
+01:44.100 --> 01:45.700
+Quando a chamada acaba,
+
+01:45.700 --> 01:47.340
+chegam no chat o resumo e as
+
+01:47.340 --> 01:49.280
+tarefas, e relatório longo vai para uma
+
+01:49.280 --> 01:49.820
+página.
+
+01:49.820 --> 01:51.160
+E como ele guarda tudo,
+
+01:51.160 --> 01:52.520
+dá para pedir o resumo de qualquer
+
+01:52.520 --> 01:53.540
+reunião passada.
+
+01:53.540 --> 01:55.340
+Antes de renovar o contrato,
+
+01:55.340 --> 01:55.960
+a Lia pergunta:
+
+01:55.960 --> 01:57.840
+o que prometemos a esta confecção no
+
+01:57.840 --> 01:59.640
+último mês, e o que ainda falta?
+
+01:59.640 --> 02:01.140
+Agora, o seguimento.
+
+02:01.140 --> 02:03.460
+Ela pede: escreva para a confecção o
+
+02:03.460 --> 02:04.740
+resumo do que combinamos hoje,
+
+02:04.740 --> 02:06.140
+com as entregas e as datas,
+
+02:06.140 --> 02:07.540
+e deixe em rascunho.
+
+02:07.540 --> 02:09.680
+Ela lê e envia quando quiser.
+
+02:09.680 --> 02:12.040
+Depois: ponha na agenda as datas que
+
+02:12.040 --> 02:13.120
+a confecção prometeu.
+
+02:13.120 --> 02:14.740
+Com a regra de perguntar antes,
+
+02:14.740 --> 02:15.540
+vem um cartão,
+
+02:15.540 --> 02:16.860
+e a data só entra com o
+
+02:16.860 --> 02:17.820
+sim dela.
+
+02:17.820 --> 02:19.480
+Tudo isso cabe num plano de reunião:
+
+02:19.480 --> 02:21.060
+um texto curto que diz ao bot
+
+02:21.060 --> 02:22.220
+o que fazer antes,
+
+02:22.220 --> 02:23.380
+durante e depois,
+
+02:23.380 --> 02:25.420
+e como avisar quem participa.
+
+02:25.420 --> 02:27.000
+Você cola no chat do bot e
+
+02:27.000 --> 02:28.820
+ajusta para a sua reunião.
+
+02:28.820 --> 02:30.880
+Na aula, um conferidor lê o seu
+
+02:30.880 --> 02:32.220
+plano e diz o que falta,
+
+02:32.220 --> 02:33.820
+até aparecer o OK.
+
+02:33.820 --> 02:34.920
+Três cuidados.
+
+02:34.920 --> 02:36.540
+Se ele entrar por uma rotina,
+
+02:36.540 --> 02:38.460
+ele anota, mas não responde no chat
+
+02:38.460 --> 02:39.100
+da reunião.
+
+02:39.100 --> 02:41.040
+Se ficar parado na sala de espera,
+
+02:41.040 --> 02:43.080
+quem organiza ainda não deixou ele entrar.
+
+02:43.080 --> 02:44.800
+E conversa muito sensível,
+
+02:44.800 --> 02:45.880
+pessoal ou jurídica,
+
+02:45.880 --> 02:46.880
+fica sem o bot,
+
+02:46.880 --> 02:49.380
+porque desligar a interatividade só cala o
+
+02:49.380 --> 02:51.260
+bot: ele continua anotando.
+
+02:51.260 --> 02:52.940
+Na prática, a sua vez:
+
+02:52.940 --> 02:54.800
+passe o seu plano no conferidor,
+
+02:54.800 --> 02:56.720
+peça o preparo da próxima reunião,
+
+02:56.720 --> 02:58.520
+leve o bot para anotar avisando todo
+
+02:58.520 --> 03:00.180
+mundo, e no fim peça o e-mail
+
+03:00.180 --> 03:01.000
+em rascunho.
+
+03:01.000 --> 03:02.760
+O plano de reunião é isso:
+
+03:02.760 --> 03:04.140
+o bot prepara antes,
+
+03:04.140 --> 03:05.600
+anota durante e entrega depois,
+
+03:05.600 --> 03:07.240
+e nada sai sem o seu sim.
+
+03:07.240 --> 03:08.360
+A aula completa,
+
+03:08.360 --> 03:09.300
+com prática e kit,
+
+03:09.300 --> 03:10.780
+é grátis no inema ponto club,
+
+03:10.780 --> 03:11.680
+direto na internet.
+
+03:11.680 --> 03:14.080
+E você: levaria um bot para anotar
+
+03:14.080 --> 03:14.880
+as suas reuniões?

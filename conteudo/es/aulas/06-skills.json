@@ -140,6 +140,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula06"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "Skill, rutina y memoria",
       "sub": "Haz clic en cada bloque.",

@@ -148,6 +148,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula09"
+    },
+    {
       "tipo": "codigo",
       "titulo": "El mensaje de arranque del grupo",
       "sub": "Cambia los nombres por los de tus bots (con @) y el resultado por el tuyo.",

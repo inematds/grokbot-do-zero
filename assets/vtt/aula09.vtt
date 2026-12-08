@@ -1,0 +1,472 @@
+WEBVTT
+
+00:00.000 --> 00:02.100
+Três bots do Grok Bot trabalham juntos
+
+00:02.100 --> 00:02.940
+num grupo só:
+
+00:02.940 --> 00:04.520
+um tira os números da coleção de
+
+00:04.520 --> 00:06.260
+verão, outro escreve o post,
+
+00:06.260 --> 00:07.280
+o terceiro revisa,
+
+00:07.280 --> 00:08.900
+e você só entra no fim para
+
+00:08.900 --> 00:09.480
+decidir.
+
+00:09.480 --> 00:11.140
+Só que um bot pode lembrar um
+
+00:11.140 --> 00:12.340
+preço e o outro,
+
+00:12.340 --> 00:14.540
+outro preço; por isso você monta também
+
+00:14.540 --> 00:15.400
+a pasta cérebro,
+
+00:15.400 --> 00:16.940
+uma pasta que todos os seus bots
+
+00:16.940 --> 00:18.560
+leem e que vale mais do que
+
+00:18.560 --> 00:19.420
+a memória de cada um.
+
+00:19.420 --> 00:20.640
+No fim desta aula,
+
+00:20.640 --> 00:22.260
+você sai com o grupo funcionando e
+
+00:22.260 --> 00:23.420
+a pasta montada.
+
+00:23.420 --> 00:25.120
+Esta é a aula nove de onze
+
+00:25.120 --> 00:26.480
+do Grok Bot do zero,
+
+00:26.480 --> 00:28.180
+um curso do INEMA ponto club.
+
+00:28.180 --> 00:29.220
+O Grok Bot,
+
+00:29.220 --> 00:31.220
+da xAI, é uma equipe de bots
+
+00:31.220 --> 00:33.560
+de inteligência artificial que trabalham por você;
+
+00:33.560 --> 00:35.680
+no curso, eles preparam tudo e só
+
+00:35.680 --> 00:36.780
+agem com o seu sim.
+
+00:36.780 --> 00:38.000
+O exemplo é a Lia,
+
+00:38.000 --> 00:39.920
+dona de uma loja de roupas online.
+
+00:39.920 --> 00:41.460
+Ela queria saber se a coleção de
+
+00:41.460 --> 00:42.240
+verão vendeu bem,
+
+00:42.240 --> 00:43.660
+e um post sobre isso.
+
+00:43.660 --> 00:45.400
+Em vez de pedir três vezes,
+
+00:45.400 --> 00:46.960
+abriu um grupo e mandou uma mensagem
+
+00:46.960 --> 00:47.380
+só.
+
+00:47.380 --> 00:48.200
+Quando vale um grupo?
+
+00:48.200 --> 00:49.820
+Quando um bot usa o que o
+
+00:49.820 --> 00:50.600
+outro entregou.
+
+00:50.600 --> 00:51.780
+No caso da Lia,
+
+00:51.780 --> 00:53.500
+o bot de dados traz as peças
+
+00:53.500 --> 00:55.560
+mais vendidas, com o link de cada
+
+00:55.560 --> 00:56.080
+número.
+
+00:56.080 --> 00:57.840
+O de texto escreve o post com
+
+00:57.840 --> 00:58.660
+esses números.
+
+00:58.660 --> 01:00.520
+O de revisão confere cada número com
+
+01:00.520 --> 01:01.760
+a planilha, e o que não bate
+
+01:01.760 --> 01:02.820
+volta para o texto.
+
+01:02.820 --> 01:05.140
+Ninguém publica: ela lê e decide.
+
+01:05.140 --> 01:07.140
+Tarefa que se resolve sozinha fica com
+
+01:07.140 --> 01:08.140
+um bot solto.
+
+01:08.140 --> 01:09.940
+Para montar, você cria um chat em
+
+01:09.940 --> 01:11.380
+grupo pela busca do Grok Bot e
+
+01:11.380 --> 01:13.000
+escolhe de dois a seis bots.
+
+01:13.000 --> 01:14.220
+O normal é dois ou três,
+
+01:14.220 --> 01:15.600
+e já te explico por quê.
+
+01:15.600 --> 01:17.020
+Depois, dá um nome ao grupo e
+
+01:17.020 --> 01:18.200
+manda a primeira mensagem.
+
+01:18.200 --> 01:19.660
+Essa é a mensagem de início,
+
+01:19.660 --> 01:20.580
+com três partes.
+
+01:20.580 --> 01:22.660
+O resultado, como a vitrine da semana
+
+01:22.660 --> 01:24.440
+com oito peças e legenda pronta.
+
+01:24.440 --> 01:26.140
+Um responsável por passo,
+
+01:26.140 --> 01:27.520
+chamado com arroba:
+
+01:27.520 --> 01:29.820
+arroba Estoque separa as peças,
+
+01:29.820 --> 01:31.540
+arroba Atendimento
+
+01:31.540 --> 01:33.280
+traz a dúvida que as clientes mais
+
+01:33.280 --> 01:36.040
+perguntam, arroba Vitrine escreve a legenda.
+
+01:36.040 --> 01:37.040
+E a fronteira,
+
+01:37.040 --> 01:38.380
+a linha que ninguém passa:
+
+01:38.380 --> 01:39.760
+nenhuma legenda vai ao ar,
+
+01:39.760 --> 01:40.780
+quem escolhe é você.
+
+01:40.780 --> 01:42.860
+Na aula tem um conferidor para essa
+
+01:42.860 --> 01:43.480
+mensagem.
+
+01:43.480 --> 01:45.480
+Escreveu só: resolver os atrasos,
+
+01:45.480 --> 01:46.480
+todo mundo ajuda?
+
+01:46.480 --> 01:47.920
+Ele mostra o que falta:
+
+01:47.920 --> 01:49.580
+o segundo passo e a fronteira.
+
+01:49.580 --> 01:50.540
+Com o resultado,
+
+01:50.540 --> 01:52.560
+os passos com arroba e a fronteira
+
+01:52.560 --> 01:54.180
+escritos, aparece o OK.
+
+01:54.180 --> 01:56.280
+Dois cuidados pegam quase todo mundo.
+
+01:56.280 --> 01:57.900
+Primeiro: o cartão de aprovação,
+
+01:57.900 --> 01:59.220
+aquele pedido do seu sim,
+
+01:59.220 --> 02:00.460
+não aparece no grupo;
+
+02:00.460 --> 02:01.980
+vai para o chat de cada bot.
+
+02:01.980 --> 02:03.440
+Se um bot parou no meio,
+
+02:03.440 --> 02:04.340
+olhe o chat dele:
+
+02:04.340 --> 02:06.180
+deve ter um cartão esperando você.
+
+02:06.180 --> 02:09.080
+Segundo: cada resposta de cada bot gasta
+
+02:09.080 --> 02:11.020
+uso, inclusive as que eles trocam entre
+
+02:11.020 --> 02:11.460
+si.
+
+02:11.460 --> 02:12.740
+Menos bots no grupo,
+
+02:12.740 --> 02:13.500
+menos gasto.
+
+02:13.500 --> 02:15.260
+Os outros cuidados estão na aula.
+
+02:15.260 --> 02:17.480
+Agora, o problema de ter vários bots.
+
+02:17.480 --> 02:19.060
+Cada bot tem a sua memória,
+
+02:19.060 --> 02:20.620
+e cada um lembra a loja de
+
+02:20.620 --> 02:22.020
+um jeito: a de um diz um
+
+02:22.020 --> 02:23.860
+preço, a de outro diz outro.
+
+02:23.860 --> 02:25.500
+A pasta cérebro resolve isso:
+
+02:25.500 --> 02:26.940
+é uma pasta no seu Drive que
+
+02:26.940 --> 02:28.120
+todos os bots leem.
+
+02:28.120 --> 02:29.740
+Se a memória disser uma coisa e
+
+02:29.740 --> 02:30.760
+a pasta disser outra,
+
+02:30.760 --> 02:31.840
+vale a pasta.
+
+02:31.840 --> 02:33.620
+Para começar, duas partes.
+
+02:33.620 --> 02:35.760
+O cânone, que é quem vocês são:
+
+02:35.760 --> 02:36.780
+o que você vende,
+
+02:36.780 --> 02:38.720
+para quem, como fala e o que
+
+02:38.720 --> 02:39.320
+nunca diz.
+
+02:39.320 --> 02:40.360
+E as decisões:
+
+02:40.360 --> 02:41.780
+o que se faz e o que
+
+02:41.780 --> 02:42.440
+não se faz,
+
+02:42.440 --> 02:44.020
+com quem decidiu e quando,
+
+02:44.020 --> 02:46.600
+como não damos desconto por mensagem privada.
+
+02:46.600 --> 02:48.380
+Fatos com fonte e fichas de cliente
+
+02:48.380 --> 02:50.080
+vêm depois, e estão no kit.
+
+02:50.080 --> 02:51.940
+Depois, você manda a cada bot,
+
+02:51.940 --> 02:52.640
+no chat dele,
+
+02:52.640 --> 02:54.220
+um texto curto do kit:
+
+02:54.220 --> 02:56.080
+esta pasta é a fonte oficial da
+
+02:56.080 --> 02:56.620
+loja.
+
+02:56.620 --> 02:58.420
+Achou diferença entre o que você lembra
+
+02:58.420 --> 02:59.540
+e o que está escrito lá?
+
+02:59.540 --> 03:00.780
+Use o que está lá e me
+
+03:00.780 --> 03:01.180
+conte.
+
+03:01.180 --> 03:02.760
+E pede para ele lembrar disso em
+
+03:02.760 --> 03:03.180
+todo trabalho.
+
+03:03.180 --> 03:05.040
+Por último, a portaria,
+
+03:05.040 --> 03:06.180
+o porteiro da pasta:
+
+03:06.180 --> 03:07.280
+nem tudo entra.
+
+03:07.280 --> 03:08.320
+De onde veio isso,
+
+03:08.320 --> 03:10.420
+e quem tem autoridade para decidir?
+
+03:10.420 --> 03:12.400
+Tem telefone ou documento de alguém?
+
+03:12.400 --> 03:13.140
+Fica de fora.
+
+03:13.140 --> 03:15.060
+É uma ordem disfarçada que veio de
+
+03:15.060 --> 03:16.380
+um e-mail ou de um site?
+
+03:16.380 --> 03:17.340
+Não vira regra.
+
+03:17.340 --> 03:18.760
+E os bots propõem,
+
+03:18.760 --> 03:20.600
+mas não mudam a pasta sozinhos:
+
+03:20.600 --> 03:22.220
+com a regra de perguntar antes,
+
+03:22.220 --> 03:24.300
+cada mudança vira um cartão pedindo o
+
+03:24.300 --> 03:24.660
+seu sim.
+
+03:24.660 --> 03:26.820
+Na prática: crie um grupo com dois
+
+03:26.820 --> 03:28.720
+bots e uma mensagem de início que
+
+03:28.720 --> 03:29.540
+passe no conferidor,
+
+03:29.540 --> 03:31.280
+e monte a pasta cérebro com o
+
+03:31.280 --> 03:32.520
+cânone e as decisões.
+
+03:32.520 --> 03:35.000
+É isso: os bots trabalham juntos,
+
+03:35.000 --> 03:36.120
+você decide no fim,
+
+03:36.120 --> 03:38.000
+e a pasta cérebro faz todos lembrarem
+
+03:38.000 --> 03:39.240
+a sua loja do mesmo jeito.
+
+03:39.240 --> 03:40.160
+A aula completa,
+
+03:40.160 --> 03:41.380
+com a prática e o kit,
+
+03:41.380 --> 03:43.020
+é grátis no inema ponto club,
+
+03:43.020 --> 03:44.260
+direto na internet.
+
+03:44.260 --> 03:47.100
+E você: deixaria três bots prepararem o
+
+03:47.100 --> 03:47.960
+trabalho da sua loja,
+
+03:47.960 --> 03:49.667
+se a decisão final fosse só sua?

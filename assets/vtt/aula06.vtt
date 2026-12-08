@@ -1,0 +1,424 @@
+WEBVTT
+
+00:00.000 --> 00:01.960
+O Grok Bot pode fazer um trabalho
+
+00:01.960 --> 00:02.760
+do seu jeito,
+
+00:02.760 --> 00:03.900
+igual toda vez.
+
+00:03.900 --> 00:04.780
+Hoje é assim:
+
+00:04.780 --> 00:05.880
+você corrige o bot,
+
+00:05.880 --> 00:08.140
+ele acerta, e na semana seguinte outro
+
+00:08.140 --> 00:10.160
+bot seu faz tudo diferente.
+
+00:10.160 --> 00:12.040
+A memória não resolve isso.
+
+00:12.040 --> 00:14.120
+Uma skill do Grok Bot resolve:
+
+00:14.120 --> 00:15.860
+é uma receita escrita do seu jeito
+
+00:15.860 --> 00:16.680
+de fazer um trabalho,
+
+00:16.680 --> 00:19.040
+que qualquer bot seu segue igual.
+
+00:19.040 --> 00:21.260
+Vou te mostrar como guardar a sua.
+
+00:21.260 --> 00:23.320
+No app, ela aparece com o nome
+
+00:23.320 --> 00:24.360
+de habilidade.
+
+00:24.360 --> 00:26.200
+No fim, você vai saber guardar um
+
+00:26.200 --> 00:28.140
+trabalho que já sai certo como skill,
+
+00:28.140 --> 00:29.920
+e fazer uma rotina usar essa skill
+
+00:29.920 --> 00:30.660
+sozinha.
+
+00:30.660 --> 00:32.040
+Esta é a aula seis de onze
+
+00:32.040 --> 00:33.640
+do curso Grok Bot do zero,
+
+00:33.640 --> 00:34.640
+do INEMA.
+
+00:34.640 --> 00:36.340
+Primeiro, três coisas parecidas.
+
+00:36.340 --> 00:37.620
+A skill é o como:
+
+00:37.620 --> 00:39.380
+o passo a passo que você revisou.
+
+00:39.380 --> 00:40.520
+A rotina, da aula cinco,
+
+00:40.520 --> 00:41.520
+é o quando:
+
+00:41.520 --> 00:43.240
+o horário ou o e-mail que dispara
+
+00:43.240 --> 00:43.740
+o trabalho.
+
+00:43.740 --> 00:45.420
+E a memória são dados soltos que
+
+00:45.420 --> 00:47.020
+cada bot guarda por conta própria.
+
+00:47.020 --> 00:49.160
+Cada bot tem a própria memória:
+
+00:49.160 --> 00:50.560
+o que você ensinou a um,
+
+00:50.560 --> 00:51.560
+o outro não sabe.
+
+00:51.560 --> 00:54.000
+Por isso o segundo bot faz diferente.
+
+00:54.000 --> 00:56.220
+Já as skills ficam numa biblioteca só,
+
+00:56.220 --> 00:57.540
+de todos os seus bots.
+
+00:57.540 --> 00:59.920
+A condição: a skill precisa estar ativada
+
+00:59.920 --> 01:00.680
+para aquele bot,
+
+01:00.680 --> 01:02.000
+e ele precisa ter os apps que
+
+01:02.000 --> 01:02.820
+ela usa.
+
+01:02.820 --> 01:04.080
+Bot que diz que não acha a
+
+01:04.080 --> 01:05.320
+sua skill, quase sempre,
+
+01:05.320 --> 01:06.220
+é isso.
+
+01:06.220 --> 01:07.060
+Veja a Lia,
+
+01:07.060 --> 01:09.180
+dona de uma loja de roupas online.
+
+01:09.180 --> 01:11.360
+Toda manhã, ela responde pedidos de troca.
+
+01:11.360 --> 01:12.400
+Na primeira semana,
+
+01:12.400 --> 01:13.660
+fez isso junto com o bot,
+
+01:13.660 --> 01:16.000
+no chat, e corrigiu duas coisas:
+
+01:16.000 --> 01:17.600
+olhar o estoque antes de prometer,
+
+01:17.600 --> 01:19.240
+e contar o prazo a partir da
+
+01:19.240 --> 01:20.480
+data de entrega.
+
+01:20.480 --> 01:22.160
+Repare: ela não escreveu a skill do
+
+01:22.160 --> 01:22.680
+zero.
+
+01:22.680 --> 01:23.740
+Fez até sair certo,
+
+01:23.740 --> 01:25.040
+e só então pediu:
+
+01:25.040 --> 01:26.420
+transforme o que fizemos hoje numa skill
+
+01:26.420 --> 01:28.340
+chamada responder pedido de troca;
+
+01:28.340 --> 01:29.820
+diga de onde lê cada dado,
+
+01:29.820 --> 01:31.820
+como confere e quando me pergunta.
+
+01:31.820 --> 01:33.800
+O bot mostra a skill escrita,
+
+01:33.800 --> 01:35.720
+e ela lê inteira antes de aceitar,
+
+01:35.720 --> 01:37.480
+porque aquilo vai rodar dezenas de vezes.
+
+01:37.480 --> 01:39.560
+Uma skill boa tem seis partes.
+
+01:39.560 --> 01:41.120
+A da Lia diz quando usar:
+
+01:41.120 --> 01:42.540
+chegou um pedido de troca.
+
+01:42.540 --> 01:43.500
+Do que precisa:
+
+01:43.500 --> 01:44.600
+o e-mail do cliente,
+
+01:44.600 --> 01:46.200
+a planilha de estoque e a política
+
+01:46.200 --> 01:46.840
+de trocas.
+
+01:46.840 --> 01:47.760
+E os passos,
+
+01:47.760 --> 01:49.880
+do pedido até a resposta no tom
+
+01:49.880 --> 01:50.500
+da loja.
+
+01:50.500 --> 01:52.020
+As outras três são as que mais
+
+01:52.020 --> 01:52.520
+faltam.
+
+01:52.520 --> 01:54.760
+Como conferir: o número do pedido e
+
+01:54.760 --> 01:56.100
+o tamanho batem com a planilha.
+
+01:56.100 --> 01:57.000
+O que entregar:
+
+01:57.000 --> 01:58.620
+um rascunho de e-mail por pedido.
+
+01:58.620 --> 02:00.040
+E o que pede permissão:
+
+02:00.040 --> 02:01.100
+enviar qualquer resposta,
+
+02:01.100 --> 02:02.760
+e nunca prometer reembolso.
+
+02:02.760 --> 02:04.140
+Sem o passo de conferir,
+
+02:04.140 --> 02:06.020
+o bot entrega erro bem apresentado.
+
+02:06.020 --> 02:08.620
+Na aula, um conferidor lê a sua
+
+02:08.620 --> 02:09.940
+skill e diz o que falta.
+
+02:09.940 --> 02:11.940
+Agora a rotina usa a skill:
+
+02:11.940 --> 02:13.020
+todo dia às nove,
+
+02:13.020 --> 02:15.060
+use a skill responder pedido de troca
+
+02:15.060 --> 02:16.420
+com os e-mails que chegaram.
+
+02:16.420 --> 02:17.420
+Mudou o jeito?
+
+02:17.420 --> 02:18.440
+Você muda a skill,
+
+02:18.440 --> 02:19.780
+e a rotina fica igual.
+
+02:19.780 --> 02:20.860
+E se sair errado,
+
+02:20.860 --> 02:22.280
+não corrija só a resposta de hoje,
+
+02:22.280 --> 02:23.620
+que o erro volta amanhã.
+
+02:23.620 --> 02:25.500
+Peça: atualize a skill.
+
+02:25.500 --> 02:26.240
+Daí em diante,
+
+02:26.240 --> 02:28.040
+todos os bots fazem do jeito novo.
+
+02:28.040 --> 02:29.600
+Tem tarefa difícil de explicar,
+
+02:29.600 --> 02:30.980
+como entrar num site e baixar um
+
+02:30.980 --> 02:31.500
+arquivo?
+
+02:31.500 --> 02:32.620
+Dá para ensinar fazendo:
+
+02:32.620 --> 02:34.520
+você faz uma vez no computador do
+
+02:34.520 --> 02:36.220
+bot, e ele grava a tela por
+
+02:36.220 --> 02:37.140
+até dez minutos,
+
+02:37.140 --> 02:38.280
+sem microfone.
+
+02:38.280 --> 02:40.220
+Sai um rascunho de skill:
+
+02:40.220 --> 02:41.620
+acrescente o que fazer se o site
+
+02:41.620 --> 02:43.180
+demorar, e teste.
+
+02:43.180 --> 02:44.880
+Não digite senha à vista.
+
+02:44.880 --> 02:46.480
+Se a opção ainda não aparecer para
+
+02:46.480 --> 02:48.740
+você, faça no chat e peça a
+
+02:48.740 --> 02:49.340
+skill.
+
+02:49.340 --> 02:51.140
+Dos quatro erros mais comuns,
+
+02:51.140 --> 02:52.180
+você já viu dois:
+
+02:52.180 --> 02:54.340
+não conferir e não dizer onde pede
+
+02:54.340 --> 02:55.040
+o seu sim.
+
+02:55.040 --> 02:57.920
+Os outros: uma skill fazendo várias tarefas,
+
+02:57.920 --> 03:00.000
+que quando falha você não sabe onde;
+
+03:00.000 --> 03:02.620
+e preço ou estoque escritos dentro dela.
+
+03:02.620 --> 03:04.540
+O que muda fica num documento,
+
+03:04.540 --> 03:06.300
+e a skill só diz onde ler.
+
+03:06.300 --> 03:07.940
+Na prática, a sua vez:
+
+03:07.940 --> 03:09.420
+faça uma tarefa sua com o bot
+
+03:09.420 --> 03:10.480
+até sair certo,
+
+03:10.480 --> 03:11.360
+guarde como skill,
+
+03:11.360 --> 03:13.480
+passe no conferidor até ele dizer OK,
+
+03:13.480 --> 03:15.320
+e peça uma rotina que chame a
+
+03:15.320 --> 03:16.160
+skill pelo nome.
+
+03:16.160 --> 03:18.020
+A skill do Grok Bot é isso:
+
+03:18.020 --> 03:19.360
+você ensina uma vez,
+
+03:19.360 --> 03:20.120
+do seu jeito,
+
+03:20.120 --> 03:22.040
+e qualquer bot seu repete igual.
+
+03:22.040 --> 03:23.040
+A aula completa,
+
+03:23.040 --> 03:24.040
+com prática e kit,
+
+03:24.040 --> 03:25.880
+é grátis no inema ponto club,
+
+03:25.880 --> 03:27.320
+direto na internet.
+
+03:27.320 --> 03:29.880
+E você: qual trabalho ensinaria primeiro ao
+
+03:29.880 --> 03:30.600
+seu bot?

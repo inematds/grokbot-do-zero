@@ -155,6 +155,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula07"
+    },
+    {
       "tipo": "codigo",
       "titulo": "Before, during and after",
       "sub": "Copy it into the bot's chat and adjust it to your meeting. The after line also works for the manual (lesson 3): every summary comes out in the same order.",

@@ -154,6 +154,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "A aula em vídeo",
+      "sub": "Resumo de uns 3 minutos.",
+      "chave": "aula02"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "A tela que você vai ver em todas as aulas",
       "sub": "Clique em cada bloco.",

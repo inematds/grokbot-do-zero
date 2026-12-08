@@ -140,6 +140,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "A aula em vídeo",
+      "sub": "Resumo de uns 3 minutos.",
+      "chave": "aula06"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "Skill, rotina e memória",
       "sub": "Clique em cada bloco.",

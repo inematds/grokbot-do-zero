@@ -1,0 +1,370 @@
+WEBVTT
+
+00:00.000 --> 00:02.180
+Peça certo, e o Grok Bot,
+
+00:02.180 --> 00:04.640
+o bot de inteligência artificial que faz
+
+00:04.640 --> 00:06.500
+o trabalho dentro dos seus aplicativos,
+
+00:06.500 --> 00:08.640
+economiza horas para você.
+
+00:08.640 --> 00:11.020
+Peça mal, e você perde tempo corrigindo.
+
+00:11.020 --> 00:12.660
+A diferença está no pedido em quatro
+
+00:12.660 --> 00:15.340
+partes, que todo pedido precisa ter.
+
+00:15.340 --> 00:17.440
+Nesta aula, você instala o Grok Bot
+
+00:17.440 --> 00:19.133
+e faz o seu primeiro pedido certo
+
+00:19.133 --> 00:20.520
+para o bot principal.
+
+00:20.520 --> 00:21.940
+Esta é a aula dois do curso
+
+00:21.940 --> 00:23.300
+grátis Grok Bot do zero,
+
+00:23.300 --> 00:24.300
+do inema ponto club.
+
+00:24.300 --> 00:25.680
+No fim, você sai com o seu
+
+00:25.680 --> 00:27.180
+primeiro pedido escrito do jeito certo,
+
+00:27.180 --> 00:28.200
+e sabe por que ele funciona.
+
+00:28.200 --> 00:29.780
+Primeiro, instalar.
+
+00:29.780 --> 00:31.460
+Tem aplicativo para computador,
+
+00:31.460 --> 00:33.520
+no Mac, no Windows e no Linux,
+
+00:33.520 --> 00:34.600
+e para celular,
+
+00:34.600 --> 00:36.200
+no iPhone e no Android.
+
+00:36.200 --> 00:39.080
+No computador, entre em grok ponto com,
+
+00:39.080 --> 00:40.140
+o site oficial,
+
+00:40.140 --> 00:41.840
+e siga o link de download de
+
+00:41.840 --> 00:42.320
+lá.
+
+00:42.320 --> 00:44.780
+No celular, use a App Store ou
+
+00:44.780 --> 00:45.720
+o Google Play.
+
+00:45.720 --> 00:47.400
+Não baixe de outros sites.
+
+00:47.400 --> 00:48.480
+Na hora de entrar,
+
+00:48.480 --> 00:50.180
+o login termina no navegador,
+
+00:50.180 --> 00:51.140
+com a sua conta.
+
+00:51.140 --> 00:53.280
+E aí o aplicativo cria sozinho o
+
+00:53.280 --> 00:54.060
+seu primeiro bot:
+
+00:54.060 --> 00:56.140
+o principal, com uma estrela na barra
+
+00:56.140 --> 00:56.820
+lateral.
+
+00:56.820 --> 00:58.500
+Ele é o seu ponto de contato.
+
+00:58.500 --> 00:59.360
+Recebe o pedido,
+
+00:59.360 --> 01:01.160
+faz ou passa para outro bot.
+
+01:01.160 --> 01:02.680
+A tela tem três partes.
+
+01:02.680 --> 01:04.320
+À esquerda, a barra lateral:
+
+01:04.320 --> 01:05.720
+o botão de mais cria um bot,
+
+01:05.720 --> 01:07.260
+e a lupa busca tudo.
+
+01:07.260 --> 01:08.620
+No centro, o chat:
+
+01:08.620 --> 01:09.680
+você escreve embaixo,
+
+01:09.680 --> 01:11.220
+como num aplicativo de mensagens,
+
+01:11.220 --> 01:13.080
+anexa arquivos ou dita pelo microfone.
+
+01:13.080 --> 01:14.640
+E clicando no nome do bot,
+
+01:14.640 --> 01:15.440
+abre o painel,
+
+01:15.440 --> 01:16.400
+com as rotinas,
+
+01:16.400 --> 01:18.280
+o computador dele e tudo o que
+
+01:18.280 --> 01:19.020
+ele já criou.
+
+01:19.020 --> 01:20.360
+Agora, o pedido.
+
+01:20.360 --> 01:21.680
+Quando você escreve só:
+
+01:21.680 --> 01:23.260
+me faz um resumo dos e-mails,
+
+01:23.260 --> 01:24.420
+o bot fica adivinhando.
+
+01:24.420 --> 01:26.060
+Ele não sabe o que você quer
+
+01:26.060 --> 01:27.440
+de volta, nem onde procurar,
+
+01:27.440 --> 01:28.660
+nem o que ele não pode fazer.
+
+01:28.660 --> 01:29.880
+Aí o resultado vem torto,
+
+01:29.880 --> 01:31.360
+e você perde tempo corrigindo.
+
+01:31.360 --> 01:33.300
+O pedido em quatro partes resolve isso.
+
+01:33.300 --> 01:35.160
+É como explicar para um colega novo.
+
+01:35.160 --> 01:37.120
+Primeiro, o que você quer de volta.
+
+01:37.120 --> 01:38.760
+Segundo, de onde ele tira.
+
+01:38.760 --> 01:40.100
+Terceiro, os limites:
+
+01:40.100 --> 01:41.220
+o que ele não faz.
+
+01:41.220 --> 01:43.180
+E quarto, quando ele tem de perguntar
+
+01:43.180 --> 01:43.640
+antes.
+
+01:43.640 --> 01:44.560
+Veja com a Lia,
+
+01:44.560 --> 01:45.580
+o exemplo do curso,
+
+01:45.580 --> 01:47.020
+dona de uma loja de roupas online,
+
+01:47.020 --> 01:48.120
+que é fictícia.
+
+01:48.120 --> 01:50.040
+Quero: uma tabela com os pedidos de
+
+01:50.040 --> 01:51.960
+troca e devolução que chegaram desde sexta,
+
+01:51.960 --> 01:53.180
+com cliente, peça,
+
+01:53.180 --> 01:54.420
+tamanho e motivo.
+
+01:54.420 --> 01:56.060
+De onde: o meu e-mail e a
+
+01:56.060 --> 01:57.620
+planilha de pedidos do site.
+
+01:57.620 --> 01:59.680
+Limite: não responda nenhum cliente e não
+
+01:59.680 --> 02:00.720
+mexa na planilha.
+
+02:00.720 --> 02:02.480
+Pergunte antes de abrir qualquer link que
+
+02:02.480 --> 02:03.900
+um cliente tenha mandado.
+
+02:03.900 --> 02:05.260
+Repare que o limite diz o que
+
+02:05.260 --> 02:06.180
+ele não faz.
+
+02:06.180 --> 02:07.860
+É assim que o bot prepara tudo
+
+02:07.860 --> 02:09.640
+e só age com o sim da
+
+02:09.640 --> 02:10.060
+Lia.
+
+02:10.060 --> 02:11.600
+Ela cola o pedido no chat do
+
+02:11.600 --> 02:13.500
+principal e volta a embalar pedidos.
+
+02:13.500 --> 02:14.880
+O chat mostra o que ele está
+
+02:14.880 --> 02:17.340
+olhando, e ele avisa quando termina.
+
+02:17.340 --> 02:19.940
+Um detalhe: esse pedido só funciona depois
+
+02:19.940 --> 02:21.780
+de ligar o e-mail e a agenda,
+
+02:21.780 --> 02:23.440
+que é a aula quatro.
+
+02:23.440 --> 02:26.000
+Antes disso, o bot pede para conectar.
+
+02:26.000 --> 02:27.840
+Não gostou do resultado?
+
+02:27.840 --> 02:29.640
+Diga como diria a uma pessoa:
+
+02:29.640 --> 02:31.540
+mais curto, com a hora antes.
+
+02:31.540 --> 02:33.180
+E se você quer sempre assim,
+
+02:33.180 --> 02:35.500
+peça: lembre que meus resumos são assim.
+
+02:35.500 --> 02:36.740
+Ele guarda na memória,
+
+02:36.740 --> 02:38.680
+e no dia seguinte o mesmo pedido
+
+02:38.680 --> 02:39.880
+já volta no formato novo,
+
+02:39.880 --> 02:41.060
+sem você repetir.
+
+02:41.060 --> 02:42.300
+Na aula completa,
+
+02:42.300 --> 02:43.260
+tem o conferidor:
+
+02:43.260 --> 02:45.040
+você cola o seu pedido e ele
+
+02:45.040 --> 02:46.820
+diz se as quatro partes estão lá.
+
+02:46.820 --> 02:48.420
+O curso é independente,
+
+02:48.420 --> 02:49.980
+não é oficial do Grok Bot nem
+
+02:49.980 --> 02:51.900
+da xAI, e as telas são de
+
+02:51.900 --> 02:53.391
+dezembro de dois mil e vinte e
+
+02:53.391 --> 02:53.560
+seis.
+
+02:53.560 --> 02:55.880
+Então: instale, ache o principal com a
+
+02:55.880 --> 02:57.500
+estrela e faça o seu pedido em
+
+02:57.500 --> 02:58.460
+quatro partes.
+
+02:58.460 --> 02:59.500
+A aula completa,
+
+02:59.500 --> 03:00.460
+com prática e kit,
+
+03:00.460 --> 03:02.000
+está grátis no inema ponto club,
+
+03:02.000 --> 03:03.160
+direto na internet.
+
+03:03.160 --> 03:05.300
+E você: deixaria um bot ler o
+
+03:05.300 --> 03:06.940
+seu e-mail, se ele só agisse com
+
+03:06.940 --> 03:07.733
+o seu sim?

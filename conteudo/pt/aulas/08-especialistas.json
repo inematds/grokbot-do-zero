@@ -156,6 +156,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "A aula em vídeo",
+      "sub": "Resumo de uns 3 minutos.",
+      "chave": "aula08"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "Especialistas que cabem num negócio pequeno",
       "sub": "Clique em cada bloco. Comece pelo que tira a tarefa que você mais odeia e mais se repete.",

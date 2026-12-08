@@ -1,0 +1,409 @@
+WEBVTT
+
+00:00.000 --> 00:02.080
+O Grok Bot pode trabalhar sem você
+
+00:02.080 --> 00:03.020
+pedir.
+
+00:03.020 --> 00:04.260
+Segunda, sete e meia:
+
+00:04.260 --> 00:05.900
+a lista dos pedidos a postar já
+
+00:05.900 --> 00:06.660
+está no seu celular,
+
+00:06.660 --> 00:08.100
+e ninguém pediu nada hoje.
+
+00:08.100 --> 00:09.480
+Você pediu uma vez,
+
+00:09.480 --> 00:10.760
+na semana passada.
+
+00:10.760 --> 00:12.280
+Isso é uma rotina do Grok Bot.
+
+00:12.280 --> 00:13.820
+Esta é a aula cinco de onze
+
+00:13.820 --> 00:15.360
+do curso Grok Bot do zero,
+
+00:15.360 --> 00:16.480
+do inema ponto club.
+
+00:16.480 --> 00:18.720
+Nela, você transforma um pedido que já
+
+00:18.720 --> 00:20.100
+funciona em rotina por horário,
+
+00:20.100 --> 00:22.230
+monta outra que começa quando chega um
+
+00:22.230 --> 00:24.020
+e-mail, e evita que elas gastem o
+
+00:24.020 --> 00:25.120
+uso da sua semana.
+
+00:25.120 --> 00:27.340
+A rotina é quem dispara o trabalho.
+
+00:27.340 --> 00:29.680
+Ela acorda o bot principal no horário
+
+00:29.680 --> 00:31.580
+marcado, ou quando chega um e-mail,
+
+00:31.580 --> 00:33.120
+e ele faz tudo na nuvem,
+
+00:33.120 --> 00:34.920
+mesmo com o seu computador fechado.
+
+00:34.920 --> 00:36.620
+Você só recebe o resultado.
+
+00:36.620 --> 00:38.620
+Mas tem uma ordem que evita erro
+
+00:38.620 --> 00:39.460
+repetido.
+
+00:39.460 --> 00:40.420
+Primeiro, no chat:
+
+00:40.420 --> 00:42.920
+você pede, corrige e pede de novo,
+
+00:42.920 --> 00:44.980
+até o resultado sair exatamente como você
+
+00:44.980 --> 00:45.440
+quer.
+
+00:45.440 --> 00:47.540
+Depois, o jeito bom vira skill,
+
+00:47.540 --> 00:48.700
+que é a aula seis.
+
+00:48.700 --> 00:50.480
+E só no fim você programa.
+
+00:50.480 --> 00:52.220
+Porque um pedido que ainda erra,
+
+00:52.220 --> 00:55.420
+programado, erra no mesmo horário toda semana.
+
+00:55.420 --> 00:56.160
+Veja a Lia,
+
+00:56.160 --> 00:57.760
+dona de uma loja de roupas online,
+
+00:57.760 --> 00:59.160
+o exemplo do curso.
+
+00:59.160 --> 01:00.980
+Toda manhã ela pedia ao bot a
+
+01:00.980 --> 01:02.520
+lista dos pedidos pagos que ainda não
+
+01:02.520 --> 01:03.360
+foram postados.
+
+01:03.360 --> 01:05.240
+Ajustou no chat até a lista sair
+
+01:05.240 --> 01:05.740
+certa.
+
+01:05.740 --> 01:07.700
+Agora, ela escreve a rotina.
+
+01:07.700 --> 01:09.560
+Uma rotina tem seis partes,
+
+01:09.560 --> 01:10.620
+uma por linha.
+
+01:10.620 --> 01:11.760
+Qual bot faz:
+
+01:11.760 --> 01:12.700
+o principal.
+
+01:12.700 --> 01:13.780
+Quando:
+
+01:13.780 --> 01:15.060
+segunda, quarta e sexta,
+
+01:15.060 --> 01:15.880
+às sete e meia,
+
+01:15.880 --> 01:16.940
+horário de Brasília.
+
+01:16.940 --> 01:17.940
+De onde tirar:
+
+01:17.940 --> 01:19.620
+a planilha de pedidos e os e-mails
+
+01:19.620 --> 01:20.480
+da transportadora.
+
+01:20.480 --> 01:21.560
+E o que entregar:
+
+01:21.560 --> 01:23.900
+os pedidos pagos ainda não postados,
+
+01:23.900 --> 01:25.560
+do mais antigo para o mais novo,
+
+01:25.560 --> 01:27.540
+com cidade e forma de envio.
+
+01:27.540 --> 01:29.240
+Faltam duas, e são as que mais
+
+01:29.240 --> 01:30.080
+se esquecem.
+
+01:30.080 --> 01:31.780
+O que ele faz sem perguntar:
+
+01:31.780 --> 01:33.300
+só ler e listar.
+
+01:33.300 --> 01:34.400
+E se faltar dado:
+
+01:34.400 --> 01:35.700
+se a planilha não abrir,
+
+01:35.700 --> 01:37.520
+ele diz que não abriu e para.
+
+01:37.520 --> 01:39.300
+Nunca monta a lista de memória.
+
+01:39.300 --> 01:41.000
+O conferidor da aula aponta a linha
+
+01:41.000 --> 01:41.640
+que falta.
+
+01:41.640 --> 01:42.980
+Agora, uma pegadinha.
+
+01:42.980 --> 01:44.560
+Rotina nova não roda na hora em
+
+01:44.560 --> 01:45.240
+que é criada:
+
+01:45.240 --> 01:46.760
+ela espera o próximo horário.
+
+01:46.760 --> 01:48.320
+Criou às sete e quarenta uma rotina
+
+01:48.320 --> 01:49.100
+das sete e meia?
+
+01:49.100 --> 01:51.100
+Ela só roda no próximo dia marcado.
+
+01:51.100 --> 01:52.020
+Para ver já,
+
+01:52.020 --> 01:54.140
+use o botão de testar agora.
+
+01:54.140 --> 01:55.960
+Só que o teste faz trabalho de
+
+01:55.960 --> 01:57.240
+verdade e gasta uso.
+
+01:57.240 --> 01:59.860
+Então teste com dados seguros e confira:
+
+01:59.860 --> 02:01.340
+usou os dados de hoje,
+
+02:01.340 --> 02:03.580
+veio no formato pedido e parou onde
+
+02:03.580 --> 02:04.280
+devia?
+
+02:04.280 --> 02:06.680
+A segunda rotina começa com um e-mail.
+
+02:06.680 --> 02:07.700
+Você pede ao bot:
+
+02:07.700 --> 02:09.220
+consiga um endereço de e-mail.
+
+02:09.220 --> 02:10.340
+É um só por conta,
+
+02:10.340 --> 02:12.000
+então escolha o nome com calma.
+
+02:12.000 --> 02:13.980
+A Lia cadastrou esse endereço na plataforma
+
+02:13.980 --> 02:14.740
+da loja.
+
+02:14.740 --> 02:16.000
+Quando chega um pedido novo,
+
+02:16.000 --> 02:17.660
+o bot anota uma linha na planilha,
+
+02:17.660 --> 02:18.980
+com número, peças,
+
+02:18.980 --> 02:19.860
+cidade e valor,
+
+02:19.860 --> 02:20.967
+e avisa no chat.
+
+02:20.967 --> 02:21.960
+Para o cliente,
+
+02:21.960 --> 02:22.820
+ele nunca escreve.
+
+02:22.820 --> 02:23.760
+E um cuidado.
+
+02:23.760 --> 02:26.240
+Quem descobrir esse endereço pode escrever nele.
+
+02:26.240 --> 02:28.060
+Por isso, a rotina só aceita e-mail
+
+02:28.060 --> 02:29.120
+de quem você listou.
+
+02:29.120 --> 02:30.260
+No caso da Lia,
+
+02:30.260 --> 02:31.920
+só da plataforma da loja.
+
+02:31.920 --> 02:33.260
+Agora, o gasto.
+
+02:33.260 --> 02:34.920
+Cada vez que a rotina roda,
+
+02:34.920 --> 02:36.800
+ela gasta o uso da sua semana.
+
+02:36.800 --> 02:38.520
+Uma por dia gasta pouco.
+
+02:38.520 --> 02:40.120
+Uma de hora em hora pode gastar
+
+02:40.120 --> 02:41.320
+a semana inteira num dia.
+
+02:41.320 --> 02:42.280
+E tem limite:
+
+02:42.280 --> 02:44.040
+até cinquenta rotinas por bot,
+
+02:44.040 --> 02:46.220
+e pelo menos cinco minutos entre duas
+
+02:46.220 --> 02:47.000
+execuções.
+
+02:47.000 --> 02:48.980
+Se o uso estiver caindo rápido,
+
+02:48.980 --> 02:50.380
+antes de trocar de plano:
+
+02:50.380 --> 02:52.140
+pause o que não precisa,
+
+02:52.140 --> 02:54.620
+espace os horários e estreite os gatilhos.
+
+02:54.620 --> 02:56.200
+Na prática, a sua vez:
+
+02:56.200 --> 02:58.040
+pegue um pedido que já funciona,
+
+02:58.040 --> 02:59.660
+como a lista dos pedidos ou o
+
+02:59.660 --> 03:01.000
+seu resumo do dia,
+
+03:01.000 --> 03:03.200
+escreva as seis partes até o conferidor
+
+03:03.200 --> 03:05.840
+dizer OK, e teste com o botão
+
+03:05.840 --> 03:06.440
+de testar agora.
+
+03:06.440 --> 03:07.500
+Então,
+
+03:07.500 --> 03:09.400
+a rotina do Grok Bot é isto:
+
+03:09.400 --> 03:10.940
+chat até sair certo,
+
+03:10.940 --> 03:11.780
+as seis partes,
+
+03:11.780 --> 03:13.360
+e o teste antes de confiar.
+
+03:13.360 --> 03:14.520
+A aula completa,
+
+03:14.520 --> 03:15.460
+com prática e kit,
+
+03:15.460 --> 03:17.460
+é grátis no inema ponto club,
+
+03:17.460 --> 03:18.840
+direto na internet.
+
+03:18.840 --> 03:21.000
+E você: que lista gostaria de receber
+
+03:21.000 --> 03:22.200
+pronta toda segunda,
+
+03:22.200 --> 03:23.480
+às sete e meia?

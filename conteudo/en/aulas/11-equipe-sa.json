@@ -149,6 +149,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula11"
+    },
+    {
       "tipo": "codigo",
       "titulo": "The review as a routine, and the cleanup before sharing",
       "sub": "The first becomes a routine in the main bot's chat. You use the second before publishing a bot as a template.",

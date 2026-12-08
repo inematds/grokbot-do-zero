@@ -173,6 +173,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula04"
+    },
+    {
       "tipo": "passos",
       "titulo": "Connect and use",
       "sub": "Use the magnifying glass to find the part where you connect apps. The catalog has tabs by type, a search box, and a count of how many you've connected.",

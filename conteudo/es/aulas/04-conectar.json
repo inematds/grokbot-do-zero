@@ -173,6 +173,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula04"
+    },
+    {
       "tipo": "passos",
       "titulo": "Conectar y usar",
       "sub": "Con la lupa, llega a la parte de conectar apps. El catálogo tiene pestañas por tipo, búsqueda y cuántas ya conectaste.",

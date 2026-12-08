@@ -156,6 +156,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula08"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "Specialists that fit a small business",
       "sub": "Tap each block. Start with the one that takes over the task you hate most and repeat most.",

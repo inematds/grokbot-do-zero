@@ -154,6 +154,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula02"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "The screen you'll see in every lesson",
       "sub": "Click each block.",

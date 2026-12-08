@@ -172,6 +172,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula01"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "Las 3 señales de que vale la pena",
       "sub": "Toca cada bloque. Una buena tarea para un bot tiene los tres.",

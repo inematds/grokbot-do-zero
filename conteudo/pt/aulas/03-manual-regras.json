@@ -142,6 +142,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "A aula em vídeo",
+      "sub": "Resumo de uns 3 minutos.",
+      "chave": "aula03"
+    },
+    {
       "tipo": "passos",
       "titulo": "O manual: deixe o bot entrevistar você",
       "sub": "É mais rápido do que escrever. Uns 15 minutos para a primeira versão.",

@@ -155,6 +155,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula07"
+    },
+    {
       "tipo": "codigo",
       "titulo": "Antes, durante y después",
       "sub": "Cópialo en el chat del bot y ajusta la reunión. La línea de después también sirve para el manual (clase 3): todo resumen sale en el mismo orden.",

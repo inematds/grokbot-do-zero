@@ -149,6 +149,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula11"
+    },
+    {
       "tipo": "codigo",
       "titulo": "La revisión como rutina y la limpieza antes de compartir",
       "sub": "La primera se vuelve rutina en el chat del bot principal. La segunda la usas antes de publicar un bot como modelo.",

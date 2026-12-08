@@ -147,6 +147,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula10"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "La computadora en la nube y la tuya",
       "sub": "Haz clic en cada bloque.",

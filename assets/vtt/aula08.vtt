@@ -1,0 +1,424 @@
+WEBVTT
+
+00:00.000 --> 00:02.260
+Um Grok Bot que faz tudo acaba
+
+00:02.260 --> 00:04.180
+fazendo tudo mais ou menos.
+
+00:04.180 --> 00:06.060
+Três bots, cada um com um trabalho
+
+00:06.060 --> 00:07.700
+só, fazem bem feito,
+
+00:07.700 --> 00:09.400
+porque cada um só pensa naquilo.
+
+00:09.400 --> 00:11.140
+E você monta essa equipe hoje:
+
+00:11.140 --> 00:13.620
+decide quais especialistas o seu negócio precisa
+
+00:13.620 --> 00:15.120
+e cria o primeiro,
+
+00:15.120 --> 00:17.240
+o da tarefa que você mais odeia.
+
+00:17.240 --> 00:18.720
+Com a primeira mensagem certa,
+
+00:18.720 --> 00:20.560
+ele aprende o trabalho uma vez,
+
+00:20.560 --> 00:22.420
+prepara tudo e só age com o
+
+00:22.420 --> 00:22.900
+seu sim.
+
+00:22.900 --> 00:24.300
+Vou te mostrar como.
+
+00:24.300 --> 00:25.820
+Esta é a aula oito de onze
+
+00:25.820 --> 00:27.180
+do Grok Bot do zero,
+
+00:27.180 --> 00:28.760
+um curso do INEMA ponto club.
+
+00:28.760 --> 00:30.440
+No fim, você vai ter o primeiro
+
+00:30.440 --> 00:33.120
+especialista criado, com a primeira mensagem completa,
+
+00:33.120 --> 00:35.040
+e testado com um trabalho antigo antes
+
+00:35.040 --> 00:36.120
+de soltar ele.
+
+00:36.120 --> 00:36.960
+Veja a Lia,
+
+00:36.960 --> 00:38.800
+dona de uma loja de roupas online.
+
+00:38.800 --> 00:39.980
+Na segunda semana,
+
+00:39.980 --> 00:42.980
+ela notou: o mesmo bot respondia cliente
+
+00:42.980 --> 00:44.000
+e cuidava do estoque,
+
+00:44.000 --> 00:45.920
+e começou a misturar os dois.
+
+00:45.920 --> 00:47.780
+O motivo é a memória.
+
+00:47.780 --> 00:48.760
+No Grok Bot,
+
+00:48.760 --> 00:50.020
+cada bot tem a sua:
+
+00:50.020 --> 00:51.260
+guarda como você gosta,
+
+00:51.260 --> 00:52.480
+as suas regras e o que já
+
+00:52.480 --> 00:52.940
+fez.
+
+00:52.940 --> 00:54.900
+Um bot só de estoque junta tudo
+
+00:54.900 --> 00:55.760
+sobre estoque.
+
+00:55.760 --> 00:57.140
+Se também escreve posts,
+
+00:57.140 --> 00:57.560
+mistura.
+
+00:57.560 --> 00:59.860
+Então, quando um trabalho merece um bot?
+
+00:59.860 --> 01:01.520
+Comece sempre pelo principal,
+
+01:01.520 --> 01:02.480
+o primeiro bot,
+
+01:02.480 --> 01:04.520
+que recebe o seu pedido e reparte.
+
+01:04.520 --> 01:06.480
+Quando um tipo de pedido volta sempre,
+
+01:06.480 --> 01:07.880
+com as suas próprias fontes,
+
+01:07.880 --> 01:08.840
+regras ou horário,
+
+01:08.840 --> 01:10.500
+ele ganha um bot próprio.
+
+01:10.500 --> 01:12.400
+Você pode até pedir ao principal que
+
+01:12.400 --> 01:13.460
+crie esse bot.
+
+01:13.460 --> 01:14.700
+E qual vem primeiro?
+
+01:14.700 --> 01:16.160
+O que tira de você a tarefa
+
+01:16.160 --> 01:17.840
+que você mais odeia e que mais
+
+01:17.840 --> 01:18.540
+se repete.
+
+01:18.540 --> 01:19.700
+Para a Lia,
+
+01:19.700 --> 01:20.640
+foi o estoque:
+
+01:20.640 --> 01:22.800
+ela só descobria a peça esgotada quando
+
+01:22.800 --> 01:23.740
+a cliente reclamava.
+
+01:23.740 --> 01:26.080
+Agora, o bot de estoque compara a
+
+01:26.080 --> 01:27.980
+planilha com as vendas do site e
+
+01:27.980 --> 01:29.080
+prepara a reposição.
+
+01:29.080 --> 01:30.520
+Mas ele não manda o pedido à
+
+01:30.520 --> 01:31.040
+confecção.
+
+01:31.040 --> 01:32.180
+Quem manda é ela.
+
+01:32.180 --> 01:33.440
+Depois vêm os outros,
+
+01:33.440 --> 01:34.400
+um de cada vez:
+
+01:34.400 --> 01:35.400
+um de atendimento,
+
+01:35.400 --> 01:36.760
+que deixa a resposta pronta para a
+
+01:36.760 --> 01:38.300
+cliente; um de vitrine,
+
+01:38.300 --> 01:40.160
+que escreve as legendas das peças novas;
+
+01:40.160 --> 01:41.160
+e um de cobrança,
+
+01:41.160 --> 01:43.120
+que prepara o lembrete do pagamento.
+
+01:43.120 --> 01:45.020
+Em todos, o último passo,
+
+01:45.020 --> 01:45.960
+o que tem consequência,
+
+01:45.960 --> 01:46.660
+é seu.
+
+01:46.660 --> 01:48.540
+Para criar, é o botão mais,
+
+01:48.540 --> 01:49.780
+no alto da barra lateral:
+
+01:49.780 --> 01:51.540
+você dá um nome e escolhe a
+
+01:51.540 --> 01:52.400
+forma e a cor.
+
+01:52.400 --> 01:54.340
+A aula sugere pôr a função no
+
+01:54.340 --> 01:55.700
+nome, depois de uma barra,
+
+01:55.700 --> 01:57.180
+como Bia barra Estoque,
+
+01:57.180 --> 01:58.980
+para achar o bot de relance.
+
+01:58.980 --> 02:00.280
+E dê uma cara a ele:
+
+02:00.280 --> 02:02.940
+no painel, gere um avatar descrevendo,
+
+02:02.940 --> 02:04.300
+ou envie uma foto.
+
+02:04.300 --> 02:06.980
+Logo depois, você manda a primeira mensagem.
+
+02:06.980 --> 02:08.500
+É ela que ensina o trabalho de
+
+02:08.500 --> 02:08.940
+uma vez.
+
+02:08.940 --> 02:10.440
+Ela diz o que o bot faz,
+
+02:10.440 --> 02:11.620
+de onde ele tira os dados,
+
+02:11.620 --> 02:12.960
+e o que ele nunca faz,
+
+02:12.960 --> 02:14.600
+como mandar o pedido à confecção ou
+
+02:14.600 --> 02:15.300
+mudar preço.
+
+02:15.300 --> 02:16.300
+E termina assim:
+
+02:16.300 --> 02:18.340
+lembre, este é o seu trabalho fixo.
+
+02:18.340 --> 02:19.560
+O texto pronto está no kit.
+
+02:19.560 --> 02:21.500
+Na aula, um conferidor lê a sua
+
+02:21.500 --> 02:23.400
+primeira mensagem antes de você criar o
+
+02:23.400 --> 02:23.960
+bot.
+
+02:23.960 --> 02:25.740
+Escreveu só: ajudar em tudo?
+
+02:25.740 --> 02:27.740
+Ele mostra tudo o que falta.
+
+02:27.740 --> 02:29.340
+Com as seis linhas preenchidas,
+
+02:29.340 --> 02:30.160
+aparece o OK,
+
+02:30.160 --> 02:32.760
+com o trabalho e a fronteira escritos.
+
+02:32.760 --> 02:33.880
+Antes de soltar,
+
+02:33.880 --> 02:36.080
+teste como faria com uma pessoa nova:
+
+02:36.080 --> 02:37.660
+dê um trabalho que você já fez,
+
+02:37.660 --> 02:39.700
+como a reposição de dois meses atrás,
+
+02:39.700 --> 02:41.220
+e compare com o seu.
+
+02:41.220 --> 02:42.220
+Onde não bater,
+
+02:42.220 --> 02:44.620
+corrija e peça para ele lembrar.
+
+02:44.620 --> 02:46.800
+A aula recomenda uma ou duas semanas
+
+02:46.800 --> 02:48.500
+em rascunho: ele prepara,
+
+02:48.500 --> 02:49.420
+você revisa.
+
+02:49.420 --> 02:51.360
+Só quando ele acertar sempre,
+
+02:51.360 --> 02:53.420
+uma regra deixa ele fazer aquilo sozinho.
+
+02:53.420 --> 02:55.140
+E não monte cinco bots no primeiro
+
+02:55.140 --> 02:56.080
+dia: é um por vez.
+
+02:56.080 --> 02:58.280
+Agora, o cuidado que quase ninguém sabe:
+
+02:58.280 --> 03:00.120
+separar os bots organiza,
+
+03:00.120 --> 03:00.940
+mas não protege.
+
+03:00.940 --> 03:03.140
+Todos usam o mesmo computador na nuvem,
+
+03:03.140 --> 03:04.900
+as mesmas sessões abertas e o mesmo
+
+03:04.900 --> 03:05.260
+cofre.
+
+03:05.260 --> 03:06.960
+Só a memória é de cada um.
+
+03:06.960 --> 03:09.340
+Então, se o bot de vitrine entrou
+
+03:09.340 --> 03:09.960
+no site do banco,
+
+03:09.960 --> 03:11.580
+o de estoque também está dentro.
+
+03:11.580 --> 03:13.300
+A trava se põe com regras,
+
+03:13.300 --> 03:14.700
+não com bots separados.
+
+03:14.700 --> 03:16.160
+Na prática, a sua vez:
+
+03:16.160 --> 03:17.680
+escreva a equipe no papel,
+
+03:17.680 --> 03:19.720
+passe a primeira mensagem no conferidor e
+
+03:19.720 --> 03:21.540
+teste o bot com um trabalho antigo.
+
+03:21.540 --> 03:23.440
+É isso: um bot por trabalho,
+
+03:23.440 --> 03:25.120
+a primeira mensagem bem escrita,
+
+03:25.120 --> 03:26.490
+e nada sai sem o seu sim.
+
+03:26.490 --> 03:27.780
+A aula completa,
+
+03:27.780 --> 03:28.800
+com prática e kit,
+
+03:28.800 --> 03:30.660
+é grátis no inema ponto club,
+
+03:30.660 --> 03:31.860
+direto na internet.
+
+03:31.860 --> 03:33.740
+E você: qual tarefa do seu negócio
+
+03:33.740 --> 03:35.080
+você mais odeia fazer?

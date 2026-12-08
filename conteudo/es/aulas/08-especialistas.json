@@ -156,6 +156,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "La clase en video",
+      "sub": "Resumen de unos 3 minutos.",
+      "chave": "aula08"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "Especialistas que caben en un negocio pequeño",
       "sub": "Toca cada bloque. Empieza por el que te quita la tarea que más odias y que más se repite.",

@@ -147,6 +147,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "A aula em vídeo",
+      "sub": "Resumo de uns 3 minutos.",
+      "chave": "aula10"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "O computador da nuvem e o seu",
       "sub": "Clique em cada bloco.",

@@ -148,6 +148,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula09"
+    },
+    {
       "tipo": "codigo",
       "titulo": "The group's kickoff message",
       "sub": "Swap the names for your bots (with @) and the outcome for yours.",

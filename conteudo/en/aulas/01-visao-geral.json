@@ -172,6 +172,12 @@
       ]
     },
     {
+      "tipo": "video",
+      "titulo": "The video lesson",
+      "sub": "A summary of about 3 minutes.",
+      "chave": "aula01"
+    },
+    {
       "tipo": "diagrama",
       "titulo": "The 3 signs it's worth it",
       "sub": "Click each block. A good task for a bot has all three.",

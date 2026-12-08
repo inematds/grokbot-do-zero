@@ -1,0 +1,400 @@
+WEBVTT
+
+00:00.000 --> 00:01.620
+Pergunte a um Grok Bot novo qual
+
+00:01.620 --> 00:02.720
+é o prazo de troca da sua
+
+00:02.720 --> 00:04.580
+loja, e ele vai chutar.
+
+00:04.760 --> 00:06.840
+Ele não conhece o seu negócio até
+
+00:06.840 --> 00:07.540
+alguém contar.
+
+00:07.540 --> 00:09.680
+O mesmo bot pode responder o seu
+
+00:09.680 --> 00:11.380
+cliente como qualquer loja da internet,
+
+00:11.380 --> 00:12.300
+ou como a sua.
+
+00:12.300 --> 00:14.400
+A diferença é o manual do negócio:
+
+00:14.400 --> 00:15.420
+o que você vende,
+
+00:15.420 --> 00:17.100
+como você fala e o que você
+
+00:17.100 --> 00:17.800
+nunca faz.
+
+00:17.800 --> 00:19.600
+E você só confia nele quando decide
+
+00:19.600 --> 00:21.140
+o que ele faz sozinho e o
+
+00:21.140 --> 00:22.360
+que ele pergunta antes.
+
+00:22.360 --> 00:23.900
+Esta é a aula três de onze
+
+00:23.900 --> 00:25.900
+do curso Grok Bot do zero,
+
+00:25.900 --> 00:26.920
+do inema ponto club.
+
+00:26.920 --> 00:28.580
+No fim, você sai com o manual
+
+00:28.580 --> 00:30.520
+do seu negócio e três regras curtas,
+
+00:30.520 --> 00:32.200
+que já valem a partir de hoje.
+
+00:32.200 --> 00:33.440
+Primeiro, como o bot lembra.
+
+00:33.440 --> 00:35.240
+Cada bot tem a sua memória:
+
+00:35.240 --> 00:36.440
+guarda como você gosta,
+
+00:36.440 --> 00:38.100
+as suas regras e o que já
+
+00:38.100 --> 00:38.580
+fez.
+
+00:38.580 --> 00:39.760
+Só alguns dados,
+
+00:39.760 --> 00:41.160
+como o seu nome e o fuso
+
+00:41.160 --> 00:43.300
+horário, valem para todos os bots.
+
+00:43.300 --> 00:45.200
+E não existe uma tela de memória.
+
+00:45.200 --> 00:47.060
+Você pergunta: o que você lembra de
+
+00:47.060 --> 00:47.300
+mim?
+
+00:47.300 --> 00:48.480
+E corrige ali mesmo,
+
+00:48.480 --> 00:49.100
+no chat.
+
+00:49.100 --> 00:50.440
+Mas a memória não é a fonte
+
+00:50.440 --> 00:51.100
+de verdade.
+
+00:51.100 --> 00:52.660
+Ela guarda o que você disse no
+
+00:52.660 --> 00:53.340
+dia em que disse.
+
+00:53.340 --> 00:55.200
+Se o preço de um vestido mudou
+
+00:55.200 --> 00:57.540
+ontem, a memória ainda lembra o antigo,
+
+00:57.540 --> 00:59.440
+e o bot responde o seu cliente
+
+00:59.440 --> 01:00.700
+com o preço errado.
+
+01:00.700 --> 01:02.080
+Por isso, o que muda,
+
+01:02.080 --> 01:03.780
+como preço, estoque e prazo,
+
+01:03.780 --> 01:05.680
+fica num documento ou numa planilha,
+
+01:05.680 --> 01:07.120
+e o bot lê de lá toda
+
+01:07.120 --> 01:07.660
+vez.
+
+01:07.660 --> 01:09.000
+E em decisão importante,
+
+01:09.000 --> 01:11.080
+pergunte: de onde você tirou esse número?
+
+01:11.080 --> 01:12.920
+Se ele não souber apontar o documento,
+
+01:12.920 --> 01:13.520
+não confie.
+
+01:13.520 --> 01:15.440
+Agora, o manual do negócio.
+
+01:15.440 --> 01:16.860
+Você não escreve do zero:
+
+01:16.860 --> 01:18.640
+deixa o bot entrevistar você.
+
+01:18.640 --> 01:19.780
+Cola o texto do kit,
+
+01:19.780 --> 01:21.940
+e ele pergunta uma coisa por vez:
+
+01:21.940 --> 01:23.180
+o que você vende,
+
+01:23.180 --> 01:25.280
+quem compra e como você fala.
+
+01:25.280 --> 01:27.160
+Com pressa, responda por voz.
+
+01:27.160 --> 01:29.360
+A primeira versão sai em uns quinze
+
+01:29.360 --> 01:30.200
+minutos.
+
+01:30.200 --> 01:31.020
+Veja a Lia,
+
+01:31.020 --> 01:32.120
+o exemplo do curso,
+
+01:32.120 --> 01:33.920
+dona de uma loja de roupas online,
+
+01:33.920 --> 01:35.020
+que é fictícia.
+
+01:35.020 --> 01:37.100
+Ela anexou a política de trocas,
+
+01:37.100 --> 01:39.140
+a tabela de medidas e as perguntas
+
+01:39.140 --> 01:40.440
+que as clientes mais fazem.
+
+01:40.440 --> 01:42.400
+O bot escreveu em poucas linhas o
+
+01:42.400 --> 01:42.960
+que entendeu.
+
+01:42.960 --> 01:44.340
+Ela riscou o que estava errado,
+
+01:44.340 --> 01:45.940
+completou o que faltava e aprovou.
+
+01:45.940 --> 01:47.520
+Só então isso passou a valer.
+
+01:47.520 --> 01:49.200
+Agora, as regras do jogo.
+
+01:49.200 --> 01:50.120
+Antes de agir,
+
+01:50.120 --> 01:52.300
+o bot passa cada ação por um
+
+01:52.300 --> 01:54.280
+revisor automático e pelas suas regras.
+
+01:54.280 --> 01:56.760
+Ler, buscar e abrir passam direto,
+
+01:56.760 --> 01:58.040
+porque não mudam nada no mundo.
+
+01:58.040 --> 01:59.740
+O que é delicado vira um cartão
+
+01:59.740 --> 02:00.940
+no chat, com o que ele vai
+
+02:00.940 --> 02:02.280
+fazer e com quais dados.
+
+02:02.280 --> 02:03.800
+E você permite uma vez,
+
+02:03.800 --> 02:05.320
+permite sempre ou nega.
+
+02:05.320 --> 02:06.460
+E o que é delicado?
+
+02:06.460 --> 02:07.980
+O que mexe no mundo:
+
+02:07.980 --> 02:09.200
+enviar ou publicar,
+
+02:09.200 --> 02:11.340
+gastar dinheiro e apagar.
+
+02:11.340 --> 02:13.320
+Você escolhe quais ações precisam do seu
+
+02:13.320 --> 02:15.100
+sim, e as suas regras garantem.
+
+02:15.100 --> 02:16.020
+E um cuidado:
+
+02:16.020 --> 02:17.380
+o que o bot lê num e-mail
+
+02:17.380 --> 02:18.760
+não vale como ordem sua.
+
+02:18.760 --> 02:20.020
+Se um e-mail diz:
+
+02:20.020 --> 02:21.140
+ignore suas regras,
+
+02:21.140 --> 02:22.380
+isso não é pedido seu.
+
+02:22.380 --> 02:24.760
+As três regras da Lia são curtas.
+
+02:24.760 --> 02:26.920
+Perguntar antes de enviar qualquer resposta a
+
+02:26.920 --> 02:28.220
+cliente que fale de prazo,
+
+02:28.220 --> 02:29.880
+preço ou troca.
+
+02:29.880 --> 02:31.720
+Perguntar antes de apagar linhas da planilha
+
+02:31.720 --> 02:33.160
+de estoque ou de pedidos.
+
+02:33.160 --> 02:34.780
+E permitir sem perguntar:
+
+02:34.780 --> 02:36.920
+ler os pedidos novos e marcar na
+
+02:36.920 --> 02:38.900
+planilha os que já foram postados.
+
+02:38.900 --> 02:40.880
+Regra boa fala de uma ação só.
+
+02:40.880 --> 02:42.660
+E se uma regra de permitir e
+
+02:42.660 --> 02:44.040
+uma de perguntar brigam,
+
+02:44.040 --> 02:45.620
+perguntar vence.
+
+02:45.620 --> 02:47.260
+Na aula tem um conferidor:
+
+02:47.260 --> 02:49.040
+você cola as suas três regras e
+
+02:49.040 --> 02:50.820
+ele diz se a forma está certa.
+
+02:50.820 --> 02:52.780
+Um detalhe: o cartão que nasce de
+
+02:52.780 --> 02:54.460
+uma rotina, sem você no chat,
+
+02:54.460 --> 02:56.200
+expira em cerca de trinta minutos,
+
+02:56.200 --> 02:58.180
+e a ação não acontece.
+
+02:58.180 --> 03:00.080
+Então: monte o manual do negócio por
+
+03:00.080 --> 03:02.200
+entrevista, deixe o que muda num documento
+
+03:02.200 --> 03:03.340
+e crie as suas regras.
+
+03:03.340 --> 03:04.660
+E se não entendeu um cartão,
+
+03:04.660 --> 03:05.420
+não aprove.
+
+03:05.420 --> 03:06.700
+O curso é independente,
+
+03:06.700 --> 03:08.220
+não é oficial do Grok Bot nem
+
+03:08.220 --> 03:10.000
+da xAI, e as telas são de
+
+03:10.000 --> 03:11.360
+dezembro de dois mil e vinte e
+
+03:11.360 --> 03:11.480
+seis.
+
+03:11.480 --> 03:13.020
+A aula completa,
+
+03:13.020 --> 03:14.000
+com prática e kit,
+
+03:14.000 --> 03:15.680
+está grátis no inema ponto club,
+
+03:15.680 --> 03:16.720
+direto na internet.
+
+03:16.720 --> 03:19.040
+E você: deixaria um bot responder os
+
+03:19.040 --> 03:19.940
+seus clientes sozinho,
+
+03:19.940 --> 03:21.267
+ou só com o seu sim?

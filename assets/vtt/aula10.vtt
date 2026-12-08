@@ -1,0 +1,463 @@
+WEBVTT
+
+00:00.000 --> 00:00.800
+Você está na rua,
+
+00:00.800 --> 00:01.900
+entre duas entregas,
+
+00:01.900 --> 00:04.100
+aperta o microfone do celular e pede
+
+00:04.100 --> 00:05.000
+ao Grok Bot,
+
+00:05.000 --> 00:07.067
+a sua equipe de bots de inteligência
+
+00:07.067 --> 00:09.280
+artificial: veja no site da transportadora se
+
+00:09.280 --> 00:10.900
+os pacotes de ontem saíram.
+
+00:10.900 --> 00:12.880
+Minutos depois, a resposta chega.
+
+00:12.880 --> 00:14.460
+O bot entrou num site que nem
+
+00:14.460 --> 00:16.760
+tem app, pelo navegador do computador dele,
+
+00:16.760 --> 00:17.900
+que fica na nuvem.
+
+00:17.900 --> 00:20.180
+No fim, você vê esse computador trabalhando
+
+00:20.180 --> 00:21.840
+ao vivo e sabe a hora de
+
+00:21.840 --> 00:22.620
+pôr a mão.
+
+00:22.620 --> 00:24.220
+Esta é a aula dez de onze
+
+00:24.220 --> 00:25.780
+do Grok Bot do zero,
+
+00:25.780 --> 00:27.540
+um curso do INEMA ponto club.
+
+00:27.540 --> 00:29.580
+O Grok Bot é da xAI;
+
+00:29.580 --> 00:32.040
+no curso, os bots preparam tudo e
+
+00:32.040 --> 00:33.340
+só agem com o seu sim.
+
+00:33.340 --> 00:34.920
+O exemplo é a Lia,
+
+00:34.920 --> 00:36.800
+dona de uma loja de roupas online.
+
+00:36.800 --> 00:38.140
+Ela está no ponto de ônibus e
+
+00:38.140 --> 00:39.320
+quer saber como foi a manhã no
+
+00:39.320 --> 00:40.800
+marketplace onde também vende.
+
+00:40.800 --> 00:42.300
+Ele não tem app conectado;
+
+00:42.300 --> 00:43.960
+então o bot entra no painel pelo
+
+00:43.960 --> 00:44.520
+navegador.
+
+00:44.520 --> 00:45.680
+Que computador é esse?
+
+00:45.680 --> 00:47.620
+Os seus bots trabalham num computador na
+
+00:47.620 --> 00:49.400
+nuvem, com navegador e arquivos.
+
+00:49.400 --> 00:51.260
+Ele entra em site sem app e
+
+00:51.260 --> 00:52.980
+segue trabalhando mesmo com o seu notebook
+
+00:52.980 --> 00:53.600
+fechado.
+
+00:53.600 --> 00:54.920
+Na primeira vez,
+
+00:54.920 --> 00:57.220
+entra no site com o login guardado
+
+00:57.220 --> 00:59.120
+no cofre, onde ficam as suas senhas
+
+00:59.120 --> 01:01.160
+sem que o bot as veja.
+
+01:01.160 --> 01:02.420
+Depois, quase sempre,
+
+01:02.420 --> 01:03.720
+a sessão já fica aberta.
+
+01:03.720 --> 01:04.740
+E dá para olhar.
+
+01:04.740 --> 01:05.820
+No painel do bot,
+
+01:05.820 --> 01:07.520
+você abre o computador dele e vê
+
+01:07.520 --> 01:08.960
+ao vivo: os cliques,
+
+01:08.960 --> 01:09.940
+o que ele digita,
+
+01:09.940 --> 01:11.260
+as páginas que abre.
+
+01:11.260 --> 01:14.020
+Um detalhe: todos os seus bots usam
+
+01:14.020 --> 01:15.040
+o mesmo computador,
+
+01:15.040 --> 01:17.060
+cada um na sua tela.
+
+01:17.060 --> 01:19.000
+Sessões, arquivos e os logins do cofre
+
+01:19.000 --> 01:20.680
+valem para todos os bots.
+
+01:20.680 --> 01:22.200
+São telas para trabalhar,
+
+01:22.200 --> 01:23.600
+não cofres separados.
+
+01:23.600 --> 01:25.140
+Às vezes, ele trava.
+
+01:25.140 --> 01:27.460
+Um captcha, aquele teste de não sou
+
+01:27.460 --> 01:29.000
+um robô, um login da empresa,
+
+01:29.000 --> 01:30.000
+a confirmação do banco.
+
+01:30.000 --> 01:31.880
+Aí ele avisa no chat e passa
+
+01:31.880 --> 01:32.800
+o computador para você.
+
+01:32.800 --> 01:34.080
+Você assume o controle,
+
+01:34.080 --> 01:35.460
+faz só aquele passo,
+
+01:35.460 --> 01:37.260
+solta e diz no chat para ele
+
+01:37.260 --> 01:37.540
+continuar.
+
+01:37.540 --> 01:39.280
+Se o site pedir para verificar de
+
+01:39.280 --> 01:40.800
+novo, o certo é ele parar e
+
+01:40.800 --> 01:41.180
+te avisar.
+
+01:41.180 --> 01:42.600
+Contornar a verificação,
+
+01:42.600 --> 01:43.040
+nunca.
+
+01:43.040 --> 01:44.640
+E dá para fazer pelo celular,
+
+01:44.640 --> 01:46.020
+ali mesmo no ponto de ônibus.
+
+01:46.020 --> 01:47.680
+A Lia resolve o passo com o
+
+01:47.680 --> 01:49.680
+dedo, devolve, e o bot segue.
+
+01:49.680 --> 01:52.040
+Pouco depois, a resposta chega:
+
+01:52.040 --> 01:53.220
+entraram sete vendas,
+
+01:53.220 --> 01:55.080
+e duas clientes perguntaram sobre o tamanho
+
+01:55.080 --> 01:56.653
+M e estão sem resposta.
+
+01:56.653 --> 01:58.120
+Para o pedido sair certo,
+
+01:58.120 --> 01:59.500
+o curso usa quatro linhas,
+
+01:59.500 --> 02:01.380
+que você fala com as suas palavras.
+
+02:01.380 --> 02:03.140
+Onde estou: no ponto de ônibus,
+
+02:03.140 --> 02:04.460
+só com o celular.
+
+02:04.460 --> 02:06.900
+Pedido: quantas vendas entraram hoje no marketplace,
+
+02:06.900 --> 02:09.280
+e se alguma cliente ficou sem resposta.
+
+02:09.280 --> 02:10.760
+Limite: não responda ninguém,
+
+02:10.760 --> 02:11.760
+só me traga o texto.
+
+02:11.760 --> 02:12.940
+E me avise quando terminar,
+
+02:12.940 --> 02:14.720
+ou se o site pedir para confirmar
+
+02:14.720 --> 02:15.300
+o acesso.
+
+02:15.300 --> 02:16.820
+Na aula tem um conferidor.
+
+02:16.820 --> 02:18.820
+Escreveu só: resolva o atraso,
+
+02:18.820 --> 02:20.080
+e limite, o que precisar?
+
+02:20.080 --> 02:22.320
+Ele responde: ainda não.
+
+02:22.320 --> 02:23.460
+Falta onde você está,
+
+02:23.460 --> 02:24.400
+falta quando avisar,
+
+02:24.400 --> 02:25.800
+e falta um limite de verdade,
+
+02:25.800 --> 02:27.320
+com não, sem ou nunca.
+
+02:27.320 --> 02:28.320
+Com as quatro linhas,
+
+02:28.320 --> 02:29.580
+aparece o OK.
+
+02:29.580 --> 02:31.120
+Você confere antes de sair;
+
+02:31.120 --> 02:32.340
+na rua, é só falar.
+
+02:32.340 --> 02:33.840
+O computador também faz compras.
+
+02:33.840 --> 02:36.320
+Você pede: procure fita adesiva para embalagem,
+
+02:36.320 --> 02:37.340
+caixa com doze rolos,
+
+02:37.340 --> 02:38.540
+com entrega até sexta.
+
+02:38.540 --> 02:39.500
+Escolheu a opção,
+
+02:39.500 --> 02:40.620
+chega o cartão de pedido,
+
+02:40.620 --> 02:41.260
+com a loja,
+
+02:41.260 --> 02:42.440
+os itens e o total.
+
+02:42.440 --> 02:43.800
+Sem cartão salvo no cofre,
+
+02:43.800 --> 02:45.480
+ele espera você pagar ou cancelar.
+
+02:45.480 --> 02:46.420
+E cancelar não cobra nada.
+
+02:46.420 --> 02:47.880
+E o computador que está na sua
+
+02:47.880 --> 02:48.240
+frente?
+
+02:48.240 --> 02:49.760
+Um bot pode pedir para rodar alguma
+
+02:49.760 --> 02:50.360
+coisa nele.
+
+02:50.360 --> 02:52.440
+Em Configurações, na parte do computador,
+
+02:52.440 --> 02:54.220
+você escolhe: perguntar sempre,
+
+02:54.220 --> 02:55.120
+que é o padrão,
+
+02:55.120 --> 02:57.260
+permitir sempre, ou nunca permitir.
+
+02:57.260 --> 02:59.100
+A recomendação da aula é nunca,
+
+02:59.100 --> 03:00.240
+a não ser que haja um motivo
+
+03:00.240 --> 03:01.080
+concreto.
+
+03:01.080 --> 03:02.780
+O seu computador fica fechado para os
+
+03:02.780 --> 03:03.300
+bots.
+
+03:03.300 --> 03:04.760
+Agora, a equipe no bolso.
+
+03:04.760 --> 03:06.500
+O app do Grok Bot roda no
+
+03:06.500 --> 03:08.220
+iPhone com iOS dezoito ou mais novo,
+
+03:08.220 --> 03:10.280
+e no Android nove ou mais novo.
+
+03:10.280 --> 03:11.480
+Com a mesma conta,
+
+03:11.480 --> 03:12.920
+aparecem os mesmos bots,
+
+03:12.920 --> 03:14.200
+as conversas e o computador,
+
+03:14.200 --> 03:15.060
+no mesmo plano,
+
+03:15.060 --> 03:16.420
+sem pagar de novo.
+
+03:16.420 --> 03:17.800
+Pelo celular você dita,
+
+03:17.800 --> 03:20.080
+aprova cartões e pausa rotinas.
+
+03:20.080 --> 03:21.700
+E, com o app aberto,
+
+03:21.700 --> 03:23.440
+o bot mexe na agenda do aparelho
+
+03:23.440 --> 03:24.600
+e põe um alarme.
+
+03:24.600 --> 03:26.560
+Na prática: instale o app,
+
+03:26.560 --> 03:28.500
+dite um pedido ao bot principal fora
+
+03:28.500 --> 03:30.560
+do escritório e abra o computador dele
+
+03:30.560 --> 03:32.340
+para ver o navegador trabalhando,
+
+03:32.340 --> 03:33.880
+ao vivo, pelo celular.
+
+03:33.880 --> 03:35.660
+É isso: você pede da rua,
+
+03:35.660 --> 03:37.560
+o Grok Bot faz no computador dele,
+
+03:37.560 --> 03:38.880
+e você só põe a mão no
+
+03:38.880 --> 03:40.080
+passo que ele não pode.
+
+03:40.080 --> 03:41.220
+A aula completa,
+
+03:41.220 --> 03:42.660
+com a prática e o kit,
+
+03:42.660 --> 03:44.440
+é grátis no inema ponto club,
+
+03:44.440 --> 03:45.440
+direto na internet.
+
+03:45.440 --> 03:47.820
+E você: qual tarefa da sua loja
+
+03:47.820 --> 03:49.400
+você pediria ao bot pelo celular,
+
+03:49.400 --> 03:50.340
+de onde estiver?
